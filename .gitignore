@@ -1,0 +1,9 @@
+work/
+source/
+reports/
+extracted/
+corpus/
+references/
+__pycache__/
+*.exe
+*.gz
