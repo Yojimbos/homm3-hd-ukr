@@ -1,0 +1,46 @@
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITOR.TXT:L6:C1", "target": "Версія %s"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITOR.TXT:L7:C1", "target": "Карти Heroes III (*.h3m)"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITOR.TXT:L8:C1", "target": "Карта Heroes III"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITOR.TXT:L9:C1", "target": "Параметри карти"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITOR.TXT:L10:C1", "target": "Властивості: %s"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITOR.TXT:L11:C1", "target": "Редагувати подію за розкладом"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITOR.TXT:L12:C1", "target": "(Немає)"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITOR.TXT:L13:C1", "target": "Випадково"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITOR.TXT:L14:C1", "target": "Невідомо"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITOR.TXT:L15:C1", "target": "Наплічник"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITOR.TXT:L16:C1", "target": "Досвід"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITOR.TXT:L17:C1", "target": "Очки заклинань"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITOR.TXT:L18:C1", "target": "Бойовий дух"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITOR.TXT:L19:C1", "target": "Удача"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITOR.TXT:L20:C1", "target": "Ресурс"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITOR.TXT:L21:C1", "target": "Ресурси"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITOR.TXT:L22:C1", "target": "Основна характеристика"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITOR.TXT:L23:C1", "target": "Основні характеристики"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITOR.TXT:L24:C1", "target": "Артефакт"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITOR.TXT:L25:C1", "target": "Артефакти"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITOR.TXT:L26:C1", "target": "Заклинання"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITOR.TXT:L27:C1", "target": "Заклинання"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITOR.TXT:L28:C1", "target": "Істота"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITOR.TXT:L29:C1", "target": "Істоти"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITOR.TXT:L30:C1", "target": "Вторинне вміння"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITOR.TXT:L31:C1", "target": "Вторинні вміння"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITOR.TXT:L32:C1", "target": "Гравець %d (%s)"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITOR.TXT:L33:C1", "target": "Без гравця"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITOR.TXT:L34:C1", "target": "Ніколи"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITOR.TXT:L35:C1", "target": "Щодня"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITOR.TXT:L36:C1", "target": "Кожні 2 дні"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITOR.TXT:L37:C1", "target": "Кожні 3 дні"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITOR.TXT:L38:C1", "target": "Кожні 4 дні"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITOR.TXT:L39:C1", "target": "Кожні 5 днів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITOR.TXT:L40:C1", "target": "Кожні 6 днів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITOR.TXT:L41:C1", "target": "Кожні 7 днів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITOR.TXT:L42:C1", "target": "Кожні 14 днів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITOR.TXT:L43:C1", "target": "Кожен 21 день"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITOR.TXT:L44:C1", "target": "Кожні 28 днів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITOR.TXT:L45:C1", "target": "На карті може бути щонайбільше %d об’єктів типу «%s»!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITOR.TXT:L46:C1", "target": "Більше немає доступних героїв цього класу!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITOR.TXT:L47:C1", "target": "Перш ніж розмістити героя, виберіть гравця в меню «Гравець»!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITOR.TXT:L48:C1", "target": "У кожного гравця може бути щонайбільше %d героїв!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITOR.TXT:L49:C1", "target": "Грааль уже розміщено!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITOR.TXT:L50:C1", "target": "Грааль має бути щонайменше за %d клітинок від краю карти!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITOR.TXT:L51:C1", "target": "Немає місця для вставлення об’єкта!"}

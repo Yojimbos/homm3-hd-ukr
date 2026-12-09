@@ -1,0 +1,384 @@
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L3:C1", "target": "Стрільба"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L3:C2", "target": "Бонус уміння: Стрільба"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L3:C3", "target": "За кожен рівень героя надає 5% бонусу до ефекту вміння «Стрільба»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L4:C1", "target": "Лучники"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L4:C2", "target": "Бонус істот: Лучники"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L4:C3", "target": "Підвищує атаку й захист істот «Лучники» або «Влучні стрільці» за кожен рівень героя понад 2-й."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L5:C1", "target": "Грифони"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L5:C2", "target": "Бонус істот: Грифони"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L5:C3", "target": "Підвищує атаку й захист істот «Грифони» або «Королівські грифони» за кожен рівень героя понад 3-й."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L6:C1", "target": "Мореплавство"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L6:C2", "target": "Бонус уміння: Мореплавство"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L6:C3", "target": "За кожен рівень героя надає 5% бонусу до ефекту вміння «Мореплавство»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L7:C1", "target": "Маєтки"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L7:C2", "target": "Бонус уміння: Маєтки"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L7:C3", "target": "За кожен рівень героя надає 5% бонусу до ефекту вміння «Маєтки»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L8:C1", "target": "Мечники"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L8:C2", "target": "Бонус істот: Мечники"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L8:C3", "target": "Підвищує атаку й захист істот «Мечники» або «Хрестоносці» за кожен рівень героя понад 4-й."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L9:C1", "target": "Баліста"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L9:C2", "target": "Бонус артилерії: Баліста"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L9:C3", "target": "Підвищує атаку й захист істот «Баліста» за кожен рівень героя понад 4-й."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L10:C1", "target": "Вершники"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L10:C2", "target": "Бонус істот: Вершники"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L10:C3", "target": "Підвищує атаку й захист істот «Вершники» або «Чемпіони» за кожен рівень героя понад 6-й."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L11:C1", "target": "Перша допомога"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L11:C2", "target": "Бонус уміння: Перша допомога"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L11:C3", "target": "За кожен рівень героя надає 5% бонусу до ефекту вміння «Перша допомога»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L12:C1", "target": "Благословення"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L12:C2", "target": "Бонус заклинання: Благословення"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L12:C3", "target": "Чаклує «Благословення» з підвищеною ефективністю залежно від рівня героя відносно рівня цільової істоти (бонус більший для слабших істот)."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L13:C1", "target": "Слабкість"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L13:C2", "target": "Бонус заклинання: Слабкість"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L13:C3", "target": "Чаклує «Слабкість» з підвищеною ефективністю залежно від рівня героя відносно рівня цільової істоти (бонус більший для слабших істот)."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L14:C1", "target": "Крижане кільце"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L14:C2", "target": "Бонус заклинання: Крижане кільце"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L14:C3", "target": "Чаклує «Крижане кільце» з підвищеною ефективністю залежно від рівня героя відносно рівня цільової істоти (бонус більший для слабших істот)."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L15:C1", "target": "Ченці"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L15:C2", "target": "Бонус істот: Ченці"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L15:C3", "target": "Підвищує атаку й захист істот «Ченці» або «Ревнителі» за кожен рівень героя понад 5-й."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L16:C1", "target": "Орлине око"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L16:C2", "target": "Бонус уміння: Орлине око"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L16:C3", "target": "За кожен рівень героя надає 5% бонусу до ефекту вміння «Орлине око»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L17:C1", "target": "Молитва"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L17:C2", "target": "Бонус заклинання: Молитва"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L17:C3", "target": "Чаклує «Молитва» з підвищеною ефективністю залежно від рівня героя відносно рівня цільової істоти (бонус більший для слабших істот)."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L18:C1", "target": "+350 золота"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L18:C2", "target": "+350 золота на день"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L18:C3", "target": "Збільшує прибуток королівства на 350 золота на день."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L19:C1", "target": "Обладунки"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L19:C2", "target": "Бонус уміння: Обладунки"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L19:C3", "target": "За кожен рівень героя надає 5% бонусу до ефекту вміння «Обладунки»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L20:C1", "target": "Гноми"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L20:C2", "target": "Бонус істот: Гноми"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L20:C3", "target": "Підвищує атаку й захист істот «Гноми» або «Бойові гноми» за кожен рівень героя понад 2-й."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L21:C1", "target": "+350 золота"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L21:C2", "target": "+350 золота на день"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L21:C3", "target": "Збільшує прибуток королівства на 350 золота на день."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L22:C1", "target": "Дендроїди"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L22:C2", "target": "Бонус істот: Дендроїди"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L22:C3", "target": "Підвищує атаку й захист істот «Дендроїди-вартові» або «Дендроїди-воїни» за кожен рівень героя понад 5-й."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L23:C1", "target": "Опір"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L23:C2", "target": "Бонус уміння: Опір"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L23:C3", "target": "За кожен рівень героя надає 5% бонусу до ефекту вміння «Опір»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L24:C1", "target": "Ельфи"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L24:C2", "target": "Бонус істот: Ельфи"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L24:C3", "target": "Підвищує атаку й захист істот «Лісові ельфи» або «Великі ельфи» за кожен рівень героя понад 3-й."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L25:C1", "target": "Єдинороги"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L25:C2", "target": "Бонус істот: Єдинороги"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L25:C3", "target": "Підвищує атаку й захист істот «Єдинороги» або «Бойові єдинороги» за кожен рівень героя понад 6-й."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L26:C1", "target": "Логістика"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L26:C2", "target": "Бонус уміння: Логістика"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L26:C3", "target": "За кожен рівень героя надає 5% бонусу до ефекту вміння «Логістика»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L27:C1", "target": "Винищувач"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L27:C2", "target": "Бонус заклинання: Винищувач"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L27:C3", "target": "Чаклує «Винищувач» з підвищеною ефективністю залежно від рівня героя відносно рівня цільової істоти (бонус більший для слабших істот)."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L28:C1", "target": "Зцілення"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L28:C2", "target": "Бонус заклинання: Зцілення"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L28:C3", "target": "Чаклує «Зцілення» з підвищеною ефективністю залежно від рівня героя відносно рівня цільової істоти (бонус більший для слабших істот)."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L29:C1", "target": "Інтелект"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L29:C2", "target": "Бонус уміння: Інтелект"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L29:C3", "target": "За кожен рівень героя надає 5% бонусу до ефекту вміння «Інтелект»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L30:C1", "target": "Перша допомога"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L30:C2", "target": "Бонус уміння: Перша допомога"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L30:C3", "target": "За кожен рівень героя надає 5% бонусу до ефекту вміння «Перша допомога»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L31:C1", "target": "Орлине око"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L31:C2", "target": "Бонус уміння: Орлине око"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L31:C3", "target": "За кожен рівень героя надає 5% бонусу до ефекту вміння «Орлине око»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L32:C1", "target": "Фортуна"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L32:C2", "target": "Бонус заклинання: Фортуна"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L32:C3", "target": "Чаклує «Фортуна» з підвищеною ефективністю залежно від рівня героя відносно рівня цільової істоти (бонус більший для слабших істот)."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L33:C1", "target": "Крижана стріла"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L33:C2", "target": "Бонус заклинання: Крижана стріла"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L33:C3", "target": "Чаклує «Крижана стріла» з підвищеною ефективністю залежно від рівня героя відносно рівня цільової істоти (бонус більший для слабших істот)."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L34:C1", "target": "Пегаси"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L34:C2", "target": "Бонус істот: Пегаси"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L34:C3", "target": "Підвищує атаку й захист істот «Пегаси» або «Срібні пегаси» за кожен рівень героя понад 4-й."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L35:C1", "target": "Гаргульї"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L35:C2", "target": "Бонус істот: Гаргульї"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L35:C3", "target": "Підвищує атаку й захист істот «Кам’яні гаргульї» або «Обсидіанові гаргульї» за кожен рівень героя понад 2-й."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L36:C1", "target": "Джини"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L36:C2", "target": "Бонус істот: Джини"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L36:C3", "target": "Підвищує атаку й захист істот «Джини» або «Володарі джинів» за кожен рівень героя понад 5-й."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L37:C1", "target": "Големи"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L37:C2", "target": "Бонус істот: Големи"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L37:C3", "target": "Підвищує атаку й захист істот «Кам’яні големи» або «Залізні големи» за кожен рівень героя понад 3-й."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L38:C1", "target": "Обладунки"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L38:C2", "target": "Бонус уміння: Обладунки"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L38:C3", "target": "За кожен рівень героя надає 5% бонусу до ефекту вміння «Обладунки»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L39:C1", "target": "Баліста"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L39:C2", "target": "Бонус артилерії: Баліста"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L39:C3", "target": "Підвищує атаку й захист істот «Баліста» за кожен рівень героя понад 4-й."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L40:C1", "target": "Наги"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L40:C2", "target": "Бонус істот: Наги"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L40:C3", "target": "Підвищує атаку й захист істот «Наги» або «Королеви наг» за кожен рівень героя понад 6-й."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L41:C1", "target": "+1 ртуті"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L41:C2", "target": "+1 ртуті на день"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L41:C3", "target": "Збільшує щоденний видобуток ресурсу «Ртуть» на 1."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L42:C1", "target": "Джини"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L42:C2", "target": "Бонус істот: Джини"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L42:C3", "target": "Підвищує атаку й захист істот «Джини» або «Володарі джинів» за кожен рівень героя понад 5-й."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L43:C1", "target": "Гіпноз"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L43:C2", "target": "Бонус заклинання: Гіпноз"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L43:C3", "target": "Чаклує «Гіпноз» з підвищеною ефективністю залежно від рівня героя відносно рівня цільової істоти (бонус більший для слабших істот)."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L44:C1", "target": "Містицизм"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L44:C2", "target": "Бонус уміння: Містицизм"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L44:C3", "target": "За кожен рівень героя надає 5% бонусу до ефекту вміння «Містицизм»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L45:C1", "target": "Орлине око"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L45:C2", "target": "Бонус уміння: Орлине око"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L45:C3", "target": "За кожен рівень героя надає 5% бонусу до ефекту вміння «Орлине око»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L46:C1", "target": "Фортуна"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L46:C2", "target": "Бонус заклинання: Фортуна"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L46:C3", "target": "Чаклує «Фортуна» з підвищеною ефективністю залежно від рівня героя відносно рівня цільової істоти (бонус більший для слабших істот)."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L47:C1", "target": "Маги"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L47:C2", "target": "Бонус істот: Маги"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L47:C3", "target": "Підвищує атаку й захист істот «Маги» або «Архімаги» за кожен рівень героя понад 4-й."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L48:C1", "target": "Ланц. блискавка"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L48:C2", "target": "Бонус заклинання: Ланцюгова блискавка"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L48:C3", "target": "Чаклує «Ланцюгова блискавка» з підвищеною ефективністю залежно від рівня героя відносно рівня цільової істоти (бонус більший для слабших істот)."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L49:C1", "target": "Прискорення"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L49:C2", "target": "Бонус заклинання: Прискорення"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L49:C3", "target": "Чаклує «Прискорення» з підвищеною ефективністю залежно від рівня героя відносно рівня цільової істоти (бонус більший для слабших істот)."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L50:C1", "target": "+350 золота"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L50:C2", "target": "+350 золота на день"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L50:C3", "target": "Збільшує прибуток королівства на 350 золота на день."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L51:C1", "target": "Пекельні гончаки"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L51:C2", "target": "Бонус істот: Пекельні гончаки"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L51:C3", "target": "Підвищує атаку й захист істот «Пекельні гончаки» або «Цербери» за кожен рівень героя понад 3-й."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L52:C1", "target": "Іфрити"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L52:C2", "target": "Бонус істот: Іфрити"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L52:C3", "target": "Підвищує атаку й захист істот «Іфрити» або «Султани іфритів» за кожен рівень героя понад 6-й."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L53:C1", "target": "Демони"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L53:C2", "target": "Бонус істот: Демони"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L53:C3", "target": "Підвищує атаку й захист істот «Демони» або «Рогаті демони» за кожен рівень героя понад 4-й."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L54:C1", "target": "Біси"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L54:C2", "target": "Бонус істот: Біси"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L54:C3", "target": "Підвищує атаку й захист істот «Біси» або «Фамільяри» за кожен рівень героя понад 1-й."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L55:C1", "target": "+350 золота"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L55:C2", "target": "+350 золота на день"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L55:C3", "target": "Збільшує прибуток королівства на 350 золота на день."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L56:C1", "target": "Гоги"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L56:C2", "target": "Бонус істот: Гоги"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L56:C3", "target": "Підвищує атаку й захист істот «Гоги» або «Магоги» за кожен рівень героя понад 2-й."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L57:C1", "target": "Баліста"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L57:C2", "target": "Бонус артилерії: Баліста"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L57:C3", "target": "Підвищує атаку й захист істот «Баліста» за кожен рівень героя понад 4-й."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L58:C1", "target": "Пек. мучителі"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L58:C2", "target": "Бонус істот: Пекельні мучителі"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L58:C3", "target": "Підвищує атаку й захист істот «Пекельні мучителі» або «Володарі безодні» за кожен рівень героя понад 5-й."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L59:C1", "target": "Інтелект"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L59:C2", "target": "Бонус уміння: Інтелект"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L59:C3", "target": "За кожен рівень героя надає 5% бонусу до ефекту вміння «Інтелект»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L60:C1", "target": "Пекло"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L60:C2", "target": "Бонус заклинання: Пекло"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L60:C3", "target": "Чаклує «Пекло» з підвищеною ефективністю залежно від рівня героя відносно рівня цільової істоти (бонус більший для слабших істот)."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L61:C1", "target": "Містицизм"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L61:C2", "target": "Бонус уміння: Містицизм"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L61:C3", "target": "За кожен рівень героя надає 5% бонусу до ефекту вміння «Містицизм»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L62:C1", "target": "Слабкість"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L62:C2", "target": "Бонус заклинання: Слабкість"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L62:C3", "target": "Чаклує «Слабкість» з підвищеною ефективністю залежно від рівня героя відносно рівня цільової істоти (бонус більший для слабших істот)."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L63:C1", "target": "+1 сірки"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L63:C2", "target": "+1 сірки на день"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L63:C3", "target": "Збільшує щоденний видобуток ресурсу «Сірка» на 1."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L64:C1", "target": "Жага крові"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L64:C2", "target": "Бонус заклинання: Жага крові"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L64:C3", "target": "Чаклує «Жага крові» з підвищеною ефективністю залежно від рівня героя відносно рівня цільової істоти (бонус більший для слабших істот)."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L65:C1", "target": "Чаклунство"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L65:C2", "target": "Бонус уміння: Чаклунство"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L65:C3", "target": "За кожен рівень героя надає 5% бонусу до ефекту вміння «Чаклунство»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L66:C1", "target": "Вогняна куля"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L66:C2", "target": "Бонус заклинання: Вогняна куля"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L66:C3", "target": "Чаклує «Вогняна куля» з підвищеною ефективністю залежно від рівня героя відносно рівня цільової істоти (бонус більший для слабших істот)."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L67:C1", "target": "Ходячі мерці"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L67:C2", "target": "Бонус істот: Ходячі мерці"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L67:C3", "target": "Підвищує атаку й захист істот «Ходячі мерці» або «Зомбі» за кожен рівень героя понад 2-й."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L68:C1", "target": "Вампіри"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L68:C2", "target": "Бонус істот: Вампіри"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L68:C3", "target": "Підвищує атаку й захист істот «Вампіри» або «Володарі вампірів» за кожен рівень героя понад 4-й."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L69:C1", "target": "Лічі"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L69:C2", "target": "Бонус істот: Лічі"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L69:C3", "target": "Підвищує атаку й захист істот «Лічі» або «Могутні лічі» за кожен рівень героя понад 5-й."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L70:C1", "target": "Могильні духи"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L70:C2", "target": "Бонус істот: Могильні духи"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L70:C3", "target": "Підвищує атаку й захист істот «Могильні духи» або «Привиди» за кожен рівень героя понад 3-й."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L71:C1", "target": "Чорні лицарі"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L71:C2", "target": "Бонус істот: Чорні лицарі"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L71:C3", "target": "Підвищує атаку й захист істот «Чорні лицарі» або «Лицарі жаху» за кожен рівень героя понад 6-й."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L72:C1", "target": "Некромантія"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L72:C2", "target": "Бонус уміння: Некромантія"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L72:C3", "target": "За кожен рівень героя надає 5% бонусу до ефекту вміння «Некромантія»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L73:C1", "target": "+350 золота"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L73:C2", "target": "+350 золота на день"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L73:C3", "target": "Збільшує прибуток королівства на 350 золота на день."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L74:C1", "target": "Скелети"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L74:C2", "target": "Бонус істот: Скелети"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L74:C3", "target": "Підвищує атаку й захист істот «Скелети» або «Скелети-воїни» за кожен рівень героя понад 1-й."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L75:C1", "target": "Хвиля смерті"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L75:C2", "target": "Бонус заклинання: Хвиля смерті"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L75:C3", "target": "Чаклує «Хвиля смерті» з підвищеною ефективністю залежно від рівня героя відносно рівня цільової істоти (бонус більший для слабших істот)."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L76:C1", "target": "Метеоритний дощ"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L76:C2", "target": "Бонус заклинання: Метеоритний дощ"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L76:C3", "target": "Чаклує «Метеоритний дощ» з підвищеною ефективністю залежно від рівня героя відносно рівня цільової істоти (бонус більший для слабших істот)."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L77:C1", "target": "Чаклунство"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L77:C2", "target": "Бонус уміння: Чаклунство"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L77:C3", "target": "За кожен рівень героя надає 5% бонусу до ефекту вміння «Чаклунство»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L78:C1", "target": "Орлине око"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L78:C2", "target": "Бонус уміння: Орлине око"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L78:C3", "target": "За кожен рівень героя надає 5% бонусу до ефекту вміння «Орлине око»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L79:C1", "target": "Підняття нежиті"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L79:C2", "target": "Бонус заклинання: Підняття нежиті"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L79:C3", "target": "Чаклує «Підняття нежиті» з підвищеною ефективністю залежно від рівня героя відносно рівня цільової істоти (бонус більший для слабших істот)."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L80:C1", "target": "Кам’яна шкіра"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L80:C2", "target": "Бонус заклинання: Кам’яна шкіра"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L80:C3", "target": "Чаклує «Кам’яна шкіра» з підвищеною ефективністю залежно від рівня героя відносно рівня цільової істоти (бонус більший для слабших істот)."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L81:C1", "target": "Некромантія"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L81:C2", "target": "Бонус уміння: Некромантія"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L81:C3", "target": "За кожен рівень героя надає 5% бонусу до ефекту вміння «Некромантія»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L82:C1", "target": "+350 золота"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L82:C2", "target": "+350 золота на день"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L82:C3", "target": "Збільшує прибуток королівства на 350 золота на день."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L83:C1", "target": "Гарпії"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L83:C2", "target": "Бонус істот: Гарпії"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L83:C3", "target": "Підвищує атаку й захист істот «Гарпії» або «Гарпії-відьми» за кожен рівень героя понад 2-й."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L84:C1", "target": "Баліста"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L84:C2", "target": "Бонус артилерії: Баліста"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L84:C3", "target": "Підвищує атаку й захист істот «Баліста» за кожен рівень героя понад 4-й."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L85:C1", "target": "Мінотаври"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L85:C2", "target": "Бонус істот: Мінотаври"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L85:C3", "target": "Підвищує атаку й захист істот «Мінотаври» або «Королі мінотаврів» за кожен рівень героя понад 5-й."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L86:C1", "target": "Споглядачі"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L86:C2", "target": "Бонус істот: Споглядачі"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L86:C3", "target": "Підвищує атаку й захист істот «Споглядачі» або «Лихі очі» за кожен рівень героя понад 2-й."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L87:C1", "target": "+350 золота"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L87:C2", "target": "+350 золота на день"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L87:C3", "target": "Збільшує прибуток королівства на 350 золота на день."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L88:C1", "target": "Логістика"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L88:C2", "target": "Бонус уміння: Логістика"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L88:C3", "target": "За кожен рівень героя надає 5% бонусу до ефекту вміння «Логістика»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L89:C1", "target": "Мантикори"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L89:C2", "target": "Бонус істот: Мантикори"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L89:C3", "target": "Підвищує атаку й захист істот «Мантикори» або «Скорпікори» за кожен рівень героя понад 6-й."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L90:C1", "target": "Троглодити"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L90:C2", "target": "Бонус істот: Троглодити"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L90:C3", "target": "Підвищує атаку й захист істот «Троглодити» або «Пекельні троглодити» за кожен рівень героя понад 1-й."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L91:C1", "target": "Воскресіння"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L91:C2", "target": "Бонус заклинання: Воскресіння"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L91:C3", "target": "Чаклує «Воскресіння» з підвищеною ефективністю залежно від рівня героя відносно рівня цільової істоти (бонус більший для слабших істот)."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L92:C1", "target": "Містицизм"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L92:C2", "target": "Бонус уміння: Містицизм"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L92:C3", "target": "За кожен рівень героя надає 5% бонусу до ефекту вміння «Містицизм»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L93:C1", "target": "Чаклунство"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L93:C2", "target": "Бонус уміння: Чаклунство"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L93:C3", "target": "За кожен рівень героя надає 5% бонусу до ефекту вміння «Чаклунство»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L94:C1", "target": "Воскресіння"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L94:C2", "target": "Бонус заклинання: Воскресіння"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L94:C3", "target": "Чаклує «Воскресіння» з підвищеною ефективністю залежно від рівня героя відносно рівня цільової істоти (бонус більший для слабших істот)."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L95:C1", "target": "Орлине око"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L95:C2", "target": "Бонус уміння: Орлине око"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L95:C3", "target": "За кожен рівень героя надає 5% бонусу до ефекту вміння «Орлине око»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L96:C1", "target": "Метеоритний дощ"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L96:C2", "target": "Бонус заклинання: Метеоритний дощ"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L96:C3", "target": "Чаклує «Метеоритний дощ» з підвищеною ефективністю залежно від рівня героя відносно рівня цільової істоти (бонус більший для слабших істот)."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L97:C1", "target": "+1 кристалів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L97:C2", "target": "+1 кристалів на день"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L97:C3", "target": "Збільшує щоденний видобуток ресурсу «Кристали» на 1."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L98:C1", "target": "Кам’яна шкіра"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L98:C2", "target": "Бонус заклинання: Кам’яна шкіра"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L98:C3", "target": "Чаклує «Кам’яна шкіра» з підвищеною ефективністю залежно від рівня героя відносно рівня цільової істоти (бонус більший для слабших істот)."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L99:C1", "target": "Циклопи"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L99:C2", "target": "Бонус істот: Циклопи"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L99:C3", "target": "Підвищує атаку й захист істот «Циклопи» або «Королі циклопів» за кожен рівень героя понад 6-й."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L100:C1", "target": "Баліста"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L100:C2", "target": "Бонус артилерії: Баліста"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L100:C3", "target": "Підвищує атаку й захист істот «Баліста» за кожен рівень героя понад 4-й."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L101:C1", "target": "Орки"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L101:C2", "target": "Бонус істот: Орки"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L101:C3", "target": "Підвищує атаку й захист істот «Орки» або «Вожді орків» за кожен рівень героя понад 3-й."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L102:C1", "target": "Птахи Рух"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L102:C2", "target": "Бонус істот: Птахи Рух"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L102:C3", "target": "Підвищує атаку й захист істот «Птахи Рух» або «Громові птахи» за кожен рівень героя понад 5-й."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L103:C1", "target": "Гобліни"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L103:C2", "target": "Бонус істот: Гобліни"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L103:C3", "target": "Підвищує атаку й захист істот «Гобліни» або «Гобгобліни» за кожен рівень героя понад 1-й."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L104:C1", "target": "Огри"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L104:C2", "target": "Бонус істот: Огри"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L104:C3", "target": "Підвищує атаку й захист істот «Огри» або «Огри-маги» за кожен рівень героя понад 4-й."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L105:C1", "target": "Напад"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L105:C2", "target": "Бонус уміння: Напад"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L105:C3", "target": "За кожен рівень героя надає 5% бонусу до ефекту вміння «Напад»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L106:C1", "target": "Вовчі вершники"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L106:C2", "target": "Бонус істот: Вовчі вершники"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L106:C3", "target": "Підвищує атаку й захист істот «Вовчі вершники» або «Вовчі нальотники» за кожен рівень героя понад 2-й."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L107:C1", "target": "Чаклунство"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L107:C2", "target": "Бонус уміння: Чаклунство"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L107:C3", "target": "За кожен рівень героя надає 5% бонусу до ефекту вміння «Чаклунство»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L108:C1", "target": "Огри"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L108:C2", "target": "Бонус істот: Огри"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L108:C3", "target": "Підвищує атаку й захист істот «Огри» або «Огри-маги» за кожен рівень героя понад 4-й."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L109:C1", "target": "Логістика"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L109:C2", "target": "Бонус уміння: Логістика"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L109:C3", "target": "За кожен рівень героя надає 5% бонусу до ефекту вміння «Логістика»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L110:C1", "target": "Прискорення"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L110:C2", "target": "Бонус заклинання: Прискорення"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L110:C3", "target": "Чаклує «Прискорення» з підвищеною ефективністю залежно від рівня героя відносно рівня цільової істоти (бонус більший для слабших істот)."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L111:C1", "target": "Влучність"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L111:C2", "target": "Бонус заклинання: Влучність"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L111:C3", "target": "Чаклує «Влучність» з підвищеною ефективністю залежно від рівня героя відносно рівня цільової істоти (бонус більший для слабших істот)."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L112:C1", "target": "Напад"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L112:C2", "target": "Бонус уміння: Напад"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L112:C3", "target": "За кожен рівень героя надає 5% бонусу до ефекту вміння «Напад»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L113:C1", "target": "Орлине око"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L113:C2", "target": "Бонус уміння: Орлине око"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L113:C3", "target": "За кожен рівень героя надає 5% бонусу до ефекту вміння «Орлине око»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L114:C1", "target": "+1 самоцвітів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L114:C2", "target": "+1 самоцвітів на день"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L114:C3", "target": "Збільшує щоденний видобуток ресурсу «Самоцвіти» на 1."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L115:C1", "target": "Василіски"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L115:C2", "target": "Бонус істот: Василіски"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L115:C3", "target": "Підвищує атаку й захист істот «Василіски» або «Великі василіски» за кожен рівень героя понад 4-й."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L116:C1", "target": "Гноли"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L116:C2", "target": "Бонус істот: Гноли"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L116:C3", "target": "Підвищує атаку й захист істот «Гноли» або «Гноли-мародери» за кожен рівень героя понад 1-й."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L117:C1", "target": "Ящеролюди"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L117:C2", "target": "Бонус істот: Ящеролюди"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L117:C3", "target": "Підвищує атаку й захист істот «Ящеролюди» або «Ящери-воїни» за кожен рівень героя понад 2-й."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L118:C1", "target": "Обладунки"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L118:C2", "target": "Бонус уміння: Обладунки"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L118:C3", "target": "За кожен рівень героя надає 5% бонусу до ефекту вміння «Обладунки»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L119:C1", "target": "Горгони"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L119:C2", "target": "Бонус істот: Горгони"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L119:C3", "target": "Підвищує атаку й захист істот «Горгони» або «Могутні горгони» за кожен рівень героя понад 5-й."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L120:C1", "target": "Змієкрилі"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L120:C2", "target": "Бонус істот: Змієкрилі"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L120:C3", "target": "Підвищує атаку й захист істот «Змієкрилі» або «Драконокрилі» за кожен рівень героя понад 3-й."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L121:C1", "target": "Баліста"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L121:C2", "target": "Бонус артилерії: Баліста"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L121:C3", "target": "Підвищує атаку й захист істот «Баліста» за кожен рівень героя понад 4-й."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L122:C1", "target": "Виверни"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L122:C2", "target": "Бонус істот: Виверни"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L122:C3", "target": "Підвищує атаку й захист істот «Виверни» або «Королівські виверни» за кожен рівень героя понад 6-й."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L123:C1", "target": "Слабкість"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L123:C2", "target": "Бонус заклинання: Слабкість"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L123:C3", "target": "Чаклує «Слабкість» з підвищеною ефективністю залежно від рівня героя відносно рівня цільової істоти (бонус більший для слабших істот)."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L124:C1", "target": "Містицизм"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L124:C2", "target": "Бонус уміння: Містицизм"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L124:C3", "target": "За кожен рівень героя надає 5% бонусу до ефекту вміння «Містицизм»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L125:C1", "target": "Мореплавство"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L125:C2", "target": "Бонус уміння: Мореплавство"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L125:C3", "target": "За кожен рівень героя надає 5% бонусу до ефекту вміння «Мореплавство»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L126:C1", "target": "Перша допомога"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L126:C2", "target": "Бонус уміння: Перша допомога"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L126:C3", "target": "За кожен рівень героя надає 5% бонусу до ефекту вміння «Перша допомога»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L127:C1", "target": "Кам’яна шкіра"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L127:C2", "target": "Бонус заклинання: Кам’яна шкіра"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L127:C3", "target": "Чаклує «Кам’яна шкіра» з підвищеною ефективністю залежно від рівня героя відносно рівня цільової істоти (бонус більший для слабших істот)."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L128:C1", "target": "Чаклунство"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L128:C2", "target": "Бонус уміння: Чаклунство"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L128:C3", "target": "За кожен рівень героя надає 5% бонусу до ефекту вміння «Чаклунство»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L129:C1", "target": "Інтелект"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L129:C2", "target": "Бонус уміння: Інтелект"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L129:C3", "target": "За кожен рівень героя надає 5% бонусу до ефекту вміння «Інтелект»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L130:C1", "target": "Орлине око"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L130:C2", "target": "Бонус уміння: Орлине око"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroSpec.txt:L130:C3", "target": "За кожен рівень героя надає 5% бонусу до ефекту вміння «Орлине око»."}

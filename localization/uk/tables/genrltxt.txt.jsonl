@@ -1,0 +1,724 @@
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L2:C1", "target": "Не вдалося додати менеджер!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L3:C1", "target": "%s більше не отримує досвіду в цьому сценарії, але, ймовірно, перейде до наступного."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L4:C1", "target": "{Рівень %d}\n\n{Наступний рівень:} %d\n{Поточний досвід:} %d"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L8:C1", "target": "%d/день"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L9:C1", "target": "або"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L10:C1", "target": "%s зазнає поразки!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L11:C1", "target": "%s, ви втратили останнє місто. Якщо протягом наступного тижня не захопите інше, ви вибудете з гри."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L12:C1", "target": "%s, ваші герої полишають вас, і вас виганяють із цих земель."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L13:C1", "target": "Гравця %s полишили герої, і його вигнано з цих земель."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L14:C1", "target": "Не вдалося зберегти гру як «%s»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L15:C1", "target": "Помилка відкриття файла %s!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L17:C1", "target": "Ви справді бажаєте розпустити цей загін?"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L18:C1", "target": "Хід гравця %s."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L19:C1", "target": "Помилка отримання даних. Спробувати ще?"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L20:C1", "target": "%s, %s"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L21:C1", "target": "Найняти"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L22:C1", "target": "У гарнізоні немає місця для цього загону."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L23:C1", "target": "Під вашим командуванням уже є %d героїв у поході."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L24:C1", "target": "Цей герой не має війська. Щоб вирушити в небезпечну подорож, герой повинен мати хоча б один загін."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L25:C1", "target": "Якість відео"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L26:C1", "target": "Цей предмет не можна передати."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L27:C1", "target": "Ви справді бажаєте звільнити цього героя?"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L28:C1", "target": "Оберіть ціль заклинання"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L29:C1", "target": "Неприпустима точка телепортації"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L30:C1", "target": "Телепортувати сюди"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L31:C1", "target": "Чаклувати: %s"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L32:C1", "target": "Чаклувати «%s» на ціль: %s"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L33:C1", "target": "Ви справді бажаєте відступити?"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L34:C1", "target": "Недостатньо золота!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L35:C1", "target": "Ви захопили ворожий артефакт!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L36:C1", "target": "Немає"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L37:C1", "target": "%s заявляє:\n\n«Я прийму вашу капітуляцію та дозволю вам і вашому війську безпечно піти за %d золота»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L40:C1", "target": "Високий бойовий дух дає загону «%s» ще одну дію."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L41:C1", "target": "Через низький бойовий дух загін «%s» завмирає в паніці."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L42:C1", "target": "Звільніть місце у війську для загону: %s"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L43:C1", "target": "Атакувати: %s (шкода: %s)"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L44:C1", "target": "Стріляти: %s (залишився 1 постріл, шкода: %s)"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L45:C1", "target": "Опис кампанії:"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L46:C1", "target": "Зараз діє: %s."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L47:C1", "target": "Назва сеансу"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L48:C1", "target": "Ім’я користувача"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L49:C1", "target": "істота"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L50:C1", "target": "істот"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L51:C1", "target": "Загін «%s» спіткала невдача"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L52:C1", "target": "Загону «%s» усміхається удача"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L53:C1", "target": "Скарб"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L54:C1", "target": "Гравця %s атакують! Ціль: %s"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L55:C1", "target": "Місто"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L56:C1", "target": "Герой"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L57:C1", "target": "Вікно міста"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L58:C1", "target": "Неможливо збудувати ще один човен"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L59:C1", "target": "Потрібно:"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L61:C1", "target": "{Карта світу}\n\nЦе зменшений огляд світу. Натисніть у будь-якій точці цього вікна, щоб перейти до неї на карті пригод, або перетягуйте рамку, щоб прокручувати карту."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L64:C1", "target": "Деякі герої ще можуть рухатися. Ви справді бажаєте завершити хід?"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L65:C1", "target": "Розкопки артефактів займають цілий день. Спробуйте завтра."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L66:C1", "target": "У героя немає місця для ще одного артефакту!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L67:C1", "target": "Вітаємо! Після багатьох годин розкопок ваш герой знаходить "}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L68:C1", "target": "Тут нічого немає.\nДе ж воно може бути?"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L70:C1", "target": "Спробуйте пошукати на суходолі!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L71:C1", "target": "Незвідана територія"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L72:C1", "target": "Міс."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L73:C1", "target": "Тиж."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L74:C1", "target": "День"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L75:C1", "target": "Натисніть на ворога правою кнопкою миші, щоб переглянути відомості про нього."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L76:C1", "target": "затримка=%dмс"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L77:C1", "target": "Ви справді бажаєте почати спочатку?\n(Поточну гру буде втрачено)"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L79:C1", "target": "Ви справді бажаєте завантажити іншу гру?\n(Поточну гру буде втрачено)"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L81:C1", "target": "Ви справді бажаєте вийти?"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L82:C1", "target": "Просторова брама не спрацювала!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L83:C1", "target": "Оберіть бонус:"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L84:C1", "target": "затримка"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L85:C1", "target": "перевірка затримки до %s..."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L86:C1", "target": "перевірка затримки до всіх..."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L87:C1", "target": "Очки"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L89:C1", "target": "{Початковий герой}"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L90:C1", "target": "{Спеціалізація героя}"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L91:C1", "target": "{Відповідні істоти}"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L92:C1", "target": "{Фракція міста}"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L93:C1", "target": "Помилка надсилання даних. Спробувати ще?"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L94:C1", "target": "Для багатокористувацької гри потрібно щонайменше 2 гравці. Перевірте додаткові параметри або оберіть іншу карту."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L95:C1", "target": "{Артефакт як бонус}"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L96:C1", "target": "{Золото як бонус}"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L97:C1", "target": "{Ресурси як бонус}"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L98:C1", "target": "{Випадковий бонус}"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L100:C1", "target": "Армагеддон завдає %d шкоди."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L101:C1", "target": "5–10 деревини / 5–10 руди"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L102:C1", "target": "Випадковий артефакт буде споряджено на вашого початкового героя"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L103:C1", "target": "Руйнівний промінь знижує захист на %d."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L104:C1", "target": "На початку гри до скарбниці вашого королівства додається 500–1000 золота"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L105:C1", "target": "На початку гри до запасів вашого королівства додається 5–10 деревини та 5–10 руди"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L106:C1", "target": "Початковий бонус обирається випадково: золото, деревина й руда або артефакт"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L107:C1", "target": "Ви вибули з гри!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L108:C1", "target": "Вітаємо!\nВаш результат буде внесено до Зали слави\n\nВведіть своє ім’я."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L112:C1", "target": "Спробуйте пошукати на вільній ділянці."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L113:C1", "target": "Надсилання даних"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L114:C1", "target": "Отримання даних"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L116:C1", "target": "{Випадковий герой}"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L117:C1", "target": "Початковий герой випадково обирається з класів, що відповідають показаному початковому місту"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L118:C1", "target": "{Випадкове місто}"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L119:C1", "target": "Початкове місто випадково обирається з восьми типів міст"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L120:C1", "target": "%s капітулює й отримує право безпечно піти за %d золота."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L121:C1", "target": "Компакт-диск Heroes III не знайдено!\n\nДля окремих сценаріїв, кампаній і створення багатокористувацької гри потрібен диск Heroes III.  \n\nДля приєднання до багатокористувацької гри іншого гравця диск не потрібен — можна продовжити.\n\nЯкщо ви бажаєте грати в окремий сценарій або кампанію, вийдіть із гри, вставте диск Heroes III й запустіть гру знову."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L128:C1", "target": "Автозбереження..."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L130:C1", "target": "{Вікно стану}\n\nЦе вікно показує стан героя або королівства, а також дату. Натискайте тут лівою кнопкою миші, щоб перемикати показувані відомості."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L133:C1", "target": "Кордон"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L134:C1", "target": "%s поглинає %d мани із заклинання."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L135:C1", "target": "%s поглинають %d мани із заклинання."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L136:C1", "target": "Не вдалося перейти до каталогу Heroes III. Запустіть програму встановлення."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L137:C1", "target": "Не вдалося знайти файли даних Heroes III. Запустіть програму встановлення."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L138:C1", "target": "Герої мої, ворогів розсіяно, їхні замки зруйновано й спустошено. Велику кампанію завершено, і я стою перед вами як беззаперечний Верховний король!\n\nМи здобули перемогу за %d днів!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L141:C1", "target": "Піднято з мертвих: %d. Істоти: %s!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L142:C1", "target": "Піднято з мертвих: %d. Істота: %s!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L143:C1", "target": "Одна істота «%s» гине під жахливим поглядом істот «%s»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L144:C1", "target": "Загиблих: %d із загону «%s», від жахливого погляду істот «%s»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L145:C1", "target": "%s переходить в оборону\nй отримує +%d до захисту"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L147:C1", "target": "%s переходять в оборону\nй отримують +%d до захисту"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L149:C1", "target": "%s досвіду"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L150:C1", "target": "Найближче місто зайняте. Заклинання не спрацювало!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L151:C1", "target": "Немає доступного міста. Заклинання не спрацювало!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L152:C1", "target": "Герой надто втомився, щоб чаклувати це заклинання сьогодні. Спробуйте завтра."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L153:C1", "target": "Лише герой у гостях може користуватися міською брамою."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L154:C1", "target": "У вас немає героя, який міг би чаклувати."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L155:C1", "target": "Цього раунду ваш герой уже чаклував заклинання."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L156:C1", "target": "Бажаєте врятувати військо героя %s за %d золота?"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L157:C1", "target": "Не вдалося ініціалізувати пристрої введення. Можлива проблема з мишею або клавіатурою."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L158:C1", "target": "Не вдалося ініціалізувати звук."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L159:C1", "target": "Не вдалося ініціалізувати мишу."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L160:C1", "target": "Не вдалося ініціалізувати віконну систему. Можлива помилка пам’яті або диска."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L161:C1", "target": "%s знаходить покинуту корабельню. На жаль, спуск до води заблоковано, і будувати кораблі тут неможливо."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L162:C1", "target": "Заклинання не спрацювало! Для його застосування герой має бути на суходолі."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L163:C1", "target": "%s вичікує кращої миті для дії."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L164:C1", "target": "%s вичікують кращої миті для дії."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L165:C1", "target": "%s, рівень %d, %s"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L166:C1", "target": "Герой %s завдяки глибокому вивченню магії "}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L167:C1", "target": "вивчає "}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L168:C1", "target": " і "}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L169:C1", "target": " у героя %s"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L170:C1", "target": "чинять опір"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L171:C1", "target": "чинить опір"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L172:C1", "target": "Завдяки темному мистецтву некромантії ваш герой підіймає %d загиблих ворогів, які служитимуть йому скелетами."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L173:C1", "target": "Завдяки темному мистецтву некромантії ваш герой підіймає одного загиблого ворога, який служитиме йому скелетом."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L174:C1", "target": "навчає заклинань "}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L175:C1", "target": " героя %s"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L176:C1", "target": "{Очки мани}\n\nМана потрібна для чаклування. Її максимальний запас дорівнює вашим знанням, помноженим на 10. Особливі події або місця іноді дозволяють перевищити цей максимум."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L179:C1", "target": "Цифровий звук зараз недоступний у цій системі."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L180:C1", "target": "Баліста"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L181:C1", "target": "Ваш наплічник заповнений."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L182:C1", "target": "На жаль, предмет «%s» надто великий для вашого наплічника."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L183:C1", "target": "\n\nЗнищено: %s."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L186:C1", "target": "\n\nХарактеристики об’єкта «%s»: атака %d, шкода %d–%d."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L189:C1", "target": "Переглянути відомості про стрілецьку вежу."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L190:C1", "target": "Пропоную %d %s ресурсу «%s» за %d %s ресурсу «%s»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L191:C1", "target": "Ринок"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L192:C1", "target": "Торговий пост"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L193:C1", "target": "одиниць"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L194:C1", "target": "одиниця"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L195:C1", "target": "Вам пощастило з ціною. На цій угоді я нічого не зароблю. Може, вас зацікавить щось іще?"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L196:C1", "target": "Погляньте на наш чудовий крам. Щоб запропонувати обмін, натисніть на те, що віддаєте, і на те, що бажаєте отримати."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L197:C1", "target": "н/д"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L198:C1", "target": "Можу передати %s гравцеві кольору: %s."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L199:C1", "target": "Бажаєте передати ще якісь ресурси?"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L200:C1", "target": "Щоб передати ресурси іншому гравцеві, натисніть на потрібний ресурс і оберіть одержувача."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L201:C1", "target": "Доступно для обміну"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L202:C1", "target": "Гравці"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L203:C1", "target": "%s захищає загін «%s»"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L204:C1", "target": "Заклинання «%s» можна застосувати лише до ворожих істот"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L205:C1", "target": "1-й рів."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L206:C1", "target": "2-й рів."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L207:C1", "target": "3-й рів."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L208:C1", "target": "4-й рів."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L209:C1", "target": "5-й рів."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L210:C1", "target": "Заклинання «%s» можна застосувати лише до дружніх істот"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L211:C1", "target": "Введіть IP-адресу господаря гри.\n(наприклад, 220.415.119.223)"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L213:C1", "target": "Заклинання «%s» не діє на ціль «%s»"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L214:C1", "target": "%s мають невразливість до заклинання «%s»"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L215:C1", "target": "Тут немає місця для загону: %s"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L216:C1", "target": "Землетрус не допоможе, якщо немає міських мурів, які можна пошкодити."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L217:C1", "target": "У бою ваш герой уже має %d загонів і не може прийняти більше."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L218:C1", "target": "Атака\nЗахист\nСила\nЗнання"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L222:C1", "target": "Це заклинання ні на кого не вплине!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L223:C1", "target": "Заклинання «%s» завдає %d шкоди\nвсім істотам нежиті."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L225:C1", "target": "Заклинання смерті завдає %d шкоди\nвсім живим істотам."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L227:C1", "target": "Дзеркальний образ не спрацював!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L228:C1", "target": "%s %s заклинанню!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L229:C1", "target": "Атака"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L230:C1", "target": "Захист"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L231:C1", "target": "Заклинання польоту недостатньо потужне, щоб діяти на човен."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L232:C1", "target": "Швидкість"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L233:C1", "target": "Приріст"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L234:C1", "target": "%s чаклує «%s» на загін «%s»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L235:C1", "target": "%s чаклує «%s»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L236:C1", "target": "Гравець: %s"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L237:C1", "target": "Постріли"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L238:C1", "target": "Шкода"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L239:C1", "target": "Залишок здоров’я"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L240:C1", "target": "Ваш час вичерпано. Починається наступний хід."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L241:C1", "target": "Охороняє"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L242:C1", "target": "\n\nВаш герой опанував уміння: %s %s."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L245:C1", "target": "\n\nВаш герой може обрати вміння: %s %s або %s %s."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L248:C1", "target": "{Очки мани}\n\nЗапас мани героя %s: %d із максимальних %d. Максимальний запас дорівнює вашим знанням, помноженим на 10. Особливі події або місця іноді дозволяють перевищити цей максимум."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L251:C1", "target": "Заклинання коштує %d мани. Ваш герой має лише %d мани й не може його застосувати."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L252:C1", "target": "Щоб належно навчити військо, доведеться витратити золото. Бажаєте поліпшити цих істот?"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L253:C1", "target": "%s знаходить найбільше обелісків."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L254:C1", "target": "%s знаходить найбільше артефактів."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L255:C1", "target": "%s має наймогутніше військо."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L256:C1", "target": "%s отримує найбільше золота."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L257:C1", "target": "Наймогутніший артефакт можна знайти %s."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L258:C1", "target": "Щоб чаклувати, герою спочатку потрібно придбати книгу заклинань за 500 золота. На жаль, зараз у вас недостатньо коштів."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L259:C1", "target": "Щоб чаклувати, герою спочатку потрібно придбати книгу заклинань за 500 золота. Бажаєте її придбати?"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L260:C1", "target": "%s — рівень %d, %s;\nартефактів: %d."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L262:C1", "target": "За щедрі чайові шинкар шепоче:\n%s"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L264:C1", "target": "Доступно: "}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L265:C1", "target": "Рейтинг"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L266:C1", "target": "Усі передумови для зведення цієї споруди виконано."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L267:C1", "target": "Атакувати: %s"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L268:C1", "target": "Завдяки орлиному оку %s вивчає: %s"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L269:C1", "target": "Недостатньо пам’яті."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L270:C1", "target": "Будівництво неможливе. Цього ходу тут уже зводили споруду."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L271:C1", "target": "Втратити об’єкт «%s» на ім’я «%s»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L272:C1", "target": "Втратити героя «%s»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L273:C1", "target": "Не здобути перемогу до дати: місяць %d, тиждень %d, день %d."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L274:C1", "target": "Втратити всіх героїв і всі міста."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L275:C1", "target": "Захопити об’єкт «%s» на ім’я «%s»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L276:C1", "target": "Перемогти героя «%s»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L277:C1", "target": "Знайти Грааль."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L278:C1", "target": "Знайти артефакт «%s»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L279:C1", "target": "Накопичити %d одиниць ресурсу «%s»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L280:C1", "target": "  Також можна перемогти всіх героїв і захопити всі міста."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L281:C1", "target": "Перемогти всіх ворожих героїв і захопити всі ворожі міста."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L282:C1", "target": "Ви та ваші союзники "}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L283:C1", "target": "Ви та ваш союзник "}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L284:C1", "target": " і "}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L285:C1", "target": "Ви"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L286:C1", "target": "ворожий союз: "}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L287:C1", "target": "ворог — "}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L288:C1", "target": "{Досвід}\n\nЗавдяки досвіду герої підвищують рівень і розвивають основні характеристики та вторинні вміння."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L291:C1", "target": "{Ресурси}\n\nУ Heroes III є сім ресурсів. Вони потрібні для зведення й поліпшення міст, найму війська та героїв. Золото — найпоширеніший ресурс, потрібний майже для всього. Деревину й руду використовують для більшості споруд. Самоцвіти, ртуть, сірка й кристали — рідкісні магічні ресурси, потрібні для наймогутніших істот і споруд."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L294:C1", "target": "Ці істоти бажають приєднатися до нас!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L295:C1", "target": "Усі істоти приєднаються до нас...\n\nза %d золота."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L298:C1", "target": "Ці слабкі істоти напевне втечуть від нас."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L299:C1", "target": "Боюся, ці істоти налаштовані битися."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L300:C1", "target": "Шукати Грааль марно. Навіть знайшовши його, герой не зможе його взяти: усі місця для артефактів зайняті."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L301:C1", "target": "Немає доступу до приводу компакт-дисків. Без приводу й диска Heroes 2 ви зможете грати лише як гість у багатокористувацькій грі."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L302:C1", "target": "Вітаємо! Ви захопили місто «%s» і здобули перемогу!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L303:C1", "target": "Ворог захопив місто «%s» і здобув перемогу!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L304:C1", "target": "Місто «%s» впало — усе втрачено!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L305:C1", "target": "Вітаємо! Ви виконали завдання й перемогли ворожого героя %s. Перемога за вами!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L306:C1", "target": "Герой %s зазнав поразки — ваш похід завершено!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L307:C1", "target": "На жаль, відведений на завдання час вичерпано. Усе втрачено."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L308:C1", "target": "Щоденний прибуток"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L309:C1", "target": "Розділити: %s"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L310:C1", "target": "Скасувати"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L311:C1", "target": "Артефакти"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L312:C1", "target": "Споряджено"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L313:C1", "target": "Шахрай!!!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L314:C1", "target": "Інше"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L315:C1", "target": "У наплічнику"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L316:C1", "target": "Грааль можна знайти в %s частині світу."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L317:C1", "target": "Грааль можна знайти в %s частині підземного світу."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L318:C1", "target": "Бонуси\nістот"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L320:C1", "target": "Доступні\nістоти"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L322:C1", "target": "Пропоную артефакт «%s» за %d %s ресурсу «%s»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L323:C1", "target": "Пропоную %d %s ресурсу «%s» за ваш артефакт «%s»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L324:C1", "target": "Пропоную %d %s ресурсу «%s» за %d істот «%s»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L325:C1", "target": "Ресурси королівства"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L326:C1", "target": "Артефакти героя %s"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L327:C1", "target": "Військо героя %s"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L328:C1", "target": "Лише герой у гостях може скористатися спорудою «%s»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L329:C1", "target": "Збудувати: %s"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L330:C1", "target": "У гарнізоні недостатньо місця."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L331:C1", "target": "Вітаємо! Ви зібрали у війську понад %d істот «%s». Ворогам лишається тільки схилитися перед вашою могутністю!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L332:C1", "target": "Ворог зібрав понад %d істот «%s». Вам лишається визнати поразку!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L333:C1", "target": "Вітаємо! Ви накопичили в скарбниці понад %d одиниць ресурсу «%s». Перемога за вами!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L334:C1", "target": "Ворог накопичив понад %d одиниць ресурсу «%s». Перемога за ним!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L335:C1", "target": "Вітаємо! Ви знайшли артефакт «%s» і здобули перемогу!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L336:C1", "target": "Ворог знайшов артефакт «%s» і здобув перемогу!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L337:C1", "target": "Вітаємо! Ви розбудували місто й здобули перемогу!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L338:C1", "target": "Ворог розбудував своє місто й здобув перемогу!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L339:C1", "target": "Вітаємо! Ви збудували постійне вмістилище для Грааля й здобули перемогу!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L340:C1", "target": "Ворог збудував постійне вмістилище для Грааля й здобув перемогу!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L341:C1", "target": "Вітаємо! Ви виконали завдання, убили жахливе чудовисько й здобули перемогу!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L342:C1", "target": "Ворог випередив вас, убив жахливе чудовисько й здобув перемогу!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L343:C1", "target": "Вітаємо! Ваш прапор майорить над кожним житлом істот. Перемога за вами!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L344:C1", "target": "Ворожий прапор майорить над кожним житлом істот. Перемога за ворогом!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L345:C1", "target": "Вітаємо! Ваш прапор майорить над кожною копальнею. Перемога за вами!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L346:C1", "target": "Ворожий прапор майорить над кожною копальнею. Перемога за ворогом!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L347:C1", "target": "Вітаємо! Ви дісталися місця призначення з неушкодженим цінним вантажем і здобули перемогу!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L348:C1", "target": "Ворог доставив цінний вантаж неушкодженим і здобув перемогу!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L349:C1", "target": "Перемістити загін «%s» сюди."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L350:C1", "target": "Перелетіти загоном «%s» сюди."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L351:C1", "target": "Стріляти: %s (пострілів: %d, шкода: %s)"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L352:C1", "target": "Відомості: %s."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L353:C1", "target": "Пострілів не залишилося!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L354:C1", "target": "Воскресити загін «%s»"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L355:C1", "target": "Підняти демонів із загону «%s»"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L356:C1", "target": "Чаклувати на загін «%s»"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L357:C1", "target": "Ворог капітулював!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L358:C1", "target": "Ворог утік!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L359:C1", "target": "Славетна перемога!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L360:C1", "target": "\n\nЗа звитягу в бою %s отримує %d досвіду"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L363:C1", "target": "%s капітулює перед ворогом і йде з ганьбою."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L364:C1", "target": "Боягузливий герой %s тікає з поля бою."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L365:C1", "target": "Ваше військо зазнає гіркої поразки, і %s полишає вас."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L366:C1", "target": "Ваше військо капітулює перед ворогом і йде з ганьбою."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L367:C1", "target": "Ваше боягузливе військо тікає з поля бою."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L368:C1", "target": "Ваше військо зазнає гіркої поразки."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L369:C1", "target": "Катапульта має залишатися спорядженою."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L370:C1", "target": "Цю істоту вже поліпшено."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L371:C1", "target": "Недостатньо ресурсів для поліпшення цієї істоти."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L372:C1", "target": "Усіх істот уже поліпшено."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L373:C1", "target": "Недостатньо ресурсів для поліпшення всіх істот."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L374:C1", "target": "замок"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L375:C1", "target": "Поліпшити: %s."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L376:C1", "target": "Звести споруду Грааля в місті «%s»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L377:C1", "target": "Звести споруду Грааля в будь-якому місті."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L378:C1", "target": "Перемогти загін «%s» у %s частині світу."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L379:C1", "target": "Зібрати %d істот «%s» у військах вашого королівства."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L380:C1", "target": "Захопити всі житла істот."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L381:C1", "target": "Захопити всі копальні."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L382:C1", "target": "Доставити артефакт «%s» до міста «%s»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L383:C1", "target": "У наплічнику недостатньо місця."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L384:C1", "target": "Очікування інших гравців..."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L385:C1", "target": "З’єднання втрачено."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L386:C1", "target": "Недостатньо ресурсів для придбання човна."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L387:C1", "target": "(можна копати)"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L388:C1", "target": "Хтось шахраює!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L389:C1", "target": "У когось увімкнено режим налагодження!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L390:C1", "target": "%s уже перебуває в човні."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L391:C1", "target": "Немає місця для човна."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L392:C1", "target": "Немає човнів для виклику."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L393:C1", "target": "Спроба героя %s викликати човен завершилася невдачею."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L394:C1", "target": "Спроба героя %s затопити човен завершилася невдачею."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L395:C1", "target": "Уміння героя %s недостатньо розвинене, щоб чаклувати це заклинання ще раз сьогодні."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L396:C1", "target": "%s, рівень %d"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L397:C1", "target": "Діють Кайдани війни. Герой %s не може відступити!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L398:C1", "target": "Діють Кайдани війни. Герой %s не може капітулювати!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L399:C1", "target": "Рівень %d, %s"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L400:C1", "target": "\nЗавдає %d шкоди."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L402:C1", "target": "Безкоштовно"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L403:C1", "target": "Н/Д"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L404:C1", "target": "Вартість однієї істоти"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L405:C1", "target": "Провидець %s"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L406:C1", "target": " (Шукає: %s)"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L407:C1", "target": "Чорний ринок"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L408:C1", "target": "Успішно збережено: %s."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L409:C1", "target": "Зараз хід гравця %s."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L410:C1", "target": "(Відвідано)"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L411:C1", "target": "(Не відвідано)"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L412:C1", "target": "(Уже вивчено)"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L413:C1", "target": "(Вивчити: %s)"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L414:C1", "target": "(Вивчити: %s)"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L415:C1", "target": "(Уже вивчено)"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L416:C1", "target": "%s надсилає вам подарунок"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L417:C1", "target": "%s буде вдячний за такий дарунок: %s"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L418:C1", "target": "%s буде вдячний за будь-який із цих ресурсів."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L419:C1", "target": "%s висмоктує %d здоров’я із загону «%s»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L420:C1", "target": "%s висмоктують %d здоров’я із загону «%s»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L421:C1", "target": "\n і одна істота постає з мертвих."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L423:C1", "target": "\n і %d істот постають із мертвих."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L425:C1", "target": "%s завдає подвійної шкоди!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L426:C1", "target": "%s завдають подвійної шкоди!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L427:C1", "target": "Блискавка вражає загін «%s»!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L428:C1", "target": "Палаючи гнівом, %s завдає на 50%% більше шкоди загону «%s»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L429:C1", "target": "Палаючи гнівом, %s завдають на 50%% більше шкоди загону «%s»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L430:C1", "target": "Рани істоти «%s» затягуються, повністю відновлюючи її здоров’я."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L431:C1", "target": "Рани істот «%s» затягуються, повністю відновлюючи їхнє здоров’я."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L432:C1", "target": "{Фаза тактики}\n\nПід час фази тактики герой із вищим рівнем цього вміння може розставити свої загони до початку бою."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L435:C1", "target": "%s висмоктує ману в героя %s!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L436:C1", "target": "%s висмоктують ману в героя %s!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L437:C1", "target": "стрілецька вежа"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L438:C1", "target": "%s завдає %d шкоди."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L439:C1", "target": "%s завдають %d шкоди."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L440:C1", "target": "\nГине одна істота «%s»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L442:C1", "target": "\nЗагиблих істот: %d (загін «%s»)."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L444:C1", "target": "Атк"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L445:C1", "target": "Зхст"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L446:C1", "target": "Сила"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L447:C1", "target": "Знан."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L448:C1", "target": "Бойовий дух"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L449:C1", "target": "Удача"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L450:C1", "target": "Шкода"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L451:C1", "target": "Мана"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L452:C1", "target": "Здоров’я"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L453:C1", "target": "Здоров’я"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L454:C1", "target": "Союзники"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L455:C1", "target": "Вороги"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L456:C1", "target": "Параметри бою"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L457:C1", "target": "Швидкість анімації"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L458:C1", "target": "Гучність музики"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L459:C1", "target": "Гучність ефектів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L460:C1", "target": "Параметри автобою"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L461:C1", "target": "Відомості про істот"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L462:C1", "target": "Істоти"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L463:C1", "target": "Заклинання"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L464:C1", "target": "Катапульта"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L465:C1", "target": "Намет першої допомоги"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L466:C1", "target": "Усі відомості"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L467:C1", "target": "Лише заклинання"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L468:C1", "target": "Показати сітку поля"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L469:C1", "target": "Тінь руху"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L470:C1", "target": "Тінь курсора"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L471:C1", "target": "Втрати на полі бою"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L472:C1", "target": "Нападник"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L473:C1", "target": "Оборонець"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L474:C1", "target": "Переможець"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L475:C1", "target": "Переможений"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L476:C1", "target": "Починається наступний раунд."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L477:C1", "target": "%s вважає, що перевага ворога надто велика.\n\nБажаєте відступити?"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L480:C1", "target": "%s лікує загін «%s»,\nвідновлюючи %d здоров’я."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L482:C1", "target": "Поточний гравець залишив гру! Його хід буде переграно комп’ютером."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L483:C1", "target": "Інший гравець залишив гру! Ви перемогли!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L484:C1", "target": "Переглянути характеристики героя"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L485:C1", "target": "Переглянути характеристики ворожого героя"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L486:C1", "target": "Надати першу допомогу загону «%s»"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L487:C1", "target": "{Артефакт}\n\nНа галявині ви помічаєте стародавній артефакт. На жаль, його охороняє %s %s. Бажаєте битися із загоном «%s» за артефакт?"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L490:C1", "target": "На ваш жаль, споруду «%s» охороняє %s %s.\n\nБажаєте битися з охороною?"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L493:C1", "target": "Тут немає істот «%s» для найму.\n"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L495:C1", "target": "До війська приєднуються істоти: %d (тип: %s).\n"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L497:C1", "target": "Давно це місто було оселею драконів та їхніх незліченних скарбів, але нині в порожніх залах лише свище вітер."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L498:C1", "target": "Істоти «%s» приєдналися б до героя, але для них недостатньо припасів."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L499:C1", "target": "артефакт"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L500:C1", "target": "артефактів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L501:C1", "target": "кожного ресурсу"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L502:C1", "target": "гарнізон"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L503:C1", "target": " Старий формат карти"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L504:C1", "target": "Гравець залишив гру під час передавання даних. До побачення!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L505:C1", "target": "Поліпшити всіх істот"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L506:C1", "target": "Місце"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L507:C1", "target": "Гравець"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L508:C1", "target": "Землі"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L509:C1", "target": "Дні"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L510:C1", "target": "\nШахрай! +максимум"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L512:C1", "target": "Загальний\nчас"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L514:C1", "target": "Базові\nочки"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L516:C1", "target": "Рівень\nскладності"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L518:C1", "target": "Підсумкові\nочки"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L520:C1", "target": "+1 рівень"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L521:C1", "target": "\n***Довідка командного рядка***\n\n/S0 — вимкнути звук і музику\n/I0 — пропустити вступ\n\nПриклад:\n\nHEROES3 /S0 /I0\n\nЗапускає Heroes III без звуку й вступу.\n"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L533:C1", "target": "Герой %s підвищує рівень."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L534:C1", "target": "Герой %s тепер має рівень %d і клас «%s»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L535:C1", "target": "ГРА НА ОДНОМУ ПК\nВведіть імена:"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L537:C1", "target": "Помилка встановлення модемного з’єднання. Спробуйте ще раз."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L538:C1", "target": "Модемний сеанс"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L539:C1", "target": "Помилка встановлення послідовного з’єднання. Спробуйте ще раз."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L540:C1", "target": "Послідовний сеанс"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L541:C1", "target": "Не вдалося створити сеанс послідовного з’єднання. Спробуйте ще раз."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L542:C1", "target": "Моя гра"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L543:C1", "target": "Пароль:"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L544:C1", "target": "На комп’ютері господаря не знайдено сеансів!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L545:C1", "target": "Помилка приєднання до цього сеансу. Спробуйте ще раз."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L546:C1", "target": "Гру не знайдено. Спробуйте ще раз."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L547:C1", "target": "Неправильний пароль!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L548:C1", "target": "Помилка встановлення з’єднання TCP/IP. Спробуйте ще раз."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L549:C1", "target": "Ваша IP-адреса:\n%s"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L551:C1", "target": "Помилка встановлення з’єднання IPX. Спробуйте ще раз."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L552:C1", "target": "Пароль (необов’язково):"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L553:C1", "target": "Цю IP-адресу не знайдено!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L554:C1", "target": "Карта-загадка"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L555:C1", "target": "Привести героя %s до міста «%s»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L556:C1", "target": "Доступно"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L557:C1", "target": "Загальна вартість"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L558:C1", "target": "Помилка приєднання до комп’ютера господаря. Спробуйте ще раз!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L559:C1", "target": "Комп’ютер"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L560:C1", "target": "%s залишає гру."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L561:C1", "target": "Тепер ви — господар гри!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L562:C1", "target": "Очікування, поки інший гравець обере вміння після підвищення рівня..."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L563:C1", "target": "Комп’ютерний гравець атакував іншого гравця-людину. Очікування завершення битви..."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L564:C1", "target": "пошепки"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L565:C1", "target": "пошепки до"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L566:C1", "target": "Досвід до наступного рівня"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L567:C1", "target": "Загальний досвід на вівтарі"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L568:C1", "target": "Принести артефакти в жертву заради досвіду"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L569:C1", "target": "Перемістити артефакти на вівтар"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L570:C1", "target": "Вівтар жертвопринесення"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L571:C1", "target": "Щоб принести істот у жертву, перемістіть їх із війська на вівтар і натисніть «Принести в жертву»"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L572:C1", "target": "Обрати: %s"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L573:C1", "target": "Це не можна принести в жертву"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L574:C1", "target": "Тут показано обрану істоту"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L575:C1", "target": "Принести в жертву: %s"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L576:C1", "target": "Зона очікування"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L577:C1", "target": "Перетворювач скелетів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L578:C1", "target": "Перемістіть істот у перетворювач, щоб зробити з них скелетів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L579:C1", "target": "Істоти в перетворювачі стануть скелетами"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L580:C1", "target": "Загін «%s» перетвориться на: %s"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L581:C1", "target": "Істота «%s» уже є скелетом"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L582:C1", "target": "Істоти «%s» уже є скелетами"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L583:C1", "target": "Складність для гравця"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L584:C1", "target": "Файл %s уже існує.\n\nПерезаписати?"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L587:C1", "target": "Скл. карти:"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L588:C1", "target": "Назва сценарію:"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L589:C1", "target": "Опис сценарію:"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L590:C1", "target": "Умова перемоги:"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L591:C1", "target": "Умова поразки:"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L592:C1", "target": "Людина"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L593:C1", "target": "Показати доступні сценарії"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L594:C1", "target": "Додаткові параметри"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L595:C1", "target": "Читання файлів карт"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L596:C1", "target": "Файл пошкоджено"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L597:C1", "target": "Дані цього файла пошкоджені, і Heroes III не може його використати."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L598:C1", "target": "Відкрийте й збережіть цю карту в редакторі Heroes III, щоб оновити її до поточної версії формату"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L599:C1", "target": "Ця карта непридатна для гри. Перед грою відкрийте її в редакторі Heroes III й виправте помилки"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L600:C1", "target": "Порожньо"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L601:C1", "target": "Без назви"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L602:C1", "target": "Отримання заголовків карт від господаря гри..."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L603:C1", "target": "Розміри карт"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L604:C1", "target": "М"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L605:C1", "target": "С"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L606:C1", "target": "В"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L607:C1", "target": "ВВ"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L608:C1", "target": "Додаткові параметри"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L609:C1", "target": "Оберіть початкові умови, обмеження та ім’я для кожного гравця."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L610:C1", "target": "Ім’я гравця\nТип обмежень"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L612:C1", "target": "Початкове\nмісто"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L614:C1", "target": "Початковий\nгерой"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L616:C1", "target": "Початковий\nбонус"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L618:C1", "target": "Тривалість ходу"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L619:C1", "target": "Випадково"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L620:C1", "target": "Немає"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L621:C1", "target": "Господар запустив гру без вас!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L622:C1", "target": "%s приєднується до гри."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L623:C1", "target": "%s залишає гру."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L624:C1", "target": "Невідомий гравець залишив гру!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L625:C1", "target": "%s — новий господар гри."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L626:C1", "target": "Немає карт для гри."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L627:C1", "target": "Перед початком гри потрібно обрати собі місце."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L628:C1", "target": "Приховати чат"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L629:C1", "target": "Показати чат"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L630:C1", "target": "Господар готується запустити гру..."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L631:C1", "target": "Не вдалося відкрити файл Video.vid"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L632:C1", "target": "Помилка відеофайла!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L633:C1", "target": "Артефакт «%s» не дозволяє герою %s чаклувати заклинання 3-го рівня й вище."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L634:C1", "target": "Вітри навколишньої проклятої землі виснажують вашу магічну енергію. Тут ви не можете чаклувати."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L635:C1", "target": "Герой %s уже викликав істот «%s», тож інші елементалі не прийдуть на допомогу %s."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L636:C1", "target": "йому"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L637:C1", "target": "їй"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L638:C1", "target": "%s промовляє закляття, та воно, здається, не діє."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L639:C1", "target": "Оберіть загін для воскресіння"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L640:C1", "target": "Оберіть загін для жертвопринесення"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L641:C1", "target": "%s уникає %d шкоди"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L642:C1", "target": "%s уникають %d шкоди"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L643:C1", "target": "%s зазнає %d додаткової шкоди"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L644:C1", "target": "%s зазнають %d додаткової шкоди"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L645:C1", "target": "Воскресити загін «%s»"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L646:C1", "target": "Принести в жертву загін «%s»"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L647:C1", "target": "Прибрати цю перешкоду"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L648:C1", "target": "%s всихає від старості й утрачає %d здоров’я."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L649:C1", "target": "%s всихають від старості й утрачають %d здоров’я."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L650:C1", "target": "%s раптово тяжко занедужує!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L651:C1", "target": "%s раптово тяжко занедужують!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L652:C1", "target": "Усі корисні заклинання на загоні «%s» розвіяно."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L653:C1", "target": "%s нічого не бачить!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L654:C1", "target": "У загону «%s» усе йде шкереберть."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L655:C1", "target": "%s обертається на камінь!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L656:C1", "target": "%s обертаються на камінь!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L657:C1", "target": "Коріння й лози приковують загін «%s» до землі!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L658:C1", "target": "%s корчиться від болю, поки отрута розтікається жилами."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L659:C1", "target": "%s корчаться від болю, поки отрута розтікається їхніми жилами."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L660:C1", "target": "%s паралізовано: рух неможливий!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L661:C1", "target": "%s паралізовані й не можуть рухатися!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L662:C1", "target": "%s чаклує «%s»"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L663:C1", "target": "%s чаклують «%s»"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L664:C1", "target": " на загін «%s»"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L665:C1", "target": "Системні параметри"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L666:C1", "target": "Швидкість героя"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L667:C1", "target": "Швидкість ворога"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L668:C1", "target": "Швидкість прокручування карти"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L669:C1", "target": "Показувати шлях руху"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L670:C1", "target": "Нагадувати про героїв"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L671:C1", "target": "Швидкий бій"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L672:C1", "target": "Субтитри відео"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L673:C1", "target": "Контури міських споруд"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L674:C1", "target": "Анімація книги"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L675:C1", "target": "Ви справді бажаєте це зробити?\n(Незбережену гру буде втрачено)"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L677:C1", "target": "Коли ви наближаєтеся до вихору мани, тіло сповнюється новою енергією. Ваш звичайний запас мани подвоєно."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L678:C1", "target": "Старший конюх підходить, ведучи чудового бойового коня. «Цей скакун прискорить ваші мандри. Однак від тривалих переїздів його витривалість вичерпується, тож на початку тижня повертайтеся по свіжого коня»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L679:C1", "target": "Вивчаючи гліфи на Стіні знань, ви глибше осягаєте дію різних видів магії (+1 до знань)."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L680:C1", "target": "Орден вогню навчає вас нових способів зосередження магічної сили (+1 до сили магії)."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L681:C1", "target": "Відвідавши Академію бойових учених, ви опановуєте чимало нових умінь (+1000 досвіду)."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L682:C1", "target": "Час, проведений у Залі Вальгалли, допомагає опанувати дієвіші бойові прийоми (+1 до атаки)."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L683:C1", "target": "Досвідчені воїни з Клітки воєначальників навчають вас нових захисних прийомів (+1 до захисту)."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L684:C1", "target": "Герой %s зводить споруду «%s»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L685:C1", "target": "Додатково доступно для найму: %d (істоти: %s, споруда: %s)"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L686:C1", "target": "Тижневий приріст істот «%s»"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L687:C1", "target": "Тижневий приріст істот «%s»: %d"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L688:C1", "target": "\n\nБазовий приріст: %d"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L691:C1", "target": "\nЗовнішні житла: %+d"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L693:C1", "target": "Управа"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L694:C1", "target": "Вийти з гільдії магів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L695:C1", "target": "Гарнізон"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L696:C1", "target": "Звести: %s"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L697:C1", "target": "Не зводити: %s"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L698:C1", "target": "Бажаєте зробити це місто постійним вмістилищем Грааля?"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L699:C1", "target": "Збудувати корабель"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L700:C1", "target": "Не будувати корабель"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L701:C1", "target": "Вийти"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L702:C1", "target": "Замок"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L703:C1", "target": "Університет"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L704:C1", "target": "Кроки вашого героя відлунюють у тихих залах стародавнього університету. Службовець повідомляє, що тут можна опанувати такі науки."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L705:C1", "target": "Ваш герой уже знає це вміння."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L706:C1", "target": "Ваш герой не може вивчити це вміння."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L707:C1", "target": "Ваш герой не може вивчити більше вмінь."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L708:C1", "target": "Вивчення вміння «%s %s» коштує %d золота"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L709:C1", "target": "Ледь усміхнувшись і звівши брову, службовець повідомляє: «Навчання вміння „%s %s“ коштує %d золота»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L710:C1", "target": "Придбати: %s"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L711:C1", "target": "%s, тривалість: %d раундів."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L712:C1", "target": "Огляд світу"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L713:C1", "target": "Місто"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L714:C1", "target": "Герой"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L715:C1", "target": "Артефакт"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L716:C1", "target": "Телепорт"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L717:C1", "target": "Брама"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L718:C1", "target": "Копальня"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L719:C1", "target": "Ресурс"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L720:C1", "target": "Деревина"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L721:C1", "target": "Ртуть"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L722:C1", "target": "Руда"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L723:C1", "target": "Сірка"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L724:C1", "target": "Кристали"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L725:C1", "target": "Самоцвіти"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L726:C1", "target": "Золото"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L727:C1", "target": "До завершення ходу залишилася 1 секунда."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L728:C1", "target": "До завершення ходу залишилося секунд: %d."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L729:C1", "target": "До завершення ходу залишилася 1 хвилина."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L730:C1", "target": "До завершення ходу залишилося хвилин: %0.1f."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L731:C1", "target": "Зараз ходить..."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L732:C1", "target": "Гравець %s знаходить артефакт «%s» і здобуває перемогу!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L733:C1", "target": "Гравці %s знаходять артефакт «%s» і здобувають перемогу!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L734:C1", "target": "Гравець %s має понад %d істот «%s». Вам лишається визнати поразку!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L735:C1", "target": "Гравці %s мають понад %d істот «%s». Вам лишається визнати поразку!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L736:C1", "target": "Гравець %s має понад %d істот «%s» і здобуває перемогу!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L737:C1", "target": "Гравці %s мають понад %d істот «%s». Перемога за ними!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L738:C1", "target": "Вітаємо! Герой %s знаходить артефакт «%s». Ваша команда перемогла!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L739:C1", "target": "Вітаємо! Місто гравця %s розбудовано. Ваша команда перемогла!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L740:C1", "target": "Місто гравця %s розбудовано, і він здобуває перемогу!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L741:C1", "target": "Гравці %s розбудували своє місто. Перемога за ними!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L742:C1", "target": "Вітаємо! Гравець %s звів постійне вмістилище для Грааля. Ваша команда перемогла!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L743:C1", "target": "Гравець %s звів постійне вмістилище для Грааля й здобув перемогу!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L744:C1", "target": "Гравці %s звели постійне вмістилище для Грааля. Перемога за ними!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L745:C1", "target": "Вітаємо! Герой %s виконав завдання й убив жахливе чудовисько. Ваша команда перемогла!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L746:C1", "target": "Герой %s випередив вас, убив жахливе чудовисько й здобув перемогу!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L747:C1", "target": "Гравці %s випередили вас і вбили жахливе чудовисько. Перемога за ними!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L748:C1", "target": "Прапор гравця %s майорить над кожним житлом істот. Перемога за ним!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L749:C1", "target": "Прапор гравців %s майорить над кожним житлом істот. Перемога за ними!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L750:C1", "target": "Прапор гравця %s майорить над кожною копальнею. Перемога за ним!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L751:C1", "target": "Прапор гравців %s майорить над кожною копальнею. Перемога за ними!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L752:C1", "target": "Вітаємо! Герой %s доставив цінний вантаж неушкодженим. Ваша команда перемогла!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L753:C1", "target": "Герой %s доставив цінний вантаж неушкодженим і здобув перемогу!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L754:C1", "target": "Гравці %s доставили цінний вантаж неушкодженим. Перемога за ними!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L755:C1", "target": "Господар залишив гру. Щоб стати господарем, потрібно мати компакт-диск."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L756:C1", "target": "Показати збережені ігри"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L757:C1", "target": "Команда %d"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L758:C1", "target": "{Склад команд}"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L759:C1", "target": "Відновлення після від’єднання гравця... Зачекайте..."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L760:C1", "target": "Вітаємо! Усі ваші вороги переможені! Перемога за вами!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L761:C1", "target": "Усі ваші війська переможені, і вас вигнано з цих земель!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L762:C1", "target": "Відомості про сценарій"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L763:C1", "target": "Натисніть ESC, щоб вийти з одиночного режиму."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L764:C1", "target": "Не вдалося відкрити файл Heroes3.snd"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L765:C1", "target": "Помилка звукового файла!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L766:C1", "target": "Ваша версія №%s несумісна з версією господаря №%s."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L767:C1", "target": "Скидання таблиці рекордів видалить усі ваші записані результати.\n\nВи справді бажаєте скинути таблицю рекордів?"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L770:C1", "target": "\nЗнищено: %s."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L772:C1", "target": "Перемогти загін «%s» у %s частині підземного світу."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L773:C1", "target": "Гравець %s не виконав завдання вчасно й зазнав поразки."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L774:C1", "target": "Гравець %s утратив героя %s. Ваш похід завершено."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L775:C1", "target": "Бажаєте продовжити збережену гру?"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L776:C1", "target": "Кампанія"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L777:C1", "target": "Ви переповідаєте містянам легенду про Грааль, але вони зустрічають ваші слова з недовірою. Цьому місту бракує віри. Вам слід знайти гідніше вмістилище для Грааля."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L778:C1", "target": "Немає активних заклинань"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L779:C1", "target": "Герой %s викликає істот: %d (тип: %s)"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L780:C1", "target": "Ваше\nмісце"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L782:C1", "target": "Ставок поки нічого не дав."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L783:C1", "target": "Цього тижня ставок дав %d одиниць ресурсу «%s»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L784:C1", "target": "%s, тривалість: %s."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L785:C1", "target": "доки той, хто зв’язав, не рушить або не загине"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L786:C1", "target": "до наступної атаки"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L787:C1", "target": "до завершення бою"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L788:C1", "target": "Герой %s має артефакт «%s» — стародавню реліквію, яка створює зону, мертву для будь-якої магії."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L789:C1", "target": "На цей гарнізон накладено потужні чари, що пригнічують усю іншу магію."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L790:C1", "target": "Немає збережених ігор для завантаження.\n\nМожливо, ви хотіли почати нову гру. Поверніться до головного меню й оберіть «Нова гра»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L793:C1", "target": "Оберіть місце призначення"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L794:C1", "target": "Ви справді бажаєте видалити %s?"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L795:C1", "target": "На початку гри до запасів вашого королівства додається 3–6 кристалів."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L796:C1", "target": "На початку гри до запасів вашого королівства додається 3–6 самоцвітів."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L797:C1", "target": "На початку гри до запасів вашого королівства додається 3–6 ртуті."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L798:C1", "target": "На початку гри до запасів вашого королівства додається 3–6 сірки."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L799:C1", "target": "3–6 кристалів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L800:C1", "target": "3–6 самоцвітів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L801:C1", "target": "3–6 ртуті"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L802:C1", "target": "3–6 сірки"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L803:C1", "target": "Істота «%s» вичерпала запас мани"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L804:C1", "target": "Істоти «%s» вичерпали запас мани"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L805:C1", "target": "Проклята земля не дозволяє чаклувати"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L806:C1", "target": "Антимагічна аура не дозволяє чаклувати в цьому гарнізоні."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L807:C1", "target": "Артефакт «%s» не дозволяє чаклувати"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L808:C1", "target": "Викликати істот «%s» можна лише з тіл живих істот"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L809:C1", "target": "У тілі загиблої істоти «%s» недостатньо життєвої сили для виклику істот «%s»"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L810:C1", "target": "У тілах загиблих істот «%s» недостатньо життєвої сили для виклику істот «%s»"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L811:C1", "target": "Воскресити можна лише живих істот."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L812:C1", "target": "Істота «%s» недостатньо могутня, щоб воскресити загін «%s»"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L813:C1", "target": "Істоти «%s» недостатньо могутні, щоб воскресити загін «%s»"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L814:C1", "target": "{Недостатньо місця на диску}\n\nДля Heroes III потрібно щонайменше 5 МБ вільного місця на поточному диску.\n\nПеред запуском гри звільніть щонайменше 5 МБ."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L819:C1", "target": "{Недостатньо місця на диску}\n\nДля збереження гри Heroes III потрібно щонайменше 1 МБ вільного місця на поточному диску.\n\nЩоб видалити збережену гру, оберіть її та натисніть CTRL-DELETE.\n\nЩоб звільнити місце вручну, натисніть ALT-TAB і поверніться до Windows."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L826:C1", "target": "Господар залишив гру."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L827:C1", "target": "Зачекайте..."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L828:C1", "target": "Запросити"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L829:C1", "target": "Не вдалося виконати дію. Спробуйте ще раз."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L830:C1", "target": "Перше торкання"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L831:C1", "target": "Друге торкання"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L832:C1", "target": "Підказка"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L833:C1", "target": "Атака"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L834:C1", "target": "Два торкання"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L835:C1", "target": "Довідка"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L836:C1", "target": "Навчання"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L837:C1", "target": "Поширені запитання"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L838:C1", "target": "Досягнення"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L839:C1", "target": "Політика конфіденційності та умови"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L840:C1", "target": "Якщо бажаєте поділитися багатокористувацькою картою з усією спільнотою, радимо використовувати англійську мову. Щоб створити багатокористувацьку гру, спочатку відкрийте на маршрутизаторі такі порти TCP й UDP: 8766; 27015; 27016."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L841:C1", "target": "Щоб створити багатокористувацьку гру, спочатку відкрийте на маршрутизаторі такі порти TCP й UDP: 8766; 27015; 27016."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L842:C1", "target": "Для кращої взаємодії в багатокористувацькій грі радимо спілкуватися англійською мовою."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L843:C1", "target": "Посібник до гри можна знайти в Steam."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L844:C1", "target": "А ви знали? Клавіша F2 перемикає між новою HD-графікою та старою SD-графікою!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L845:C1", "target": "Один із гравців ще не отримав усі відомості про гру. Спробуйте пізніше."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!genrltxt.txt:L846:C1", "target": "Не вдалося завантажити файл карти!"}

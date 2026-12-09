@@ -1,0 +1,45 @@
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgneut.txt:L1:C1", "target": "Гільдія магів 1-го рівня"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgneut.txt:L1:C2", "target": "У гільдії магів герой у гостях може вивчити наявні заклинання."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgneut.txt:L2:C1", "target": "Гільдія магів 2-го рівня"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgneut.txt:L2:C2", "target": "У гільдії магів герой у гостях може вивчити наявні заклинання."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgneut.txt:L3:C1", "target": "Гільдія магів 3-го рівня"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgneut.txt:L3:C2", "target": "У гільдії магів герой у гостях може вивчити наявні заклинання."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgneut.txt:L4:C1", "target": "Гільдія магів 4-го рівня"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgneut.txt:L4:C2", "target": "У гільдії магів герой у гостях може вивчити наявні заклинання."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgneut.txt:L5:C1", "target": "Гільдія магів 5-го рівня"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgneut.txt:L5:C2", "target": "У гільдії магів герой у гостях може вивчити наявні заклинання."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgneut.txt:L6:C1", "target": "Таверна"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgneut.txt:L6:C2", "target": "Таверна підвищує бойовий дух війська, що захищає місто."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgneut.txt:L7:C1", "target": "Корабельня"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgneut.txt:L7:C2", "target": "Корабельня дозволяє купувати кораблі."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgneut.txt:L8:C1", "target": "Форт"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgneut.txt:L8:C2", "target": "Форт оточує ваше місто оборонними мурами."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgneut.txt:L9:C1", "target": "Цитадель"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgneut.txt:L9:C2", "target": "Цитадель збільшує базовий приріст істот на 50% і посилює оборону міста головною вежею та перешкодами на місцевості."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgneut.txt:L10:C1", "target": "Замок"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgneut.txt:L10:C2", "target": "Замок додає дві стрілецькі вежі, посилює оборону міста й подвоює базовий приріст істот."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgneut.txt:L11:C1", "target": "Сільська управа"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgneut.txt:L11:C2", "target": "Сільська управа дозволяє зводити міські споруди й щодня приносить королівству 500 золота."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgneut.txt:L12:C1", "target": "Міська управа"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgneut.txt:L12:C2", "target": "Міська управа дозволяє зводити міські споруди й щодня приносить королівству 1000 золота."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgneut.txt:L13:C1", "target": "Ратуша"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgneut.txt:L13:C2", "target": "Ратуша дозволяє зводити міські споруди й щодня приносить королівству 2000 золота."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgneut.txt:L14:C1", "target": "Капітолій"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgneut.txt:L14:C2", "target": "Капітолій щодня приносить королівству 4000 золота."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgneut.txt:L15:C1", "target": "Ринок"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgneut.txt:L15:C2", "target": "На ринку можна купувати й продавати ресурси. Що більше ринків вам належить, то вигідніший курс обміну."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgneut.txt:L17:C1", "target": "Кузня"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgneut.txt:L17:C2", "target": "Кузня забезпечує ваше військо: %s."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgneut.txt:L18:C1", "target": "Рів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgneut.txt:L18:C2", "target": "Рів сповільнює нападників. Кожен загін, що входить у рів, мусить завершити там хід і стає вразливішим до атак."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgneut.txt:L19:C1", "target": "Корабельня з кораблем"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgneut.txt:L19:C2", "target": "Корабельня дозволяє купувати кораблі."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgneut.txt:L20:C2", "target": "Кузня забезпечує ваші війська балістами."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgneut.txt:L21:C2", "target": "Кузня забезпечує ваші війська наметами першої допомоги."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgneut.txt:L22:C2", "target": "Кузня забезпечує ваші війська візками боєприпасів."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgneut.txt:L23:C2", "target": "Кузня забезпечує ваші війська візками боєприпасів."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgneut.txt:L24:C2", "target": "Кузня забезпечує ваші війська наметами першої допомоги."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgneut.txt:L25:C2", "target": "Кузня забезпечує ваші війська балістами."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgneut.txt:L26:C2", "target": "Кузня забезпечує ваші війська візками боєприпасів."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgneut.txt:L27:C2", "target": "Кузня забезпечує ваші війська наметами першої допомоги."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgneut.txt:L28:C2", "target": "Кузня забезпечує ваші війська бойовими машинами."}

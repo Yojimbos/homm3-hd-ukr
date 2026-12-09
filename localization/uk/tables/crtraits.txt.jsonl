@@ -1,0 +1,334 @@
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L3:C1", "target": "Пікінер"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L3:C2", "target": "Пікінери"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L4:C1", "target": "Алебардник"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L4:C2", "target": "Алебардники"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L5:C1", "target": "Лучник"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L5:C2", "target": "Лучники"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L6:C1", "target": "Влучний стрілець"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L6:C2", "target": "Влучні стрільці"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L6:C23", "target": "Стріляє двічі."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L7:C1", "target": "Грифон"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L7:C2", "target": "Грифони"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L7:C23", "target": "Відповідає на дві атаки за раунд."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L8:C1", "target": "Королівський грифон"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L8:C2", "target": "Королівські грифони"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L8:C23", "target": "Необмежена кількість ударів у відповідь."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L9:C1", "target": "Мечник"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L9:C2", "target": "Мечники"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L10:C1", "target": "Хрестоносець"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L10:C2", "target": "Хрестоносці"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L10:C23", "target": "Завдає двох ударів."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L11:C1", "target": "Чернець"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L11:C2", "target": "Ченці"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L12:C1", "target": "Ревнитель"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L12:C2", "target": "Ревнителі"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L12:C23", "target": "Без штрафу в ближньому бою."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L13:C1", "target": "Вершник"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L13:C2", "target": "Вершники"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L13:C23", "target": "Бонус за розгін."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L14:C1", "target": "Чемпіон"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L14:C2", "target": "Чемпіони"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L14:C23", "target": "Бонус за розгін."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L15:C1", "target": "Ангел"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L15:C2", "target": "Ангели"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L15:C23", "target": "Ненавидить дияволів."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L16:C1", "target": "Архангел"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L16:C2", "target": "Архангели"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L16:C23", "target": "+1 до бойового духу. Ненавидить дияволів.\nВоскрешає союзників."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L21:C1", "target": "Кентавр"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L21:C2", "target": "Кентаври"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L22:C1", "target": "Капітан кентаврів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L22:C2", "target": "Капітани кентаврів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L23:C1", "target": "Гном"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L23:C2", "target": "Гноми"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L23:C23", "target": "20% опору магії."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L24:C1", "target": "Бойовий гном"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L24:C2", "target": "Бойові гноми"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L24:C23", "target": "40% опору магії."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L25:C1", "target": "Лісовий ельф"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L25:C2", "target": "Лісові ельфи"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L26:C1", "target": "Великий ельф"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L26:C2", "target": "Великі ельфи"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L26:C23", "target": "Стріляє двічі."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L27:C1", "target": "Пегас"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L27:C2", "target": "Пегаси"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L27:C23", "target": "Ускладнює ворожу магію."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L28:C1", "target": "Срібний пегас"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L28:C2", "target": "Срібні пегаси"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L28:C23", "target": "Ускладнює ворожу магію."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L29:C1", "target": "Дендроїд-вартовий"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L29:C2", "target": "Дендроїди-вартові"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L29:C23", "target": "Знерухомлює ворогів."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L30:C1", "target": "Дендроїд-воїн"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L30:C2", "target": "Дендроїди-воїни"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L30:C23", "target": "Знерухомлює ворогів."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L31:C1", "target": "Єдиноріг"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L31:C2", "target": "Єдинороги"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L31:C23", "target": "Аура опору магії. Засліплює ударом."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L32:C1", "target": "Бойовий єдиноріг"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L32:C2", "target": "Бойові єдинороги"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L32:C23", "target": "Аура опору магії. Засліплює ударом."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L33:C1", "target": "Зелений дракон"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L33:C2", "target": "Зелені дракони"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L33:C23", "target": "Невразливість до заклинань 1–3-го рівнів."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L34:C1", "target": "Золотий дракон"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L34:C2", "target": "Золоті дракони"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L34:C23", "target": "Невразливість до заклинань 1–4-го рівнів."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L38:C1", "target": "Гремлін"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L38:C2", "target": "Гремліни"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L39:C1", "target": "Майстер-гремлін"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L39:C2", "target": "Майстри-гремліни"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L39:C23", "target": "Атакує здалеку."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L40:C1", "target": "Кам’яна гаргулья"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L40:C2", "target": "Кам’яні гаргульї"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L41:C1", "target": "Обсидіанова гаргулья"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L41:C2", "target": "Обсидіанові гаргульї"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L42:C1", "target": "Кам’яний голем"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L42:C2", "target": "Кам’яні големи"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L42:C23", "target": "Шкоду від заклинань зменшено на 50%."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L43:C1", "target": "Залізний голем"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L43:C2", "target": "Залізні големи"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L43:C23", "target": "Шкоду від заклинань зменшено на 75%."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L44:C1", "target": "Маг"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L44:C2", "target": "Маги"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L44:C23", "target": "Без штрафу в ближньому бою.\nЗаклинання героя коштують менше мани."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L46:C1", "target": "Архімаг"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L46:C2", "target": "Архімаги"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L46:C23", "target": "Без штрафу в ближньому бою.\nЗаклинання героя коштують менше мани."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L48:C1", "target": "Джин"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L48:C2", "target": "Джини"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L48:C23", "target": "Ненавидить іфритів."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L49:C1", "target": "Володар джинів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L49:C2", "target": "Володарі джинів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L49:C23", "target": "Чаклує випадкове корисне заклинання.\nНенавидить іфритів."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L51:C1", "target": "Нага"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L51:C2", "target": "Наги"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L51:C23", "target": "Ворог не завдає удару у відповідь."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L52:C1", "target": "Королева наг"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L52:C2", "target": "Королеви наг"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L52:C23", "target": "Ворог не завдає удару у відповідь."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L53:C1", "target": "Велетень"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L53:C2", "target": "Велетні"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L53:C23", "target": "Невразливість до заклинань розуму"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L54:C1", "target": "Титан"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L54:C2", "target": "Титани"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L54:C23", "target": "Без штрафу в ближньому бою. Невразливість до заклинань розуму. Ненавидить чорних драконів."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L58:C1", "target": "Біс"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L58:C2", "target": "Біси"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L59:C1", "target": "Фамільяр"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L59:C2", "target": "Фамільяри"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L59:C23", "target": "Поглинає частину ворожої мани."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L60:C1", "target": "Гог"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L60:C2", "target": "Гоги"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L61:C1", "target": "Магог"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L61:C2", "target": "Магоги"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L61:C23", "target": "Атакує вогняною кулею."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L62:C1", "target": "Пекельний гончак"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L62:C2", "target": "Пекельні гончаки"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L63:C1", "target": "Цербер"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L63:C2", "target": "Цербери"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L63:C23", "target": "Атакує 3 головами.\nВороги не завдають ударів у відповідь."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L65:C1", "target": "Демон"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L65:C2", "target": "Демони"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L66:C1", "target": "Рогатий демон"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L66:C2", "target": "Рогаті демони"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L67:C1", "target": "Пекельний мучитель"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L67:C2", "target": "Пекельні мучителі"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L68:C1", "target": "Володар безодні"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L68:C2", "target": "Володарі безодні"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L68:C23", "target": "Підіймає демонів із\nзагиблих союзників."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L70:C1", "target": "Іфрит"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L70:C2", "target": "Іфрити"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L70:C23", "target": "Невразливість до вогню. Ненавидить джинів."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L71:C1", "target": "Султан іфритів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L71:C2", "target": "Султани іфритів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L71:C23", "target": "Вогняний щит. Невразливість до вогню. Ненавидить джинів."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L72:C1", "target": "Диявол"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L72:C2", "target": "Дияволи"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L72:C23", "target": "-1 до удачі ворога. Без удару у відповідь. Ненавидить ангелів."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L73:C1", "target": "Архідиявол"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L73:C2", "target": "Архідияволи"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L73:C23", "target": "-1 до удачі ворога. Без удару у відповідь. Ненавидить ангелів."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L77:C1", "target": "Скелет"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L77:C2", "target": "Скелети"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L77:C23", "target": "Нежить."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L78:C1", "target": "Скелет-воїн"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L78:C2", "target": "Скелети-воїни"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L78:C23", "target": "Нежить."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L79:C1", "target": "Ходячий мрець"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L79:C2", "target": "Ходячі мерці"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L79:C23", "target": "Нежить."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L80:C1", "target": "Зомбі"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L80:C2", "target": "Зомбі"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L80:C23", "target": "Нежить.\nНасилає хворобу."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L82:C1", "target": "Могильний дух"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L82:C2", "target": "Могильні духи"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L82:C23", "target": "Нежить. Регенерація."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L83:C1", "target": "Привид"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L83:C2", "target": "Привиди"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L83:C23", "target": "Нежить. Регенерація.\nВиснажує ворожу ману."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L85:C1", "target": "Вампір"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L85:C2", "target": "Вампіри"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L85:C23", "target": "Нежить.\nВорог не завдає удару у відповідь."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L87:C1", "target": "Володар вампірів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L87:C2", "target": "Володарі вампірів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L87:C23", "target": "Нежить. Висмоктує життя.\nВорог не завдає удару у відповідь."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L89:C1", "target": "Ліч"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L89:C2", "target": "Лічі"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L89:C23", "target": "Нежить. Атакує хмарою смерті."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L90:C1", "target": "Могутній ліч"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L90:C2", "target": "Могутні лічі"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L90:C23", "target": "Нежить. Атакує хмарою смерті."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L91:C1", "target": "Чорний лицар"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L91:C2", "target": "Чорні лицарі"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L91:C23", "target": "Нежить. Проклинає ворогів."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L92:C1", "target": "Лицар жаху"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L92:C2", "target": "Лицарі жаху"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L92:C23", "target": "Нежить. Проклинає ворогів.  \nСмертельний удар."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L94:C1", "target": "Кістяний дракон"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L94:C2", "target": "Кістяні дракони"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L94:C23", "target": "Нежить. -1 до бойового духу ворога."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L95:C1", "target": "Примарний дракон"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L95:C2", "target": "Примарні дракони"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L95:C23", "target": "Нежить. -1 до бойового духу ворога. Удар зістарює ворогів."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L99:C1", "target": "Троглодит"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L99:C2", "target": "Троглодити"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L99:C23", "target": "Невразливість до засліплення."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L100:C1", "target": "Пекельний троглодит"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L100:C2", "target": "Пекельні троглодити"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L100:C23", "target": "Невразливість до засліплення."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L101:C1", "target": "Гарпія"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L101:C2", "target": "Гарпії"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L101:C23", "target": "Атакує й повертається."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L102:C1", "target": "Гарпія-відьма"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L102:C2", "target": "Гарпії-відьми"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L102:C23", "target": "Атакує й повертається.\nВорог не завдає удару у відповідь."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L104:C1", "target": "Споглядач"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L104:C2", "target": "Споглядачі"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L104:C23", "target": "Без штрафу в ближньому бою."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L105:C1", "target": "Лихе око"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L105:C2", "target": "Лихі очі"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L105:C23", "target": "Без штрафу в ближньому бою."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L106:C1", "target": "Медуза"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L106:C2", "target": "Медузи"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L106:C23", "target": "Без штрафу в ближньому бою.\nПогляд обертає на камінь."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L108:C1", "target": "Королева медуз"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L108:C2", "target": "Королеви медуз"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L108:C23", "target": "Без штрафу в ближньому бою.\nПогляд обертає на камінь."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L110:C1", "target": "Мінотавр"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L110:C2", "target": "Мінотаври"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L110:C23", "target": "Високий бойовий дух."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L111:C1", "target": "Король мінотаврів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L111:C2", "target": "Королі мінотаврів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L111:C23", "target": "Високий бойовий дух."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L112:C1", "target": "Мантикора"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L112:C2", "target": "Мантикори"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L113:C1", "target": "Скорпікора"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L113:C2", "target": "Скорпікори"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L113:C23", "target": "Паралітична отрута."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L114:C1", "target": "Червоний дракон"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L114:C2", "target": "Червоні дракони"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L114:C23", "target": "Невразливість до заклинань 1–3-го рівнів."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L115:C1", "target": "Чорний дракон"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L115:C2", "target": "Чорні дракони"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L115:C23", "target": "Невразливість до всіх заклинань."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L119:C1", "target": "Гоблін"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L119:C2", "target": "Гобліни"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L120:C1", "target": "Гобгоблін"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L120:C2", "target": "Гобгобліни"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L121:C1", "target": "Вовчий вершник"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L121:C2", "target": "Вовчі вершники"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L122:C1", "target": "Вовчий нальотник"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L122:C2", "target": "Вовчі нальотники"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L122:C23", "target": "Завдає двох ударів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L123:C1", "target": "Орк"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L123:C2", "target": "Орки"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L124:C1", "target": "Вождь орків"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L124:C2", "target": "Вожді орків"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L125:C1", "target": "Огр"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L125:C2", "target": "Огри"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L126:C1", "target": "Огр-маг"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L126:C2", "target": "Огри-маги"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L126:C23", "target": "Чаклує «Жагу крові»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L127:C1", "target": "Птах Рух"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L127:C2", "target": "Птахи Рух"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L128:C1", "target": "Громовий птах"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L128:C2", "target": "Громові птахи"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L128:C23", "target": "Удар блискавки."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L129:C1", "target": "Циклоп"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L129:C2", "target": "Циклопи"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L129:C23", "target": "Атакує облогові мури."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L130:C1", "target": "Король циклопів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L130:C2", "target": "Королі циклопів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L130:C23", "target": "Атакує облогові мури."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L131:C1", "target": "Бегемот"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L131:C2", "target": "Бегемоти"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L131:C23", "target": "Захист атакованого ворога зменшується на 40%."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L132:C1", "target": "Прадавній бегемот"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L132:C2", "target": "Прадавні бегемоти"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L132:C23", "target": "Захист атакованого ворога зменшується на 80%."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L136:C1", "target": "Гнол"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L136:C2", "target": "Гноли"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L137:C1", "target": "Гнол-мародер"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L137:C2", "target": "Гноли-мародери"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L138:C1", "target": "Ящеролюд"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L138:C2", "target": "Ящеролюди"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L139:C1", "target": "Ящер-воїн"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L139:C2", "target": "Ящери-воїни"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L140:C1", "target": "Горгона"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L140:C2", "target": "Горгони"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L141:C1", "target": "Могутня горгона"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L141:C2", "target": "Могутні горгони"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L141:C23", "target": "Смертельний погляд."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L142:C1", "target": "Змієкрилий"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L142:C2", "target": "Змієкрилі"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L142:C23", "target": "Розвіює корисні заклинання."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L143:C1", "target": "Драконокрилий"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L143:C2", "target": "Драконокрилі"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L143:C23", "target": "Розвіює корисні заклинання."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L144:C1", "target": "Василіск"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L144:C2", "target": "Василіски"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L144:C23", "target": "Удар обертає на камінь."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L145:C1", "target": "Великий василіск"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L145:C2", "target": "Великі василіски"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L145:C23", "target": "Удар обертає на камінь."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L146:C1", "target": "Виверна"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L146:C2", "target": "Виверни"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L147:C1", "target": "Королівська виверна"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L147:C2", "target": "Королівські виверни"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L147:C23", "target": "Отруює."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L148:C1", "target": "Гідра"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L148:C2", "target": "Гідри"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L148:C23", "target": "Атакує всіх сусідніх ворогів. Без ударів у відповідь."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L149:C1", "target": "Гідра хаосу"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L149:C2", "target": "Гідри хаосу"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L149:C23", "target": "Атакує всіх сусідніх ворогів. Без ударів у відповідь."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L153:C1", "target": "Повітряний елементаль"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L153:C2", "target": "Повітряні елементалі"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L153:C23", "target": "Вразливість до блискавок і вогняної бурі."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L154:C1", "target": "Земляний елементаль"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L154:C2", "target": "Земляні елементалі"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L154:C23", "target": "Вразливість до метеоритного дощу."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L155:C1", "target": "Вогняний елементаль"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L155:C2", "target": "Вогняні елементалі"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L155:C23", "target": "Невразливість до вогню.\nВразливість до льоду."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L157:C1", "target": "Водяний елементаль"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L157:C2", "target": "Водяні елементалі"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L157:C23", "target": "Невразливість до льоду.\nВразливість до вогню."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L159:C1", "target": "Золотий голем"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L159:C2", "target": "Золоті големи"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L159:C23", "target": "Шкоду від заклинань зменшено на 85%."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L160:C1", "target": "Діамантовий голем"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L160:C2", "target": "Діамантові големи"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L160:C23", "target": "Шкоду від заклинань зменшено на 95%."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L164:C1", "target": "Катапульта"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L164:C2", "target": "Катапульти"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L164:C23", "target": "Атакує облогові мури."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L165:C1", "target": "Баліста"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L165:C2", "target": "Балісти"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L166:C1", "target": "Намет першої допомоги"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L166:C2", "target": "Намети першої допомоги"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L166:C23", "target": "Лікує військо."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L167:C1", "target": "Візок боєприпасів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L167:C2", "target": "Візки боєприпасів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!crtraits.txt:L167:C23", "target": "Необмежені боєприпаси."}

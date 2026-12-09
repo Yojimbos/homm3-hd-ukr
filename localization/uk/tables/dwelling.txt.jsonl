@@ -1,0 +1,252 @@
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L1:C1", "target": "Вартівня"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L1:C2", "target": "Доступні для найму: Пікінери."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L2:C1", "target": "Вежа лучників"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L2:C2", "target": "Доступні для найму: Лучники."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L3:C1", "target": "Вежа грифонів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L3:C2", "target": "Доступні для найму: Грифони."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L4:C1", "target": "Казарми"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L4:C2", "target": "Доступні для найму: Мечники."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L5:C1", "target": "Монастир"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L5:C2", "target": "Доступні для найму: Ченці."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L6:C1", "target": "Тренувальний майданчик"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L6:C2", "target": "Доступні для найму: Вершники."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L7:C1", "target": "Портал слави"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L7:C2", "target": "Доступні для найму: Ангели."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L8:C1", "target": "Поліпшення: Вартівня"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L8:C2", "target": "Доступні для найму: Алебардники."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L9:C1", "target": "Поліпшення: Вежа лучників"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L9:C2", "target": "Доступні для найму: Влучні стрільці."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L10:C1", "target": "Поліпшення: Вежа грифонів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L10:C2", "target": "Доступні для найму: Королівські грифони."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L11:C1", "target": "Поліпшення: Казарми"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L11:C2", "target": "Доступні для найму: Хрестоносці."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L12:C1", "target": "Поліпшення: Монастир"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L12:C2", "target": "Доступні для найму: Ревнителі."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L13:C1", "target": "Поліпшення: Тренувальний майданчик"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L13:C2", "target": "Доступні для найму: Чемпіони."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L14:C1", "target": "Поліпшення: Портал слави"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L14:C2", "target": "Доступні для найму: Архангели."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L15:C1", "target": "Стайні кентаврів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L15:C2", "target": "Доступні для найму: Кентаври."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L16:C1", "target": "Оселя гномів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L16:C2", "target": "Доступні для найму: Гноми."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L17:C1", "target": "Садиба ельфів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L17:C2", "target": "Доступні для найму: Лісові ельфи."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L18:C1", "target": "Зачароване джерело"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L18:C2", "target": "Доступні для найму: Пегаси."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L19:C1", "target": "Арки дендроїдів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L19:C2", "target": "Доступні для найму: Дендроїди-вартові."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L20:C1", "target": "Галявина єдинорогів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L20:C2", "target": "Доступні для найму: Єдинороги."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L21:C1", "target": "Драконові скелі"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L21:C2", "target": "Доступні для найму: Зелені дракони."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L22:C1", "target": "Поліпшення: Стайні кентаврів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L22:C2", "target": "Доступні для найму: Капітани кентаврів."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L23:C1", "target": "Поліпшення: Оселя гномів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L23:C2", "target": "Доступні для найму: Бойові гноми."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L24:C1", "target": "Поліпшення: Садиба ельфів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L24:C2", "target": "Доступні для найму: Великі ельфи."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L25:C1", "target": "Поліпшення: Зачароване джерело"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L25:C2", "target": "Доступні для найму: Срібні пегаси."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L26:C1", "target": "Поліпшення: Арки дендроїдів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L26:C2", "target": "Доступні для найму: Дендроїди-воїни."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L27:C1", "target": "Поліпшення: Галявина єдинорогів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L27:C2", "target": "Доступні для найму: Бойові єдинороги."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L28:C1", "target": "Поліпшення: Драконові скелі"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L28:C2", "target": "Доступні для найму: Золоті дракони."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L29:C1", "target": "Майстерня"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L29:C2", "target": "Доступні для найму: Гремліни."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L30:C1", "target": "Парапет"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L30:C2", "target": "Доступні для найму: Кам’яні гаргульї."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L31:C1", "target": "Фабрика големів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L31:C2", "target": "Доступні для найму: Кам’яні големи."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L32:C1", "target": "Вежа магів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L32:C2", "target": "Доступні для найму: Маги."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L33:C1", "target": "Вівтар бажань"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L33:C2", "target": "Доступні для найму: Джини."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L34:C1", "target": "Золотий павільйон"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L34:C2", "target": "Доступні для найму: Наги."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L35:C1", "target": "Хмарний храм"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L35:C2", "target": "Доступні для найму: Велетні."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L36:C1", "target": "Поліпшення: Майстерня"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L36:C2", "target": "Доступні для найму: Майстри-гремліни."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L37:C1", "target": "Поліпшення: Парапет"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L37:C2", "target": "Доступні для найму: Обсидіанові гаргульї."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L38:C1", "target": "Поліпшення: Фабрика големів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L38:C2", "target": "Доступні для найму: Залізні големи."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L39:C1", "target": "Поліпшення: Вежа магів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L39:C2", "target": "Доступні для найму: Архімаги."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L40:C1", "target": "Поліпшення: Вівтар бажань"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L40:C2", "target": "Доступні для найму: Володарі джинів."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L41:C1", "target": "Поліпшення: Золотий павільйон"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L41:C2", "target": "Доступні для найму: Королеви наг."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L42:C1", "target": "Поліпшення: Хмарний храм"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L42:C2", "target": "Доступні для найму: Титани."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L43:C1", "target": "Тигель бісів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L43:C2", "target": "Доступні для найму: Біси."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L44:C1", "target": "Зала гріхів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L44:C2", "target": "Доступні для найму: Гоги."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L45:C1", "target": "Псарня"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L45:C2", "target": "Доступні для найму: Пекельні гончаки."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L46:C1", "target": "Брама демонів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L46:C2", "target": "Доступні для найму: Демони."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L47:C1", "target": "Пекельна яма"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L47:C2", "target": "Доступні для найму: Пекельні мучителі."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L48:C1", "target": "Вогняне озеро"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L48:C2", "target": "Доступні для найму: Іфрити."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L49:C1", "target": "Покинутий палац"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L49:C2", "target": "Доступні для найму: Дияволи."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L50:C1", "target": "Поліпшення: Тигель бісів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L50:C2", "target": "Доступні для найму: Фамільяри."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L51:C1", "target": "Поліпшення: Зала гріхів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L51:C2", "target": "Доступні для найму: Магоги."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L52:C1", "target": "Поліпшення: Псарня"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L52:C2", "target": "Доступні для найму: Цербери."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L53:C1", "target": "Поліпшення: Брама демонів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L53:C2", "target": "Доступні для найму: Рогаті демони."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L54:C1", "target": "Поліпшення: Пекельна яма"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L54:C2", "target": "Доступні для найму: Володарі безодні."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L55:C1", "target": "Поліпшення: Вогняне озеро"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L55:C2", "target": "Доступні для найму: Султани іфритів."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L56:C1", "target": "Поліпшення: Покинутий палац"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L56:C2", "target": "Доступні для найму: Архідияволи."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L57:C1", "target": "Проклятий храм"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L57:C2", "target": "Доступні для найму: Скелети."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L58:C1", "target": "Цвинтар"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L58:C2", "target": "Доступні для найму: Ходячі мерці."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L59:C1", "target": "Гробниця душ"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L59:C2", "target": "Доступні для найму: Могильні духи."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L60:C1", "target": "Маєток"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L60:C2", "target": "Доступні для найму: Вампіри."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L61:C1", "target": "Мавзолей"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L61:C2", "target": "Доступні для найму: Лічі."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L62:C1", "target": "Зала темряви"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L62:C2", "target": "Доступні для найму: Чорні лицарі."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L63:C1", "target": "Склеп драконів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L63:C2", "target": "Доступні для найму: Кістяні дракони."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L64:C1", "target": "Поліпшення: Проклятий храм"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L64:C2", "target": "Доступні для найму: Скелети-воїни."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L65:C1", "target": "Поліпшення: Цвинтар"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L65:C2", "target": "Доступні для найму: Зомбі."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L66:C1", "target": "Поліпшення: Гробниця душ"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L66:C2", "target": "Доступні для найму: Привиди."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L67:C1", "target": "Поліпшення: Маєток"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L67:C2", "target": "Доступні для найму: Володарі вампірів."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L68:C1", "target": "Поліпшення: Мавзолей"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L68:C2", "target": "Доступні для найму: Могутні лічі."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L69:C1", "target": "Поліпшення: Зала темряви"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L69:C2", "target": "Доступні для найму: Лицарі жаху."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L70:C1", "target": "Поліпшення: Склеп драконів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L70:C2", "target": "Доступні для найму: Примарні дракони."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L71:C1", "target": "Нори троглодитів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L71:C2", "target": "Доступні для найму: Троглодити."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L72:C1", "target": "Горище гарпій"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L72:C2", "target": "Доступні для найму: Гарпії."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L73:C1", "target": "Стовп очей"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L73:C2", "target": "Доступні для найму: Споглядачі."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L74:C1", "target": "Каплиця змовклих голосів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L74:C2", "target": "Доступні для найму: Медузи."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L75:C1", "target": "Лабіринт"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L75:C2", "target": "Доступні для найму: Мінотаври."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L76:C1", "target": "Лігво мантикор"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L76:C2", "target": "Доступні для найму: Мантикори."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L77:C1", "target": "Печера драконів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L77:C2", "target": "Доступні для найму: Червоні дракони."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L78:C1", "target": "Поліпшення: Нори троглодитів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L78:C2", "target": "Доступні для найму: Пекельні троглодити."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L79:C1", "target": "Поліпшення: Горище гарпій"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L79:C2", "target": "Доступні для найму: Гарпії-відьми."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L80:C1", "target": "Поліпшення: Стовп очей"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L80:C2", "target": "Доступні для найму: Лихі очі."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L81:C1", "target": "Поліпшення: Каплиця змовклих голосів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L81:C2", "target": "Доступні для найму: Королеви медуз."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L82:C1", "target": "Поліпшення: Лабіринт"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L82:C2", "target": "Доступні для найму: Королі мінотаврів."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L83:C1", "target": "Поліпшення: Лігво мантикор"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L83:C2", "target": "Доступні для найму: Скорпікори."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L84:C1", "target": "Поліпшення: Печера драконів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L84:C2", "target": "Доступні для найму: Чорні дракони."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L85:C1", "target": "Казарми гоблінів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L85:C2", "target": "Доступні для найму: Гобліни."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L86:C1", "target": "Вовча загорода"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L86:C2", "target": "Доступні для найму: Вовчі вершники."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L87:C1", "target": "Вежа орків"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L87:C2", "target": "Доступні для найму: Орки."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L88:C1", "target": "Форт огрів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L88:C2", "target": "Доступні для найму: Огри."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L89:C1", "target": "Гніздо на скелі"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L89:C2", "target": "Доступні для найму: Птахи Рух."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L90:C1", "target": "Печера циклопів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L90:C2", "target": "Доступні для найму: Циклопи."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L91:C1", "target": "Лігво бегемотів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L91:C2", "target": "Доступні для найму: Бегемоти."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L92:C1", "target": "Поліпшення: Казарми гоблінів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L92:C2", "target": "Доступні для найму: Гобгобліни."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L93:C1", "target": "Поліпшення: Вовча загорода"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L93:C2", "target": "Доступні для найму: Вовчі нальотники."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L94:C1", "target": "Поліпшення: Вежа орків"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L94:C2", "target": "Доступні для найму: Вожді орків."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L95:C1", "target": "Поліпшення: Форт огрів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L95:C2", "target": "Доступні для найму: Огри-маги."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L96:C1", "target": "Поліпшення: Гніздо на скелі"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L96:C2", "target": "Доступні для найму: Громові птахи."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L97:C1", "target": "Поліпшення: Печера циклопів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L97:C2", "target": "Доступні для найму: Королі циклопів."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L98:C1", "target": "Поліпшення: Лігво бегемотів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L98:C2", "target": "Доступні для найму: Прадавні бегемоти."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L99:C1", "target": "Хижка гнолів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L99:C2", "target": "Доступні для найму: Гноли."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L100:C1", "target": "Лігво ящерів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L100:C2", "target": "Доступні для найму: Ящеролюди."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L101:C1", "target": "Вулик змієкрилих"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L101:C2", "target": "Доступні для найму: Змієкрилі."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L102:C1", "target": "Яма василісків"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L102:C2", "target": "Доступні для найму: Василіски."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L103:C1", "target": "Лігво горгон"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L103:C2", "target": "Доступні для найму: Горгони."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L104:C1", "target": "Гніздо виверн"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L104:C2", "target": "Доступні для найму: Виверни."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L105:C1", "target": "Ставок гідр"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L105:C2", "target": "Доступні для найму: Гідри."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L106:C1", "target": "Поліпшення: Хижка гнолів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L106:C2", "target": "Доступні для найму: Гноли-мародери."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L107:C1", "target": "Поліпшення: Лігво ящерів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L107:C2", "target": "Доступні для найму: Ящери-воїни."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L108:C1", "target": "Поліпшення: Вулик змієкрилих"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L108:C2", "target": "Доступні для найму: Драконокрилі."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L109:C1", "target": "Поліпшення: Яма василісків"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L109:C2", "target": "Доступні для найму: Великі василіски."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L110:C1", "target": "Поліпшення: Лігво горгон"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L110:C2", "target": "Доступні для найму: Могутні горгони."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L111:C1", "target": "Поліпшення: Гніздо виверн"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L111:C2", "target": "Доступні для найму: Королівські виверни."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L112:C1", "target": "Поліпшення: Ставок гідр"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L112:C2", "target": "Доступні для найму: Гідри хаосу."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L113:C1", "target": "Житло істот 1-го рівня"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L113:C2", "target": "Дозволяє наймати істот 1-го рівня."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L114:C1", "target": "Житло істот 2-го рівня"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L114:C2", "target": "Дозволяє наймати істот 2-го рівня."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L115:C1", "target": "Житло істот 3-го рівня"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L115:C2", "target": "Дозволяє наймати істот 3-го рівня."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L116:C1", "target": "Житло істот 4-го рівня"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L116:C2", "target": "Дозволяє наймати істот 4-го рівня."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L117:C1", "target": "Житло істот 5-го рівня"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L117:C2", "target": "Дозволяє наймати істот 5-го рівня."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L118:C1", "target": "Житло істот 6-го рівня"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L118:C2", "target": "Дозволяє наймати істот 6-го рівня."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L119:C1", "target": "Житло істот 7-го рівня"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L119:C2", "target": "Дозволяє наймати істот 7-го рівня."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L120:C1", "target": "Поліпшене Житло істот 1-го рівня"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L120:C2", "target": "Дозволяє наймати поліпшених істот 1-го рівня."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L121:C1", "target": "Поліпшене Житло істот 2-го рівня"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L121:C2", "target": "Дозволяє наймати поліпшених істот 2-го рівня."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L122:C1", "target": "Поліпшене Житло істот 3-го рівня"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L122:C2", "target": "Дозволяє наймати поліпшених істот 3-го рівня."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L123:C1", "target": "Поліпшене Житло істот 4-го рівня"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L123:C2", "target": "Дозволяє наймати поліпшених істот 4-го рівня."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L124:C1", "target": "Поліпшене Житло істот 5-го рівня"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L124:C2", "target": "Дозволяє наймати поліпшених істот 5-го рівня."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L125:C1", "target": "Поліпшене Житло істот 6-го рівня"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L125:C2", "target": "Дозволяє наймати поліпшених істот 6-го рівня."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L126:C1", "target": "Поліпшене Житло істот 7-го рівня"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!dwelling.txt:L126:C2", "target": "Дозволяє наймати поліпшених істот 7-го рівня."}

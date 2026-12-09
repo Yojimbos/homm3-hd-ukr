@@ -1,0 +1,164 @@
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L3:C1", "target": "Для довідки натисніть F1"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L4:C1", "target": "Створити нову карту"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L4:C2", "target": "Нова карта"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L5:C1", "target": "Відкрити наявну карту"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L5:C2", "target": "Відкрити карту"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L6:C1", "target": "Зберегти поточну карту"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L6:C2", "target": "Зберегти карту"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L7:C1", "target": "Зберегти поточну карту під новою назвою"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L7:C2", "target": "Зберегти карту як"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L8:C1", "target": "Показати відомості про програму, версію й авторські права"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L8:C2", "target": "Про програму"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L9:C1", "target": "Вийти з редактора карт"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L9:C2", "target": "Вийти"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L10:C1", "target": "Показати розділи довідки"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L10:C2", "target": "Розділи довідки"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L11:C1", "target": "Показати довідку для поточного завдання або команди"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L11:C2", "target": "Довідка"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L12:C1", "target": "Відкрити цю карту"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L13:C1", "target": "Копіювати вибраний об’єкт до буфера обміну"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L13:C2", "target": "Копіювати"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L14:C1", "target": "Вирізати вибраний об’єкт до буфера обміну"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L14:C2", "target": "Вирізати"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L15:C1", "target": "Знайти об’єкт указаного типу"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L16:C1", "target": "Вставити вміст буфера обміну"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L16:C2", "target": "Вставити"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L17:C1", "target": "Скасувати останню дію"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L17:C2", "target": "Скасувати"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L18:C1", "target": "Повторити скасовану дію"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L18:C2", "target": "Повторити"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L19:C1", "target": "Змінити розмір вікна"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L20:C1", "target": "Перемістити вікно"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L21:C1", "target": "Згорнути вікно"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L22:C1", "target": "Розгорнути вікно"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L23:C1", "target": "Закрити вікно"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L24:C1", "target": "Відновити звичайний розмір вікна"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L25:C1", "target": "Показати карту підземелля"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L25:C2", "target": "Підземелля"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L26:C1", "target": "Показати прохідність об’єктів карти"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L26:C2", "target": "Прохідність"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L27:C1", "target": "Нанести місцевість"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L27:C2", "target": "Місцевість"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L28:C1", "target": "Прокласти річки"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L28:C2", "target": "Річки"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L29:C1", "target": "Прокласти дороги"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L29:C2", "target": "Дороги"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L30:C1", "target": "Стерти об’єкти"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L30:C2", "target": "Гумка"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L31:C1", "target": "Розмістити об’єкти ґрунту"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L31:C2", "target": "Об’єкти ґрунту"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L32:C1", "target": "Розмістити об’єкти піску"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L32:C2", "target": "Об’єкти піску"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L33:C1", "target": "Розмістити об’єкти трави"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L33:C2", "target": "Об’єкти трави"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L34:C1", "target": "Розмістити об’єкти снігу"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L34:C2", "target": "Об’єкти снігу"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L35:C1", "target": "Розмістити об’єкти болота"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L35:C2", "target": "Об’єкти болота"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L36:C1", "target": "Розмістити об’єкти пересіченої місцевості"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L36:C2", "target": "Об’єкти пересіченої місцевості"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L37:C1", "target": "Розмістити об’єкти підземелля"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L37:C2", "target": "Об’єкти підземелля"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L38:C1", "target": "Розмістити об’єкти лави"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L38:C2", "target": "Об’єкти лави"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L39:C1", "target": "Розмістити водні об’єкти"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L39:C2", "target": "Водні об’єкти"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L40:C1", "target": "Розмістити міста"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L40:C2", "target": "Міста"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L41:C1", "target": "Розмістити істот"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L41:C2", "target": "Істоти"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L42:C1", "target": "Розмістити героїв"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L42:C2", "target": "Герої"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L43:C1", "target": "Розмістити артефакти"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L43:C2", "target": "Артефакти"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L44:C1", "target": "Розмістити скарби"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L44:C2", "target": "Скарби"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L45:C1", "target": "Увімкнути анімацію об’єктів карти"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L46:C1", "target": "Змінити параметри карти"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L47:C1", "target": "Вибрати пензель місцевості 1x1"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L47:C2", "target": "Пензель 1x1"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L48:C1", "target": "Вибрати пензель місцевості 2x2"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L48:C2", "target": "Пензель 2x2"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L49:C1", "target": "Вибрати пензель місцевості 4x4"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L49:C2", "target": "Пензель 4x4"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L50:C1", "target": "Вибрати режим заливки місцевості"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L50:C2", "target": "Заливка"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L51:C1", "target": "Вибрати ґрунт"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L51:C2", "target": "Ґрунт"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L52:C1", "target": "Вибрати пісок"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L52:C2", "target": "Пісок"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L53:C1", "target": "Вибрати траву"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L53:C2", "target": "Трава"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L54:C1", "target": "Вибрати сніг"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L54:C2", "target": "Сніг"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L55:C1", "target": "Вибрати болото"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L55:C2", "target": "Болото"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L56:C1", "target": "Вибрати пересічену місцевість"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L56:C2", "target": "Пересічена місцевість"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L57:C1", "target": "Вибрати підземну місцевість"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L57:C2", "target": "Підземелля"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L58:C1", "target": "Вибрати лаву"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L58:C2", "target": "Лава"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L59:C1", "target": "Вибрати воду"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L59:C2", "target": "Вода"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L60:C1", "target": "Вибрати чисту річку"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L60:C2", "target": "Чисті річки"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L61:C1", "target": "Вибрати крижану річку"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L61:C2", "target": "Крижані річки"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L62:C1", "target": "Вибрати каламутну річку"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L62:C2", "target": "Каламутні річки"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L63:C1", "target": "Вибрати лавову річку"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L63:C2", "target": "Лавові річки"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L64:C1", "target": "Вибрати гравійну дорогу"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L64:C2", "target": "Гравійні дороги"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L65:C1", "target": "Вибрати бруковану дорогу"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L65:C2", "target": "Бруковані дороги"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L66:C1", "target": "Вибрати гумку 1x1"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L66:C2", "target": "Пензель 1x1"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L67:C1", "target": "Вибрати гумку 2x2"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L67:C2", "target": "Пензель 2x2"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L68:C1", "target": "Вибрати гумку 4x4"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L68:C2", "target": "Пензель 4x4"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L69:C1", "target": "Вибрати стирання області"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L69:C2", "target": "Заливка"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L70:C1", "target": "Зняти вибір гравця"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L71:C1", "target": "Вибрати гравця %s"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L72:C1", "target": "Вибрати ґрунтову дорогу"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L72:C2", "target": "Ґрунтові дороги"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L73:C1", "target": "Вибрати скелі"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L73:C2", "target": "Скелі"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L74:C1", "target": "Видалити вибраний об’єкт"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L74:C2", "target": "Видалити"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L75:C1", "target": "Показати властивості вибраного об’єкта"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L75:C2", "target": "Властивості"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L76:C1", "target": "Показати сітку клітинок"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L76:C2", "target": "Сітка"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L77:C1", "target": "Розмістити об’єкти для будь-якої місцевості"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L77:C2", "target": "Універсальні об’єкти"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L78:C1", "target": "Вибрати пензель 1x1"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L78:C2", "target": "Пензель 1x1"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L79:C1", "target": "Вибрати пензель 2x2"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L79:C2", "target": "Пензель 2x2"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L80:C1", "target": "Вибрати пензель 4x4"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L80:C2", "target": "Пензель 4x4"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L81:C1", "target": "Вибрати режим заливки"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L81:C2", "target": "Заливка"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L82:C1", "target": "Перевірити карту на можливі проблеми"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L82:C2", "target": "Перевірити карту"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L83:C1", "target": "Увімкнути анімацію місцевості"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L84:C1", "target": "Змінити параметри редактора"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L85:C1", "target": "Експортувати текст поточної карти у текстовий файл"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L86:C1", "target": "Імпортувати текст із файла до поточної карти"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L87:C1", "target": "Описати вибраний об’єкт"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L88:C1", "target": "Знайти наступний об’єкт останнього вказаного типу"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L89:C1", "target": "Знайти попередній об’єкт останнього вказаного типу"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L90:C1", "target": "Зменшити масштаб карти"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L90:C2", "target": "Зменшити масштаб"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L91:C1", "target": "Збільшити масштаб карти"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L91:C2", "target": "Збільшити масштаб"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L92:C1", "target": "Показати або сховати панель інструментів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L92:C2", "target": "Панель інструментів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L93:C1", "target": "Показати або сховати рядок стану"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L93:C2", "target": "Рядок стану"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L94:C1", "target": "Показати або сховати панель режимів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!EDITRCMD.TXT:L94:C2", "target": "Панель режимів"}

@@ -1,0 +1,33 @@
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroScrn.txt:L1:C1", "target": "Переглянути журнал завдань"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroScrn.txt:L2:C1", "target": "Відомості: %s"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroScrn.txt:L3:C1", "target": "Додаткові характеристики героя"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroScrn.txt:L4:C1", "target": "Відомості про високий бойовий дух"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroScrn.txt:L5:C1", "target": "Відомості про нейтральний бойовий дух"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroScrn.txt:L6:C1", "target": "Відомості про низький бойовий дух"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroScrn.txt:L7:C1", "target": "Відомості про удачу"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroScrn.txt:L8:C1", "target": "Відомості про нейтральну удачу"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroScrn.txt:L9:C1", "target": "Відомості про невдачу"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroScrn.txt:L10:C1", "target": "Відомості про досвід"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroScrn.txt:L11:C1", "target": "Обрати: %s"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroScrn.txt:L12:C1", "target": "Порожньо"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroScrn.txt:L13:C1", "target": "Перемістити: %s"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroScrn.txt:L14:C1", "target": "Поміняти місцями %s та %s"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroScrn.txt:L15:C1", "target": "Переглянути заклинання"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroScrn.txt:L16:C1", "target": "Відомості: %s"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroScrn.txt:L17:C1", "target": "Звільнити: %s, %s"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroScrn.txt:L18:C1", "target": "Закрити вікно героя"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroScrn.txt:L19:C1", "target": "Вікно героя"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroScrn.txt:L20:C1", "target": "Об’єднати: %s"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroScrn.txt:L21:C1", "target": "Розділити: %s"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroScrn.txt:L22:C1", "target": "Відомості: %s %s"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroScrn.txt:L23:C1", "target": "Відомості про очки мани"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroScrn.txt:L24:C1", "target": "Розосередити військо"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroScrn.txt:L25:C1", "target": "Згуртувати військо"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroScrn.txt:L26:C1", "target": "Вимкнути тактичне розміщення"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroScrn.txt:L27:C1", "target": "Увімкнути тактичне розміщення"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroScrn.txt:L28:C1", "target": "Відомості про спеціалізацію"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroScrn.txt:L29:C1", "target": "Натисніть, щоб звільнити цього героя"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroScrn.txt:L30:C1", "target": "Розосереджений стрій розміщує загони вздовж вашого краю поля бою на початку битви"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroScrn.txt:L31:C1", "target": "Згуртований стрій розміщує загони разом біля вашого краю поля бою на початку битви"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroScrn.txt:L32:C1", "target": "Тактичне розміщення дозволяє розставити загони перед битвою (потрібне вміння «Тактика»)"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HeroScrn.txt:L33:C1", "target": "Натисніть, щоб розділити цих істот на два загони"}

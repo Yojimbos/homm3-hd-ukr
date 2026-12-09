@@ -1,0 +1,150 @@
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L1:C1", "target": "Маяк"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L1:C2", "target": "Маяк збільшує запас очок руху всіх підвладних вам кораблів."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L2:C1", "target": "Бастіон грифонів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L2:C2", "target": "Бастіон грифонів збільшує тижневий приріст грифонів на 3."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L3:C1", "target": "Бастіон грифонів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L3:C2", "target": "Бастіон грифонів збільшує тижневий приріст королівських грифонів на 3."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L4:C1", "target": "Корабельня"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L4:C2", "target": "Корабельня дозволяє купувати кораблі."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L5:C1", "target": "Стайні"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L5:C2", "target": "Стайні збільшують запас очок руху суходолом для кожного героя, який їх відвідає."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L6:C1", "target": "Братство меча"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L6:C2", "target": "Під час облоги Братство меча підвищує бойовий дух війська на +2."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L10:C1", "target": "Колос"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L10:C2", "target": "Колос збільшує тижневий приріст істот на 50%, приносить королівству додатково 5000 золота щодня та підвищує бойовий дух усіх союзних героїв на +2."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L11:C1", "target": "Склад ресурсів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L11:C2", "target": "Склад ресурсів щодня приносить додатково +1 деревини та +1 руди."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L12:C1", "target": "Містичний ставок"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L12:C2", "target": "Містичний ставок щотижня дає невелику випадкову кількість ресурсів."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L13:C1", "target": "Гільдія гірників"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L13:C2", "target": "Гільдія гірників збільшує тижневий приріст гномів на 4."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L14:C1", "target": "Гільдія гірників"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L14:C2", "target": "Гільдія гірників збільшує тижневий приріст бойових гномів на 4."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L16:C1", "target": "Фонтан фортуни"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L16:C2", "target": "Фонтан фортуни збільшує удачу героя гарнізону на +2 під час оборони від облоги."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L17:C1", "target": "Скарбниця"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L17:C2", "target": "На початку кожного тижня скарбниця приносить 10% від наявного у вас золота."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L19:C1", "target": "Саджанці дендроїдів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L19:C2", "target": "Саджанці дендроїдів збільшують тижневий приріст дендроїдів-вартових на 2."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L20:C1", "target": "Саджанці дендроїдів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L20:C2", "target": "Саджанці дендроїдів збільшують тижневий приріст дендроїдів-воїнів на 2."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L21:C1", "target": "Дух-охоронець"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L21:C2", "target": "Дух-охоронець збільшує тижневий приріст істот на 50%, приносить королівству додатково 5000 золота щодня та збільшує удачу всіх союзних героїв на +2."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L22:C1", "target": "Склад ресурсів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L22:C2", "target": "Склад ресурсів щодня приносить додатково +1 кристал."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L23:C1", "target": "Торговці артефактами"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L23:C2", "target": "За помірну плату торговці артефактами продадуть вам артефакти."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L24:C1", "target": "Крила скульптора"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L24:C2", "target": "Крила скульптора збільшують тижневий приріст кам’яних гаргулій на 4."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L25:C1", "target": "Крила скульптора"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L25:C2", "target": "Крила скульптора збільшують тижневий приріст обсидіанових гаргулій на 4."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L27:C1", "target": "Дозорна вежа"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L27:C2", "target": "Дозорна вежа розширює огляд навколо вашого міста."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L28:C1", "target": "Бібліотека"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L28:C2", "target": "Бібліотека додає нові заклинання до вашої гільдії магів."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L29:C1", "target": "Стіна знань"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L29:C2", "target": "Стіна знань підвищує знання кожного героя, який її відвідає, на +1."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L32:C1", "target": "Небесний корабель"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L32:C2", "target": "Небесний корабель збільшує тижневий приріст істот на 50%, приносить королівству додатково 5000 золота щодня, відкриває всю карту світу й підвищує знання героя-оборонця на +15 (ці очки мани не зберігаються після виходу героя з міста)."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L33:C1", "target": "Склад ресурсів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L33:C2", "target": "Склад ресурсів щодня приносить додатково +1 самоцвіт."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L35:C1", "target": "Басейни породження"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L35:C2", "target": "Басейни породження збільшують тижневий приріст бісів на 8."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L36:C1", "target": "Басейни породження"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L36:C2", "target": "Басейни породження збільшують тижневий приріст фамільярів на 8."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L38:C1", "target": "Сірчані грозові хмари"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L38:C2", "target": "Сірчані грозові хмари підвищують силу магії героя гарнізону на +2 під час оборони від облоги."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L39:C1", "target": "Замкова брама"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L39:C2", "target": "Дозволяє мандрувати між містами Інферно, що мають замкові брами. Місто призначення має бути вільним."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L40:C1", "target": "Орден вогню"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L40:C2", "target": "Орден вогню підвищує силу магії кожного героя, який його відвідає, на +1."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L41:C1", "target": "Клітки"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L41:C2", "target": "Клітки збільшують тижневий приріст пекельних гончаків на 3."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L42:C1", "target": "Клітки"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L42:C2", "target": "Клітки збільшують тижневий приріст церберів на 3."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L43:C1", "target": "Божество вогню"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L43:C2", "target": "Божество вогню збільшує тижневий приріст істот на 50% і приносить державі додатково 5000 золота щодня. Відтепер кожен тиждень буде тижнем біса."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L44:C1", "target": "Склад ресурсів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L44:C2", "target": "Склад ресурсів щодня приносить додатково +1 ртуті."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L45:C1", "target": "Покров темряви"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L45:C2", "target": "Покров темряви постійно приховує ваше місто туманом війни від інших гравців."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L46:C1", "target": "Розриті могили"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L46:C2", "target": "Розриті могили збільшують тижневий приріст скелетів на 6."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L47:C1", "target": "Розриті могили"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L47:C2", "target": "Розриті могили збільшують тижневий приріст скелетів-воїнів на 6."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L48:C1", "target": "Корабельня"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L48:C2", "target": "Корабельня дозволяє купувати кораблі."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L49:C1", "target": "Підсилювач некромантії"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L49:C2", "target": "Підсилювач некромантії підвищує вміння некромантії на 10% у всіх підвладних вам героїв, які ним володіють."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L50:C1", "target": "Перетворювач скелетів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L50:C2", "target": "Перетворювач скелетів дозволяє перетворити будь-яку істоту на скелета."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L54:C1", "target": "В’язниця душ"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L54:C2", "target": "В’язниця душ збільшує тижневий приріст істот на 50%, приносить державі додатково 5000 золота щодня та підвищує некромантію всіх союзних героїв, які нею володіють, на 20%."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L55:C1", "target": "Склад ресурсів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L55:C2", "target": "Склад ресурсів щодня приносить додатково +1 деревини та +1 руди."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L56:C1", "target": "Торговці артефактами"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L56:C2", "target": "За помірну плату торговці артефактами продадуть вам артефакти."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L57:C1", "target": "Грибні кільця"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L57:C2", "target": "Грибні кільця збільшують тижневий приріст троглодитів на 7."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L58:C1", "target": "Грибні кільця"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L58:C2", "target": "Грибні кільця збільшують тижневий приріст пекельних троглодитів на 7."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L60:C1", "target": "Вихор мани"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L60:C2", "target": "Вихор мани тимчасово подвоює запас мани героя гарнізону або героя у гостях."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L61:C1", "target": "Портал виклику"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L61:C2", "target": "Портал виклику дозволяє наймати істот із захопленого зовнішнього житла."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L62:C1", "target": "Академія бойових учених"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L62:C2", "target": "Академія бойових учених один раз навчає кожного героя нових умінь (+1000 досвіду)."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L65:C1", "target": "Охоронець землі"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L65:C2", "target": "Охоронець землі збільшує тижневий приріст істот на 50%, приносить державі додатково 5000 золота щодня та підвищує силу магії героя гарнізону на +12 під час оборони від облоги."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L66:C1", "target": "Склад ресурсів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L66:C2", "target": "Склад ресурсів щодня приносить додатково +1 сірки."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L67:C1", "target": "Потайний тунель"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L67:C2", "target": "Потайний тунель дозволяє герою гарнізону втекти під час оборони від облоги."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L68:C1", "target": "Їдальня"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L68:C2", "target": "Їдальня збільшує тижневий приріст гоблінів на 8."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L69:C1", "target": "Їдальня"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L69:C2", "target": "Їдальня збільшує тижневий приріст гобгоблінів на 8."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L71:C1", "target": "Гільдія найманців"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L71:C2", "target": "Гільдія найманців дозволяє обмінювати істот на ресурси."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L72:C1", "target": "Балістний двір"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L72:C2", "target": "Це поліпшення кузні забезпечує ваші війська балістами."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L73:C1", "target": "Зала Вальгалли"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L73:C2", "target": "Зала Вальгалли підвищує атаку кожного героя, який її відвідає, на +1."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L76:C1", "target": "Пам’ятник воєначальникам"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L76:C2", "target": "Пам’ятник воєначальникам збільшує тижневий приріст істот на 50%, приносить королівству додатково 5000 золота щодня та підвищує атаку героя гарнізону на +20 під час оборони від облоги."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L77:C1", "target": "Склад ресурсів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L77:C2", "target": "Склад ресурсів щодня приносить додатково +1 деревини та +1 руди."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L78:C1", "target": "Клітка воєначальників"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L78:C2", "target": "Клітка воєначальників підвищує захист кожного героя, який її відвідає, на +1."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L79:C1", "target": "Капітанські покої"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L79:C2", "target": "Капітанські покої збільшують тижневий приріст гнолів на 6."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L80:C1", "target": "Капітанські покої"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L80:C2", "target": "Капітанські покої збільшують тижневий приріст гнолів-мародерів на 6."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L81:C1", "target": "Корабельня"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L81:C2", "target": "Корабельня дозволяє купувати кораблі."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L82:C1", "target": "Гліфи страху"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L82:C2", "target": "Гліфи страху підвищують захист героя гарнізону на +2 під час оборони від облоги."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L83:C1", "target": "Кривавий обеліск"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L83:C2", "target": "Кривавий обеліск підвищує атаку героя гарнізону на +2 під час оборони від облоги."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L87:C1", "target": "Хижа рослина"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L87:C2", "target": "Хижа рослина збільшує тижневий приріст істот на 50%, приносить королівству додатково 5000 золота щодня та підвищує атаку й захист героя гарнізону на +10 кожну під час оборони від облоги."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L88:C1", "target": "Склад ресурсів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L88:C2", "target": "Склад ресурсів щодня приносить додатково +1 деревини та +1 руди."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L89:C1", "target": "Торговці артефактами"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L89:C2", "target": "За помірну плату торговці артефактами продадуть вам артефакти."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L90:C1", "target": "Приріст істот 1-го рівня"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L90:C2", "target": "Ця споруда збільшує тижневий приріст істот 1-го рівня."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L91:C1", "target": "Приріст істот 2-го рівня"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L91:C2", "target": "Ця споруда збільшує тижневий приріст істот 2-го рівня."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L92:C1", "target": "Корабельня"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L92:C2", "target": "Корабельня дозволяє купувати кораблі."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L95:C1", "target": "Приріст істот 3-го рівня"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L95:C2", "target": "Ця споруда збільшує тижневий приріст істот 3-го рівня."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L96:C1", "target": "Приріст істот 4-го рівня"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L96:C2", "target": "Ця споруда збільшує тижневий приріст істот 4-го рівня."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L97:C1", "target": "Приріст істот 5-го рівня"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L97:C2", "target": "Ця споруда збільшує тижневий приріст істот 5-го рівня."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L98:C1", "target": "Грааль"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L98:C2", "target": "Грааль збільшує тижневий приріст істот на 50%, приносить королівству додатково 5000 золота щодня та надає особливий бонус, унікальний для кожного типу міста."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L99:C1", "target": "Склад ресурсів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!bldgspec.txt:L99:C2", "target": "Склад ресурсів щодня приносить додаткові ресурси."}

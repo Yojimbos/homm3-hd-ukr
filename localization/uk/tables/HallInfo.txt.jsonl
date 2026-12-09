@@ -1,0 +1,10 @@
+{"id": "data/LOC/EN/H3BITMAP.LOD!HallInfo.txt:L1:C1", "target": "Можна збудувати лише один Капітолій"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HallInfo.txt:L2:C1", "target": "Це місто не має виходу до води"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HallInfo.txt:L3:C1", "target": "У цьому місті не можна звести цю споруду"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HallInfo.txt:L4:C1", "target": "Звести наступний рівень гільдії магів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HallInfo.txt:L5:C1", "target": "Споруду «%s» уже зведено"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HallInfo.txt:L6:C1", "target": "Неможливо звести: %s"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HallInfo.txt:L7:C1", "target": "Недостатньо ресурсів: %s"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HallInfo.txt:L8:C1", "target": "Звести: %s"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HallInfo.txt:L9:C1", "target": "Вийти з управи"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!HallInfo.txt:L10:C1", "target": "Можливості управи"}

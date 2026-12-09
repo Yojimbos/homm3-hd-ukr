@@ -1,0 +1,254 @@
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L3:C1", "target": "Книга заклинань"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L3:C22", "target": "{Книга заклинань}\n\nНатисніть лівою кнопкою миші на книгу заклинань, щоб переглянути свої заклинання."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L6:C1", "target": "Сувій заклинання"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L6:C22", "target": "{Сувій заклинання}\n\nЦей сувій містить заклинання [spell name], яке доступне у вашій книзі заклинань, доки ви носите сувій."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L9:C1", "target": "Грааль"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L9:C22", "target": "{Грааль}\n\nПринесіть Грааль до обраного міста, і його мешканці зведуть дивовижну споруду, що надасть власникові міста величезну перевагу."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L12:C1", "target": "Катапульта"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L12:C22", "target": "{Катапульта}\n\nЦя бойова машина атакує ворожі укріплення під час бою."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L15:C1", "target": "Баліста"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L15:C22", "target": "{Баліста}\n\nЦя бойова машина атакує вороже військо під час бою."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L18:C1", "target": "Візок боєприпасів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L18:C22", "target": "{Візок боєприпасів}\n\nЗавдяки візку боєприпасів ваші стрільці ніколи не залишаться без набоїв у бою."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L21:C1", "target": "Намет першої допомоги"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L21:C22", "target": "{Намет першої допомоги}\n\nНамет першої допомоги лікує ваше військо кожного раунду бою."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L24:C1", "target": "Сокира кентавра"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L24:C22", "target": "{Сокира кентавра}\n\nЦя зброя для правої руки підвищує вашу атаку на +2."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L27:C1", "target": "Чорний осколок мертвого лицаря"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L27:C22", "target": "{Чорний осколок мертвого лицаря}\n\nЦя зброя для правої руки підвищує вашу атаку на +3."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L30:C1", "target": "Ціп великого гнола"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L30:C22", "target": "{Ціп великого гнола}\n\nЦя зброя для правої руки підвищує вашу атаку на +4."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L33:C1", "target": "Огрова палиця руйнування"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L33:C22", "target": "{Огрова палиця руйнування}\n\nЦя зброя для правої руки підвищує вашу атаку на +5."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L36:C1", "target": "Меч пекельного вогню"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L36:C22", "target": "{Меч пекельного вогню}\n\nЦя зброя для правої руки підвищує вашу атаку на +6."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L39:C1", "target": "Гладіус титана"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L39:C22", "target": "{Гладіус титана}\n\nЦя велетенська реліквія для правої руки підвищує вашу атаку на +12, але знижує захист на -3."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L42:C1", "target": "Щит гном’ячих володарів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L42:C22", "target": "{Щит гном’ячих володарів}\n\nЦей предмет для лівої руки підвищує ваш захист на +2."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L45:C1", "target": "Щит позіхливих мерців"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L45:C22", "target": "{Щит позіхливих мерців}\n\nЦей предмет для лівої руки підвищує ваш захист на +3."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L48:C1", "target": "Круглий щит короля гнолів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L48:C22", "target": "{Круглий щит короля гнолів}\n\nЦей предмет для лівої руки підвищує ваш захист на +4."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L51:C1", "target": "Тарч несамовитого огра"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L51:C22", "target": "{Тарч несамовитого огра}\n\nЦей предмет для лівої руки підвищує ваш захист на +5."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L54:C1", "target": "Щит проклятих"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L54:C22", "target": "{Щит проклятих}\n\nЦей предмет для лівої руки підвищує ваш захист на +6."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L57:C1", "target": "Щит вартового"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L57:C22", "target": "{Щит вартового}\n\nЦя реліквія для лівої руки підвищує ваш захист на +12, але знижує атаку на -3."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L60:C1", "target": "Шолом алебастрового єдинорога"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L60:C22", "target": "{Шолом алебастрового єдинорога}\n\nЦей предмет носять на голові. Підвищує ваші знання на +1."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L63:C1", "target": "Шолом-череп"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L63:C22", "target": "{Шолом-череп}\n\nЦей предмет носять на голові. Підвищує ваші знання на +2."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L66:C1", "target": "Шолом хаосу"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L66:C22", "target": "{Шолом хаосу}\n\nЦей предмет носять на голові. Підвищує ваші знання на +3."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L69:C1", "target": "Корона верховних магів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L69:C22", "target": "{Корона верховних магів}\n\nЦей предмет носять на голові. Підвищує ваші знання на +4."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L72:C1", "target": "Шолом пекельної бурі"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L72:C22", "target": "{Шолом пекельної бурі}\n\nЦей предмет носять на голові. Підвищує ваші знання на +5."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L75:C1", "target": "Громовий шолом"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L75:C22", "target": "{Громовий шолом}\n\nЦя реліквія підвищує ваші знання на +10, але знижує силу магії на -2."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L78:C1", "target": "Нагрудник зі скам’янілого дерева"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L78:C22", "target": "{Нагрудник зі скам’янілого дерева}\n\nЦей предмет носять на тулубі. Підвищує вашу силу магії на +1."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L81:C1", "target": "Клітка з ребер"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L81:C22", "target": "{Клітка з ребер}\n\nЦей предмет носять на тулубі. Підвищує вашу силу магії на +2."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L84:C1", "target": "Луска великого василіска"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L84:C22", "target": "{Луска великого василіска}\n\nЦей предмет носять на тулубі. Підвищує вашу силу магії на +3."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L87:C1", "target": "Туніка короля циклопів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L87:C22", "target": "{Туніка короля циклопів}\n\nЦей предмет носять на тулубі. Підвищує вашу силу магії на +4."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L90:C1", "target": "Сірчаний нагрудник"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L90:C22", "target": "{Сірчаний нагрудник}\n\nЦей предмет носять на тулубі. Підвищує вашу силу магії на +5."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L93:C1", "target": "Кіраса титана"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L93:C22", "target": "{Кіраса титана}\n\nЦя велетенська реліквія підвищує вашу силу магії на +10, але знижує знання на -2."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L96:C1", "target": "Обладунок дива"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L96:C22", "target": "{Обладунок дива}\n\nОбладунок дива носять на тулубі. Підвищує всі чотири основні характеристики на +1."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L99:C1", "target": "Сандалі святого"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L99:C22", "target": "{Сандалі святого}\n\nСандалі святого носять на ногах. Підвищують усі чотири основні характеристики на +2."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L102:C1", "target": "Небесне намисто блаженства"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L102:C22", "target": "{Небесне намисто блаженства}\n\nНебесне намисто блаженства носять на шиї. Підвищує всі чотири основні характеристики на +3."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L105:C1", "target": "Лев’ячий щит відваги"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L105:C22", "target": "{Лев’ячий щит відваги}\n\nЛев’ячий щит відваги тримають у лівій руці. Підвищує всі чотири основні характеристики на +4."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L108:C1", "target": "Меч правосуддя"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L108:C22", "target": "{Меч правосуддя}\n\nМеч правосуддя тримають у правій руці. Підвищує всі чотири основні характеристики на +5."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L111:C1", "target": "Шолом небесного просвітлення"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L111:C22", "target": "{Шолом небесного просвітлення}\n\nШолом небесного просвітлення носять на голові. Підвищує всі чотири основні характеристики на +6."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L114:C1", "target": "Тихе око дракона"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L114:C22", "target": "{Тихе око дракона}\n\nЦей предмет носять на пальці. Підвищує вашу атаку й захист на +1."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L117:C1", "target": "Полум’яний язик червоного дракона"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L117:C22", "target": "{Полум’яний язик червоного дракона}\n\nЦей предмет тримають у правій руці. Підвищує вашу атаку й захист на +2."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L120:C1", "target": "Щит із драконової луски"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L120:C22", "target": "{Щит із драконової луски}\n\nЦей предмет тримають у лівій руці. Підвищує вашу атаку й захист на +3."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L123:C1", "target": "Обладунок із драконової луски"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L123:C22", "target": "{Обладунок із драконової луски}\n\nЦей предмет носять на тулубі. Підвищує вашу атаку й захист на +4."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L126:C1", "target": "Наголінники з драконових кісток"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L126:C22", "target": "{Наголінники з драконових кісток}\n\nЦей предмет носять на ногах. Підвищує ваші знання й силу магії на +1."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L129:C1", "target": "Накидка з драконових крил"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L129:C22", "target": "{Накидка з драконових крил}\n\nЦей предмет носять на плечах. Підвищує ваші знання й силу магії на +2."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L132:C1", "target": "Намисто з драконових зубів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L132:C22", "target": "{Намисто з драконових зубів}\n\nЦей предмет носять на шиї. Підвищує ваші знання й силу магії на +3."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L135:C1", "target": "Корона з драконових зубів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L135:C22", "target": "{Корона з драконових зубів}\n\nЦей предмет носять на голові. Підвищує ваші знання й силу магії на +4."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L138:C1", "target": "Непорушне око дракона"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L138:C22", "target": "{Непорушне око дракона}\n\nЦей предмет носять на пальці. Підвищує ваші удачу й бойовий дух на +1."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L141:C1", "target": "Конюшина фортуни"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L141:C22", "target": "{Конюшина фортуни}\n\nКонюшина фортуни підвищує вашу удачу на +1."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L144:C1", "target": "Карти пророцтва"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L144:C22", "target": "{Карти пророцтва}\n\nКарти пророцтва підвищують вашу удачу на +1."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L147:C1", "target": "Сонечко удачі"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L147:C22", "target": "{Сонечко удачі}\n\nСонечко удачі підвищує вашу удачу на +1."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L150:C1", "target": "Відзнака відваги"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L150:C22", "target": "{Відзнака відваги}\n\nВідзнака відваги підвищує ваш бойовий дух на +1."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L153:C1", "target": "Герб доблесті"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L153:C22", "target": "{Герб доблесті}\n\nГерб доблесті підвищує ваш бойовий дух на +1."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L156:C1", "target": "Гліф відваги"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L156:C22", "target": "{Гліф відваги}\n\nГліф відваги підвищує ваш бойовий дух на +1."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L159:C1", "target": "Дзеркало"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L159:C22", "target": "{Дзеркало}\n\nДзеркало збільшує ваш радіус розвідки на +1."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L162:C1", "target": "Підзорна труба"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L162:C22", "target": "{Підзорна труба}\n\nПідзорна труба збільшує ваш радіус розвідки на +1."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L165:C1", "target": "Амулет гробаря"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L165:C22", "target": "{Амулет гробаря}\n\nЦей амулет носять на шиї. Підвищує вашу некромантію на 5%."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L168:C1", "target": "Каптур вампіра"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L168:C22", "target": "{Каптур вампіра}\n\nЦей каптур носять на плечах. Підвищує вашу некромантію на 10%."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L171:C1", "target": "Чоботи мерця"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L171:C22", "target": "{Чоботи мерця}\n\nЦі чоботи носять на ногах. Підвищують вашу некромантію на 15%."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L174:C1", "target": "Намисто перешкод"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L174:C22", "target": "{Намисто перешкод}\n\nЦей предмет носять на шиї. Підвищує ваш опір магії на 5%."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L177:C1", "target": "Накидка противаги"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L177:C22", "target": "{Накидка противаги}\n\nЦей предмет носять на плечах. Підвищує ваш опір магії на 10%."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L180:C1", "target": "Чоботи полярності"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L180:C22", "target": "{Чоботи полярності}\n\nЦі чоботи носять на ногах. Підвищують ваш опір магії на 15%."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L183:C1", "target": "Лук з ельфійської вишні"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L183:C22", "target": "{Лук з ельфійської вишні}\n\nЦей лук підвищує ваше вміння стрільби на 5%."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L186:C1", "target": "Тятива з гриви єдинорога"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L186:C22", "target": "{Тятива з гриви єдинорога}\n\nЦя тятива підвищує ваше вміння стрільби на 10%."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L189:C1", "target": "Стріли з ангельським пір’ям"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L189:C22", "target": "{Стріли з ангельським пір’ям}\n\nЦі стріли підвищують ваше вміння стрільби на 15%."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L192:C1", "target": "Птах сприйняття"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L192:C22", "target": "{Птах сприйняття}\n\nЦя статуетка підвищує ваше вміння орлиного ока на 5%."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L195:C1", "target": "Незворушний спостерігач"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L195:C22", "target": "{Незворушний спостерігач}\n\nЦя статуетка підвищує ваше вміння орлиного ока на 10%."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L198:C1", "target": "Емблема пізнання"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L198:C22", "target": "{Емблема пізнання}\n\nЦей предмет підвищує ваше вміння орлиного ока на 15%."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L201:C1", "target": "Медаль державного діяча"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L201:C22", "target": "{Медаль державного діяча}\n\nМедаль державного діяча носять на шиї. Зменшує вартість капітуляції."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L204:C1", "target": "Перстень дипломата"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L204:C22", "target": "{Перстень дипломата}\n\nПерстень дипломата носять на пальці. Зменшує вартість капітуляції."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L207:C1", "target": "Перев’язь посла"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L207:C22", "target": "{Перев’язь посла}\n\nПерев’язь посла носять на плечах. Зменшує вартість капітуляції."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L210:C1", "target": "Перстень мандрівника"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L210:C22", "target": "{Перстень мандрівника}\n\nЦей перстень носять на пальці. Збільшує швидкість усіх ваших загонів у бою на +1."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L213:C1", "target": "Рукавиці вершника"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L213:C22", "target": "{Рукавиці вершника}\n\nЦі рукавиці носять на руках. Збільшують запас очок руху героя суходолом."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L216:C1", "target": "Намисто морського провідника"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L216:C22", "target": "{Намисто морського провідника}\n\nЦе намисто носять на шиї. Збільшує запас очок руху героя морем."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L219:C1", "target": "Ангельські крила"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L219:C22", "target": "{Ангельські крила}\n\nЦі крила носять на плечах. Дозволяють літати."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L222:C1", "target": "Оберіг мани"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L222:C22", "target": "{Оберіг мани}\n\nЦей оберіг дозволяє щодня відновлювати на 1 очко мани більше."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L225:C1", "target": "Талісман мани"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L225:C22", "target": "{Талісман мани}\n\nЦей талісман дозволяє щодня відновлювати на 2 очки мани більше."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L228:C1", "target": "Містична сфера мани"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L228:C22", "target": "{Містична сфера мани}\n\nЦя сфера дозволяє щодня відновлювати на 3 очки мани більше."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L231:C1", "target": "Нашийник чаклування"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L231:C22", "target": "{Нашийник чаклування}\n\nЦей предмет носять на шиї. Збільшує тривалість усіх ваших заклинань на 1."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L234:C1", "target": "Перстень чаклування"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L234:C22", "target": "{Перстень чаклування}\n\nЦей предмет носять на пальці. Збільшує тривалість усіх ваших заклинань на 2."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L237:C1", "target": "Плащ чаклування"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L237:C22", "target": "{Плащ чаклування}\n\nЦей предмет носять на плечах. Збільшує тривалість усіх ваших заклинань на 3."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L240:C1", "target": "Сфера небосхилу"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L240:C22", "target": "{Сфера небосхилу}\n\nЦя могутня сфера збільшує шкоду від ваших заклинань повітря на 50%."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L243:C1", "target": "Сфера намулу"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L243:C22", "target": "{Сфера намулу}\n\nЦя могутня сфера збільшує шкоду від ваших заклинань землі на 50%."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L246:C1", "target": "Сфера бурхливого вогню"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L246:C22", "target": "{Сфера бурхливого вогню}\n\nЦя могутня сфера збільшує шкоду від ваших заклинань вогню на 50%."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L249:C1", "target": "Сфера зливи"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L249:C22", "target": "{Сфера зливи}\n\nЦя могутня сфера збільшує шкоду від ваших заклинань води на 50%."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L252:C1", "target": "Плащ відступника"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L252:C22", "target": "{Плащ відступника}\n\nПоки ви носите цей плащ, ні ви, ні ваш супротивник не зможете чаклувати в бою заклинання 3-го рівня й вище."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L255:C1", "target": "Дух гноблення"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L255:C22", "target": "{Дух гноблення}\n\nЦей предмет скасовує всі бонуси бойового духу в бою як для вас, так і для супротивника."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L258:C1", "target": "Пісковий годинник лихої години"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L258:C22", "target": "{Пісковий годинник лихої години}\n\nЦей предмет скасовує всі бонуси удачі в бою як для вас, так і для супротивника."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L261:C1", "target": "Том магії вогню"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L261:C22", "target": "{Том магії вогню}\n\nЦя важка книга містить усі заклинання школи магії вогню. Щоб вони були доступні, книгу потрібно спорядити."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L264:C1", "target": "Том магії повітря"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L264:C22", "target": "{Том магії повітря}\n\nЦя важка книга містить усі заклинання школи магії повітря. Щоб вони були доступні, книгу потрібно спорядити."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L267:C1", "target": "Том магії води"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L267:C22", "target": "{Том магії води}\n\nЦя важка книга містить усі заклинання школи магії води. Щоб вони були доступні, книгу потрібно спорядити."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L270:C1", "target": "Том магії землі"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L270:C22", "target": "{Том магії землі}\n\nЦя важка книга містить усі заклинання школи магії землі. Щоб вони були доступні, книгу потрібно спорядити."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L273:C1", "target": "Чоботи левітації"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L273:C22", "target": "{Чоботи левітації}\n\nЦі чоботи дозволяють ходити по воді."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L276:C1", "target": "Золотий лук"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L276:C22", "target": "{Золотий лук}\n\nЗолотий лук дозволяє вашому війську стріляти крізь будь-які перешкоди й на будь-яку відстань без штрафів."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L279:C1", "target": "Сфера постійності"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L279:C22", "target": "{Сфера постійності}\n\nЦя сфера надає вашим загонам невразливість до заклинання «Розвіювання магії»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L282:C1", "target": "Сфера вразливості"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L282:C22", "target": "{Сфера вразливості}\n\nУ бою ця сфера скасовує природний опір магії всіх істот на полі бою."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L285:C1", "target": "Перстень життєздатності"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L285:C22", "target": "{Перстень життєздатності}\n\nЦей предмет збільшує здоров’я всіх ваших істот на +1."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L288:C1", "target": "Перстень життя"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L288:C22", "target": "{Перстень життя}\n\nЦей предмет збільшує здоров’я всіх ваших істот на +1."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L291:C1", "target": "Флакон життєвої крові"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L291:C22", "target": "{Флакон життєвої крові}\n\nЦей предмет збільшує здоров’я всіх ваших істот на +2."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L294:C1", "target": "Намисто прудкості"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L294:C22", "target": "{Намисто прудкості}\n\nЦе намисто носять на шиї. Збільшує швидкість усіх ваших загонів у бою на +1."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L297:C1", "target": "Чоботи швидкості"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L297:C22", "target": "{Чоботи швидкості}\n\nЦі чоботи носять на ногах. Збільшують запас очок руху героя суходолом."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L300:C1", "target": "Плащ швидкості"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L300:C22", "target": "{Плащ швидкості}\n\nЦей плащ носять на плечах. Збільшує швидкість усіх ваших загонів у бою на +2."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L303:C1", "target": "Кулон незворушності"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L303:C22", "target": "{Кулон незворушності}\n\nЦей предмет надає вашим загонам невразливість до заклинання «Берсерк»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L306:C1", "target": "Кулон другого зору"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L306:C22", "target": "{Кулон другого зору}\n\nЦей предмет надає вашим загонам невразливість до заклинання «Сліпота»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L309:C1", "target": "Кулон святості"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L309:C22", "target": "{Кулон святості}\n\nЦей предмет надає вашим загонам невразливість до заклинання «Прокляття»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L312:C1", "target": "Кулон життя"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L312:C22", "target": "{Кулон життя}\n\nЦей предмет надає вашим загонам невразливість до заклинання «Хвиля смерті»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L315:C1", "target": "Кулон смерті"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L315:C22", "target": "{Кулон смерті}\n\nЦей предмет надає вашим загонам невразливість до заклинання «Знищення нежиті»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L318:C1", "target": "Кулон вільної волі"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L318:C22", "target": "{Кулон вільної волі}\n\nЦей предмет надає вашим загонам невразливість до заклинання «Гіпноз»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L321:C1", "target": "Кулон заперечення"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L321:C22", "target": "{Кулон заперечення}\n\nЦей предмет надає вашим загонам невразливість до заклинань «Блискавка» та «Ланцюгова блискавка»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L324:C1", "target": "Кулон досконалої пам’яті"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L324:C22", "target": "{Кулон досконалої пам’яті}\n\nЦей предмет надає вашим загонам невразливість до заклинання «Забуття»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L327:C1", "target": "Кулон відваги"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L327:C22", "target": "{Кулон відваги}\n\nЦей предмет підвищує удачу й бойовий дух війська вашого героя на +3."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L330:C1", "target": "Плащ невичерпних кристалів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L330:C22", "target": "{Плащ невичерпних кристалів}\n\nЦей плащ збільшує ваш щоденний видобуток кристалів на +1."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L333:C1", "target": "Перстень нескінченних самоцвітів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L333:C22", "target": "{Перстень нескінченних самоцвітів}\n\nЦей перстень збільшує ваш щоденний видобуток самоцвітів на +1."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L336:C1", "target": "Флакон невичерпної ртуті"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L336:C22", "target": "{Флакон невичерпної ртуті}\n\nЦей споряджений флакон збільшує ваш щоденний видобуток ртуті на +1."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L339:C1", "target": "Візок невичерпної руди"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L339:C22", "target": "{Візок невичерпної руди}\n\nЦей споряджений візок щодня приносить додатково +1 руди."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L342:C1", "target": "Перстень вічного сірчаного диму"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L342:C22", "target": "{Перстень вічного сірчаного диму}\n\nЦей перстень збільшує ваш щоденний видобуток сірки на +1."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L345:C1", "target": "Візок невичерпної деревини"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L345:C22", "target": "{Візок невичерпної деревини}\n\nЦей споряджений візок щодня приносить додатково +1 деревини."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L348:C1", "target": "Невичерпний мішок золота"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L348:C22", "target": "{Невичерпний мішок золота}\n\nЦей споряджений мішок щодня збільшує ваш прибуток на 1000 золота."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L351:C1", "target": "Невичерпна торба золота"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L351:C22", "target": "{Невичерпна торба золота}\n\nЦя споряджена торба щодня збільшує ваш прибуток на 750 золота."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L354:C1", "target": "Невичерпний гаманець золота"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L354:C22", "target": "{Невичерпний гаманець золота}\n\nЦей споряджений гаманець щодня збільшує ваш прибуток на 500 золота."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L357:C1", "target": "Ноги легіону"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L357:C22", "target": "{Ноги легіону}\n\nЯкщо цей предмет споряджено на героєві в місті, тижневий приріст істот 2-го рівня в цьому місті збільшується на 5."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L360:C1", "target": "Стегна легіону"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L360:C22", "target": "{Стегна легіону}\n\nЯкщо цей предмет споряджено на героєві в місті, тижневий приріст істот 3-го рівня в цьому місті збільшується на 4."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L363:C1", "target": "Тулуб легіону"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L363:C22", "target": "{Тулуб легіону}\n\nЯкщо цей предмет споряджено на героєві в місті, тижневий приріст істот 4-го рівня в цьому місті збільшується на 3."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L366:C1", "target": "Руки легіону"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L366:C22", "target": "{Руки легіону}\n\nЯкщо цей предмет споряджено на героєві в місті, тижневий приріст істот 5-го рівня в цьому місті збільшується на 2."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L369:C1", "target": "Голова легіону"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L369:C22", "target": "{Голова легіону}\n\nЯкщо цей предмет споряджено на героєві в місті, тижневий приріст істот 6-го рівня в цьому місті збільшується на 1."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L372:C1", "target": "Капелюх морського капітана"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L372:C22", "target": "{Капелюх морського капітана}\n\nЦей капелюх збільшує запас руху морем, дозволяє викликати й знищувати човни та захищає від вирів."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L375:C1", "target": "Капелюх заклинача"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L375:C22", "target": "{Капелюх заклинача}\n\nЦей капелюх дозволяє чаклувати всі заклинання 5-го рівня."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L378:C1", "target": "Кайдани війни"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L378:C22", "target": "{Кайдани війни}\n\nЯкщо ці кайдани присутні в бою, ні ви, ні ваш супротивник не можете відступити або капітулювати."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L381:C1", "target": "Сфера заборони"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!artraits.txt:L381:C22", "target": "{Сфера заборони}\n\nЦя могутня сфера не дозволяє чаклувати в бою."}

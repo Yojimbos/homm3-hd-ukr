@@ -1,0 +1,83 @@
+{"id": "data/LOC/EN/H3BITMAP.LOD/EVIL1.H3C!map:0#/events/0/name", "target": "Вступ"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/EVIL1.H3C!map:0#/events/1/name", "target": "Вступ, частина 2"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/EVIL1.H3C!map:1#/events/0/name", "target": "День 1. Вступ, частина 1"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/EVIL1.H3C!map:1#/events/1/name", "target": "День 1. Вступ, частина 2"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/EVIL1.H3C!map:1#/events/2/name", "target": "Новини"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/EVIL1.H3C!map:1#/events/3/name", "target": "Новини"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/EVIL1.H3C!map:2#/events/0/name", "target": "Вступ 1"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/EVIL1.H3C!map:2#/events/1/name", "target": "Вступ 2"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/EVIL1.H3C!map:2#/events/2/name", "target": "Новини"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/EVIL1.H3C!map:2#/events/3/name", "target": "Новини"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/EVIL1.H3C!map:2#/events/4/name", "target": "Новини"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/EVIL1.H3C!map:2#/events/5/name", "target": "Попередження"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/EVIL1.H3C!map:2#/events/6/name", "target": "Попередження"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/EVIL1.H3C!map:2#/events/7/name", "target": "Завершення"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Evil2.h3c!map:0#/events/0/name", "target": "Вступ, частина 1"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Evil2.h3c!map:0#/events/1/name", "target": "Вступ, частина 2"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Evil2.h3c!map:1#/events/0/name", "target": "Вступ, частина 1"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Evil2.h3c!map:1#/events/1/name", "target": "Вступ, частина 2"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Evil2.h3c!map:1#/events/2/name", "target": "Попередження: ще 3 тижні"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Evil2.h3c!map:1#/events/3/name", "target": "Попередження: ще 2 тижні"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Evil2.h3c!map:1#/events/4/name", "target": "Попередження: ще 1 тиждень"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Evil2.h3c!map:1#/events/5/name", "target": "Звістка про Сандро"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Evil2.h3c!map:2#/events/0/name", "target": "Вступ, частина 1"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Evil2.h3c!map:2#/events/1/name", "target": "Вступ, частина 2"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Evil2.h3c!map:2#/events/2/name", "target": "Вступ, частина 3"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Evil2.h3c!map:3#/events/0/name", "target": "Вступ, частина 1"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Evil2.h3c!map:3#/events/1/name", "target": "Вступ, частина 2"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:0#/objects/1454/details/events/0/name", "target": "Деревина для комп’ютера"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:0#/events/0/name", "target": "Передісторія, частина 1"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:0#/events/1/name", "target": "Передісторія, частина 2"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:0#/events/2/name", "target": "Передісторія, частина 3"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:0#/events/3/name", "target": "Передісторія, частина 4"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:0#/events/4/name", "target": "Розвідка: Міргем"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:0#/events/5/name", "target": "Розвідка: Плінт"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:0#/events/6/name", "target": "Розвідка: Траїлія"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:1#/events/0/name", "target": "Вступ, частина 1"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:1#/events/1/name", "target": "Новини"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:2#/events/0/name", "target": "Додаткова деревина."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:2#/events/1/name", "target": "Вступ, частина 1"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:2#/events/2/name", "target": "Вступ, частина 2"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:2#/events/3/name", "target": "Вступ, частина 3"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good2.h3c!map:0#/events/0/name", "target": "Вступ 1"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good2.h3c!map:0#/events/1/name", "target": "Вступ 2"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good2.h3c!map:0#/events/2/name", "target": "Звістка про генерала Кендала, частина 1"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good2.h3c!map:0#/events/3/name", "target": "Звістка про генерала Кендала, частина 2"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good2.h3c!map:1#/events/0/name", "target": "Вступ, частина 1"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good2.h3c!map:1#/events/1/name", "target": "Вступ, частина 2"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good2.h3c!map:1#/events/2/name", "target": "Вступ, частина 3"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good2.h3c!map:1#/events/3/name", "target": "Вступ, частина 4"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good2.h3c!map:2#/events/0/name", "target": "Біженці"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good2.h3c!map:2#/events/1/name", "target": "Вступ, частина 1"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good2.h3c!map:2#/events/2/name", "target": "Вступ, частина 2"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good2.h3c!map:2#/events/3/name", "target": "Вступ, частина 3"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good2.h3c!map:3#/events/0/name", "target": "Вступ, частина 1"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good2.h3c!map:3#/events/1/name", "target": "Вступ, частина 2"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good2.h3c!map:3#/events/2/name", "target": "Вступ, частина 3"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good2.h3c!map:3#/events/3/name", "target": "Відплиття"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good3.h3c!map:0#/events/0/name", "target": "Вступ"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good3.h3c!map:1#/events/0/name", "target": "Вступ, частина 1"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good3.h3c!map:1#/events/1/name", "target": "Вступ, частина 2"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good3.h3c!map:2#/events/0/name", "target": "Вступ, частина 1"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Neutral1.h3c!map:0#/events/0/name", "target": "Вступ, частина 1"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Neutral1.h3c!map:0#/events/1/name", "target": "Вступ, частина 2"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Neutral1.h3c!map:0#/events/2/name", "target": "Вступ, частина 3"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Neutral1.h3c!map:1#/events/0/name", "target": "Вступ, частина 1"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Neutral1.h3c!map:1#/events/1/name", "target": "Вступ, частина 2"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Neutral1.h3c!map:1#/events/2/name", "target": "Вступ, частина 3"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Neutral1.h3c!map:1#/events/3/name", "target": "Вступ, частина 4"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Neutral1.h3c!map:2#/events/0/name", "target": "Таталія. Вступ, частина 1"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Neutral1.h3c!map:2#/events/1/name", "target": "Таталія. Вступ, частина 2"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Neutral1.h3c!map:2#/events/2/name", "target": "Таталія. Вступ, частина 3"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Neutral1.h3c!map:2#/events/3/name", "target": "Крюлод. Вступ, частина 1"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Neutral1.h3c!map:2#/events/4/name", "target": "Крюлод. Вступ, частина 2"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Neutral1.h3c!map:2#/events/5/name", "target": "Крюлод. Вступ, частина 3"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Secret1.h3c!map:0#/events/0/name", "target": "Звістка про сестру"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Secret1.h3c!map:0#/events/1/name", "target": "Вступ, частина 1"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Secret1.h3c!map:0#/events/2/name", "target": "Вступ, частина 2"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Secret1.h3c!map:1#/objects/92/details/events/0/name", "target": "Додаткові ресурси"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Secret1.h3c!map:1#/events/0/name", "target": "Вступ, частина 1"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Secret1.h3c!map:2#/events/0/name", "target": "Крадіжка деревини"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Secret1.h3c!map:2#/events/1/name", "target": "Крадіжка деревини й золота"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Secret1.h3c!map:2#/events/2/name", "target": "Брак деревини"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Secret1.h3c!map:2#/events/3/name", "target": "Повторна крадіжка деревини й золота"}

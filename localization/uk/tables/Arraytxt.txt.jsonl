@@ -1,0 +1,237 @@
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L3:C1", "target": "{Атака}\n\nАтака героя додається до атаки всіх істот під його командуванням, завдяки чому вони завдають більше шкоди в бою."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L6:C1", "target": "{Захист}\n\nЗахист героя додається до захисту всіх істот під його командуванням, завдяки чому вони зазнають менше шкоди в бою."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L9:C1", "target": "{Сила магії}\n\nСила магії визначає тривалість або потужність заклинання."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L12:C1", "target": "{Знання}\n\nЗнання визначають запас мани героя. За звичайних умов герой може мати не більше 10 очок мани за кожне очко знань."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L16:C1", "target": "Проклята"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L17:C1", "target": "Жахлива"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L18:C1", "target": "Погана"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L19:C1", "target": "Звичайна"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L20:C1", "target": "Добра"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L21:C1", "target": "Чудова"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L22:C1", "target": "Казкова"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L24:C1", "target": "Зрада"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L25:C1", "target": "Жахливий"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L26:C1", "target": "Низький"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L27:C1", "target": "Звичайний"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L28:C1", "target": "Високий"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L29:C1", "target": "Чудовий"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L30:C1", "target": "Крові!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L32:C1", "target": "Належить червоному гравцеві"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L33:C1", "target": "Належить синьому гравцеві"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L34:C1", "target": "Належить коричневому гравцеві"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L35:C1", "target": "Належить зеленому гравцеві"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L36:C1", "target": "Належить помаранчевому гравцеві"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L37:C1", "target": "Належить фіолетовому гравцеві"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L38:C1", "target": "Належить бірюзовому гравцеві"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L39:C1", "target": "Належить рожевому гравцеві"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L41:C1", "target": "Коника"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L42:C1", "target": "Мурахи"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L43:C1", "target": "Сонечка"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L44:C1", "target": "Павука"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L45:C1", "target": "Метелика"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L46:C1", "target": "Джмеля"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L47:C1", "target": "Сарани"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L48:C1", "target": "Дощового черв’яка"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L49:C1", "target": "Шершня"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L50:C1", "target": "Жука"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L52:C1", "target": "Білки"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L53:C1", "target": "Кролика"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L54:C1", "target": "Ховраха"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L55:C1", "target": "Борсука"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L56:C1", "target": "Щура"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L57:C1", "target": "Орла"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L58:C1", "target": "Ласки"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L59:C1", "target": "Крука"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L60:C1", "target": "Мангуста"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L61:C1", "target": "Собаки"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L62:C1", "target": "Трубкозуба"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L63:C1", "target": "Ящірки"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L64:C1", "target": "Черепахи"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L65:C1", "target": "Їжака"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L66:C1", "target": "Кондора"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L68:C1", "target": "{Удача}\n\nУдача іноді дозволяє вашим загонам завдавати щасливих ударів у бою — з подвійною шкодою."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L71:C1", "target": "{Нейтральна удача}\n\nЗа нейтральної удачі ваші загони не завдаватимуть ні щасливих, ні невдалих ударів."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L74:C1", "target": "{Невдача}\n\nНевдача іноді спіткає ваші загони в бою, через що їхні удари завдають лише половину шкоди."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L77:C1", "target": "%s\n\n\n{Поточні модифікатори удачі:}"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L81:C1", "target": "\nНепорушне око дракона +1"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L83:C1", "target": "\nКонюшина фортуни +1"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L85:C1", "target": "\nКарти пророцтва +1"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L87:C1", "target": "\nСонечко удачі +1"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L89:C1", "target": "\nВідвідано лебединий ставок +2"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L91:C1", "target": "\nВідвідано ідола фортуни +1"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L93:C1", "target": "\nВідвідано фонтан фортуни %s"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L95:C1", "target": "\nВідвідано піраміду -2"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L97:C1", "target": "\nВідвідано чарівне кільце +1"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L99:C1", "target": "\nВідвідано русалку +1"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L101:C1", "target": "\nВідвідано прапор збору +1"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L103:C1", "target": "\nБазова удача +1"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L105:C1", "target": "\nПросунута удача +2"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L107:C1", "target": "\nЕкспертна удача +3"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L109:C1", "target": "\nНемає"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L111:C1", "target": "\n-%d тимчасово, до наступної битви"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L113:C1", "target": "\n+%d тимчасово, до наступної битви"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L115:C1", "target": "\nКулон відваги +3"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L117:C1", "target": "\nНа проклятій землі удача не діє"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L119:C1", "target": "\n%s скасовує всі ефекти удачі"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L122:C1", "target": "{Високий бойовий дух}\n\nВисокий бойовий дух може надати вашим загонам додаткові дії в бою."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L125:C1", "target": "{Нейтральний бойовий дух}\n\nЗа нейтрального бойового духу ваші загони не отримують додаткових дій і не завмирають у бою."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L128:C1", "target": "{Низький бойовий дух}\n\nНизький бойовий дух може змусити ваші загони завмерти в бою."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L131:C1", "target": "%s\n\n\n{Поточні модифікатори бойового духу:}"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L135:C1", "target": "\nНепорушне око дракона +1"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L137:C1", "target": "\nВідзнака відваги +1"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L139:C1", "target": "\nГерб доблесті +1"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L141:C1", "target": "\nГліф відваги +1"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L143:C1", "target": "\nВідвідано ідола фортуни +1"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L145:C1", "target": "\nВідвідано буй +1"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L147:C1", "target": "\nВідвідано оазу +1"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L149:C1", "target": "\nВідвідано храм +1"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L151:C1", "target": "\nВідвідано храм у неділю +2"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L153:C1", "target": "\nВідвідано склеп -1"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L155:C1", "target": "\nВідвідано місце кораблетрощі -1"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L157:C1", "target": "\nВідвідано водопій +1"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L159:C1", "target": "\nВідвідано покинутий корабель -1"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L161:C1", "target": "\nВідвідано прапор збору +1"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L163:C1", "target": "\nВідвідано фонтан молодості +1"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L165:C1", "target": "\nВідвідано гробницю воїна -3"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L167:C1", "target": "\nБазове лідерство +1"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L169:C1", "target": "\nПросунуте лідерство +2"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L171:C1", "target": "\nЕкспертне лідерство +3"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L173:C1", "target": "\nНемає"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L175:C1", "target": "\n-%d тимчасово, до наступної битви"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L177:C1", "target": "\n+%d тимчасово, до наступної битви"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L179:C1", "target": "\nКулон відваги +3"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L181:C1", "target": "\nНа проклятій землі бойовий дух не діє"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L183:C1", "target": "\nБойовий дух не впливає"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L185:C1", "target": "\nУ війську %d фракцій: %d"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L187:C1", "target": "\nУсе військо однієї фракції +1"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L189:C1", "target": "\nНежить у війську -1"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L191:C1", "target": "\n%s у війську +1"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L193:C1", "target": "\nПроти вас %s: -1"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L195:C1", "target": "\n%s скасовує високий бойовий дух"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L197:C1", "target": "\n%s завжди мають високий бойовий дух"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L199:C1", "target": "\nЗаклинання %+d"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L201:C1", "target": "\nНа рідній землі +1"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L204:C1", "target": "%s, до вигнання з цих земель лишилося лише %d днів. Захопіть місто, щоб урятуватися."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L205:C1", "target": "%s, сьогодні останній день, коли можна захопити місто й уникнути вигнання з цих земель."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L206:C1", "target": "Астрологи оголосили місяць: %s.\n\nНаселення всіх жител зростає."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L209:C1", "target": "Астрологи оголосили місяць: %s.\n\nНаселення істот «%s» подвоюється!\n\nНаселення всіх жител зростає."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L214:C1", "target": "Астрологи оголосили місяць ЧУМИ!\n\nУсе населення зменшується вдвічі."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L217:C1", "target": "Астрологи оголосили тиждень: %s.\n\nНаселення всіх жител зростає."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L220:C1", "target": "Астрологи оголосили тиждень: %s.\n\nПриріст істот «%s»: +5.\n\nНаселення всіх жител зростає."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L225:C1", "target": "Астрологи оголосили тиждень: %s.\n\nПриріст істот «%s»: %+d.\nПриріст істот «%s»: %+d.\n\nНаселення всіх жител зростає."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L232:C1", "target": "Мала"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L233:C1", "target": "Середня"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L234:C1", "target": "Велика"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L235:C1", "target": "Величезна"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L237:C1", "target": "Легка"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L238:C1", "target": "Звичайна"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L239:C1", "target": "Важка"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L240:C1", "target": "Експертна"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L241:C1", "target": "Неможлива"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L243:C1", "target": "північній"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L244:C1", "target": "північно-східній"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L245:C1", "target": "східній"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L246:C1", "target": "південно-східній"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L247:C1", "target": "південній"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L248:C1", "target": "південно-західній"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L249:C1", "target": "західній"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L250:C1", "target": "північно-західній"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L251:C1", "target": "центральній"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L253:C1", "target": "у землі."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L254:C1", "target": "під пісками пустелі."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L255:C1", "target": "на трав’янистій рівнині."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L256:C1", "target": "у глибокому снігу."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L257:C1", "target": "у похмурому болоті."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L258:C1", "target": "у висохлій пустці."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L259:C1", "target": "у підземній печері"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L260:C1", "target": "серед застиглої лави."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L261:C1", "target": "у темних глибинах океану."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L262:C1", "target": "під скелею."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L264:C1", "target": "Воїн"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L265:C1", "target": "Будівничий"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L266:C1", "target": "Дослідник"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L267:C1", "target": "Людина"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L269:C1", "target": "Кілька"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L270:C1", "target": "Кілька"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L271:C1", "target": "кілька"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L272:C1", "target": "Декілька"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L273:C1", "target": "Декілька"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L274:C1", "target": "декілька"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L275:C1", "target": "Група"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L276:C1", "target": "Група:"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L277:C1", "target": "група:"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L278:C1", "target": "Багато"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L279:C1", "target": "Багато"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L280:C1", "target": "багато"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L281:C1", "target": "Орда"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L282:C1", "target": "Орда:"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L283:C1", "target": "орда:"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L284:C1", "target": "Натовп"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L285:C1", "target": "Натовп:"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L286:C1", "target": "натовп:"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L287:C1", "target": "Рій"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L288:C1", "target": "Рій:"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L289:C1", "target": "рій:"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L290:C1", "target": "Безліч"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L291:C1", "target": "Безліч..."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L292:C1", "target": "безліч:"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L293:C1", "target": "Легіон"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L294:C1", "target": "Легіон:"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L295:C1", "target": "легіон:"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L297:C1", "target": " (+1 рівень)"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L298:C1", "target": " (+1 рівень за 2000 золота)"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L299:C1", "target": " (+1 рівень за 10 самоцвітів)"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L301:C1", "target": "Людина\nчи комп’ютер"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L303:C1", "target": "Людина"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L304:C1", "target": "Комп’ютер"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L306:C1", "target": "Без обмежень"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L307:C1", "target": "Помірні обмеження"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L308:C1", "target": "Суворі обмеження"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L310:C1", "target": "Артефакт"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L311:C1", "target": "Золото"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L312:C1", "target": "Ресурс"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L314:C1", "target": "Нейтральне"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L315:C1", "target": "Замок"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L316:C1", "target": "Оплот"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L317:C1", "target": "Вежа"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L318:C1", "target": "Інферно"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L319:C1", "target": "Некрополіс"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L320:C1", "target": "Підземелля"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L321:C1", "target": "Твердиня"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L322:C1", "target": "Фортеця"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L324:C1", "target": "Обрати сценарій"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L325:C1", "target": "Завантажити збережену гру"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L326:C1", "target": "Зберегти поточну гру"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L328:C1", "target": "Нерухомий"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L329:C1", "target": "Надзвичайно повільний"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L330:C1", "target": "Надповільний"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L331:C1", "target": "Дуже повільний"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L332:C1", "target": "Особливо повільний"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L333:C1", "target": "Повільний"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L334:C1", "target": "Жвавий"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L335:C1", "target": "Особливо жвавий"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L336:C1", "target": "Дуже жвавий"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L337:C1", "target": "Наджвавий"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L338:C1", "target": "Надзвичайно жвавий"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L339:C1", "target": "Прудкий"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L340:C1", "target": "Особливо прудкий"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L341:C1", "target": "Дуже прудкий"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L342:C1", "target": "Надпрудкий"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L343:C1", "target": "Надзвичайно прудкий"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L344:C1", "target": "Швидкий"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L345:C1", "target": "Особливо швидкий"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L346:C1", "target": "Дуже швидкий"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L347:C1", "target": "Надшвидкий"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L348:C1", "target": "Надзвичайно швидкий"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L350:C1", "target": "Село"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L351:C1", "target": "Містечко"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L352:C1", "target": "Місто"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L353:C1", "target": "Столиця"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L355:C1", "target": "Блакитний"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L356:C1", "target": "Зелений"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L357:C1", "target": "Червоний"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L358:C1", "target": "Темно-синій"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L359:C1", "target": "Коричневий"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L360:C1", "target": "Фіолетовий"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L361:C1", "target": "Білий"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Arraytxt.txt:L362:C1", "target": "Чорний"}

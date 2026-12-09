@@ -1,0 +1,168 @@
+{"id": "data/LOC/EN/H3BITMAP.LOD/EVIL1.H3C!map:0#/rumors/0/name", "target": "Підказка 1"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/EVIL1.H3C!map:0#/rumors/0/description", "target": "На південному заході є чоловік, який має доступ до Долини драконів."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/EVIL1.H3C!map:0#/objects/468/details/guard/message", "target": "Розвідники доповідають, що довкола чимало ресурсів, а на півдні живе шаман, який добре знає ці місця й, можливо, погодиться нам допомогти."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/EVIL1.H3C!map:1#/objects/635/details/guard/message", "target": "З хмар гримить голос: «Невірні! Ви осквернили святе місце й будете покарані!» Ви розумієте, що піддатися жадібності й забути про завдання було кепською думкою."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/EVIL1.H3C!map:2#/players/red/startingHero/name", "target": "Ген. Кендал"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/EVIL1.H3C!map:2#/objects/0/details/name", "target": "Стедвік"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/EVIL1.H3C!map:2#/objects/1320/details/name", "target": "Ген. Кендал"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Evil2.h3c!map:0#/objects/91/details/name", "target": "Стоункасл"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Evil2.h3c!map:2#/players/red/startingHero/name", "target": "Мот"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Evil2.h3c!map:2#/rumors/0/name", "target": "Підказка про вир"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Evil2.h3c!map:2#/rumors/0/description", "target": "Вир — це брама до Печер мертвих, а ключ до неї — Нашийник чаклування."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Evil2.h3c!map:2#/objects/1348/details/name", "target": "Мот"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Evil2.h3c!map:3#/objects/2686/details/guard/message", "target": "Перед вами легендарний Гладіус титана. Провидець давно передбачив, що він дістанеться вам. Хочете забрати його?"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Evil2.h3c!map:3#/objects/2687/details/guard/message", "target": "Перед вами легендарна Кіраса титана. Провидець давно передбачив, що вона дістанеться вам. Хочете забрати її?"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:0#/rumors/0/name", "target": "Ератійські герої в полоні"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:0#/rumors/0/description", "target": "До вторгнення володарів Нігону цей край захищали одні з найкращих героїв Ератії. Ніхто не знає, куди вони поділися."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:0#/rumors/1/name", "target": "Чи правда, що королева Катерина повернулася до Ератії?"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:0#/rumors/1/description", "target": "Чи правда, що королева Катерина повернулася до Ератії?"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:0#/rumors/2/name", "target": "Лицар Ґір"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:0#/rumors/2/description", "target": "Я чув, що лицаря Ґіра тримають у полоні на північний захід від Міргема."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:0#/rumors/3/name", "target": "Вири"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:0#/rumors/3/description", "target": "У морських вирах кружляють уламки багатьох кораблів. Капітани, які вижили, вважають, що це випробування їх загартувало. Їхні команди можуть думати інакше."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:0#/rumors/4/name", "target": "Подяка за порятунок"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:0#/rumors/4/description", "target": "Щиро дякуємо, що врятували наше місто."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:0#/rumors/5/name", "target": "Нігонська окупація"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:0#/rumors/5/description", "target": "Чимало міст цього краю досі під владою Нігону."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:0#/rumors/6/name", "target": "Зв’язок зі Стедвіком"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:0#/rumors/6/description", "target": "Ви чули якісь новини зі Стедвіка?"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:0#/rumors/7/name", "target": "Чи впав Стедвік?"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:0#/rumors/7/description", "target": "Стедвік упав? Невже нашу столицю захопив Нігон?"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:0#/rumors/8/name", "target": "Скільки земель Ератії втрачено?"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:0#/rumors/8/description", "target": "Чи правда, що Нігон, Крюлод і Таталія захопили більш як половину Ератії?"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:0#/rumors/9/name", "target": "Еофол і Нігон діють разом"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:0#/rumors/9/description", "target": "Ми бачили мешканців підземель і дияволів. Мабуть, Еофол уклав союз із Нігоном."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:0#/rumors/10/name", "target": "Короля Грифонгарта вбито"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:0#/rumors/10/description", "target": "До Енроту це могло не дійти. Король Грифонгарт помер не своєю смертю."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:0#/rumors/11/name", "target": "Короля Грифонгарта отруєно"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:0#/rumors/11/description", "target": "Я чув, що король Грифонгарт помер, бо йому підсипали отруту в їжу."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:0#/rumors/12/name", "target": "Вежа грифонів на північ від Каріатиди"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:0#/rumors/12/description", "target": "На північ від Каріатиди стоїть вежа грифонів. Вона стала однією з перших цілей загарбників."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:0#/rumors/13/name", "target": "Вартівня на північ від Каріатиди"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:0#/rumors/13/description", "target": "Мій родич навчався на пікінера у вартівні на північ від Каріатиди. Молюся, щоб він пережив вторгнення."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:0#/rumors/14/name", "target": "Вежа лучників на північний схід від Плінта"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:0#/rumors/14/description", "target": "Я чув, що вежа лучників на північний схід від Плінта швидко впала під натиском орди троглодитів."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:0#/rumors/15/name", "target": "Монастир на північний захід від Міргема"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:0#/rumors/15/description", "target": "З монастиря на північний захід від Міргема немає звісток, але відомо, що ворог нещодавно надіслав туди підкріплення."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:0#/rumors/16/name", "target": "Казарми на південний захід від Траїлії"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:0#/rumors/16/description", "target": "У казармах на південний захід від Траїлії навчають одних із найкращих мечників Ератії."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:0#/rumors/17/name", "target": "Хатина магів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:0#/rumors/17/description", "target": "На схід від Міргема у великій хатині живе маг. Один із місцевих героїв казав, що він «приглядає» за рухом військ у Бракаді за західними горами."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:0#/rumors/18/name", "target": "Гірський хребет Бракади"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:0#/rumors/18/description", "target": "Вам, як вихідцям з Енроту, варто знати, що західний гірський хребет відділяє наш край від Бракади."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:0#/rumors/19/name", "target": "Вторгнення без попередження"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:0#/rumors/19/description", "target": "Ніщо не віщувало нападу. Уночі нас оточили мешканці підземель і дияволи. Дехто вважає, що цілі армії прибули завдяки «масовій телепортації»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:0#/rumors/20/name", "target": "Звідки прийшли загарбники?"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:0#/rumors/20/description", "target": "Нігон за океаном, але ми не бачили жодного корабля."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:0#/rumors/21/name", "target": "Вартівня пікінерів біля Міргема"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:0#/rumors/21/description", "target": "На захід від Міргема стоїть вартівня, де новобранці війська Ератії проходять початковий вишкіл."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:0#/objects/4/details/name", "target": "Плінт"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:0#/objects/598/details/name", "target": "Міргем"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:0#/objects/629/details/name", "target": "Траїлія"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:0#/objects/1086/details/message", "target": "Плінт — на південний захід. Міргем — на північний схід."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:0#/objects/1087/details/message", "target": "Траїлія — на північний схід. Міргем — на південний захід."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:0#/objects/1088/details/message", "target": "Міргем — на захід. До Каріатиди йдіть уздовж гір на схід, а потім на південь."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:0#/objects/1451/details/guard/message", "target": "Здолавши троглодитів, ваші воїни звільняють вартівню. Пікінери всередині охоче битимуться на вашому боці."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:0#/objects/1454/details/name", "target": "Терранеус"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:0#/objects/1454/details/events/0/message", "target": "З поверхні прибуває караван із тижневим запасом деревини."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:1#/objects/0/details/name", "target": "Фейрфезер"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:2#/rumors/0/name", "target": "Стедвік"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:2#/rumors/0/description", "target": "Я чув, що на Стедвік напали дияволи!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:2#/rumors/1/name", "target": "Біженці"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:2#/rumors/1/description", "target": "Зі сходу тікає багато людей. Більшість шукає прихистку в Стедвіку."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:2#/objects/743/details/message", "target": "Старий грифонів шлях"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:2#/objects/802/details/guard/message", "target": "Схоже, лавина завалила цей перевал."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:2#/objects/1052/details/guard/message", "target": "Один із воїнів раптом гукає: «Засідка!» Ви ледве встигаєте вихопити зброю."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good1.h3c!map:2#/objects/1053/details/guard/message", "target": "Один із воїнів раптом гукає: «Засідка!» Ви ледве встигаєте вихопити зброю."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good2.h3c!map:0#/rumors/0/name", "target": "Підказка до сценарію 1"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good2.h3c!map:0#/rumors/0/description", "target": "Кажуть, володарі підземель постачають припаси до Стедвіка підземними тунелями."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good2.h3c!map:0#/rumors/1/name", "target": "Підказка до сценарію 2"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good2.h3c!map:0#/rumors/1/description", "target": "Володарі підземель мають дві підземні брами за межами Стедвіцької долини."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good2.h3c!map:0#/rumors/2/name", "target": "Підказка до сценарію 3"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good2.h3c!map:0#/rumors/2/description", "target": "Генерала Моргана Кендала тримають у в’язниці на північному заході."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good2.h3c!map:0#/objects/902/details/name", "target": "Ген. Кендал"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good2.h3c!map:0#/objects/1894/details/name", "target": "Стедвік"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good2.h3c!map:1#/objects/292/details/name", "target": "Ватажок клану"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good2.h3c!map:1#/objects/529/details/guard/message", "target": "Один із воїнів гукає: «Засідка!» Ви ледве встигаєте вихопити зброю."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good2.h3c!map:1#/objects/530/details/guard/message", "target": "Один із воїнів гукає: «Засідка!» Ви ледве встигаєте вихопити зброю."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good2.h3c!map:1#/objects/1073/details/name", "target": "Клісів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good2.h3c!map:1#/objects/1267/details/message", "target": "Таверна Торґа"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good2.h3c!map:1#/objects/1649/details/message", "target": "Село Амністія"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good2.h3c!map:2#/objects/398/details/message", "target": "Схоже, водяні елементалі не бажають, щоб ви скористалися їхнім човном."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good2.h3c!map:2#/objects/1793/details/message", "target": "Схоже, водяні елементалі не бажають, щоб ви скористалися їхнім човном."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good2.h3c!map:3#/objects/558/details/message", "target": "Острів циклопів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good2.h3c!map:3#/objects/2383/details/guard/message", "target": "Перед вами легендарний Щит вартового. Провидець давно передбачив, що він дістанеться вам. Хочете забрати його?"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good2.h3c!map:3#/objects/2384/details/guard/message", "target": "Перед вами легендарний Громовий шолом. Провидець давно передбачив, що він дістанеться вам. Хочете забрати його?"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good2.h3c!map:3#/objects/3109/details/message", "target": "Бібліотека проклятих"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good3.h3c!map:0#/objects/15/details/name", "target": "Гайкасл"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good3.h3c!map:2#/objects/137/details/name", "target": "Стоункасл"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Good3.h3c!map:2#/objects/849/details/name", "target": "Катерина"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Neutral1.h3c!map:0#/objects/31/details/message", "target": "Ласкаво просимо до Таталії."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Neutral1.h3c!map:0#/objects/86/details/message", "target": "Ласкаво просимо до Ератії."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Neutral1.h3c!map:0#/objects/115/details/message", "target": "Шостий храм Таталії"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Neutral1.h3c!map:0#/objects/122/details/message", "target": "Майстерня облогових машин Абдула. Гроші за куплене не повертаємо."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Neutral1.h3c!map:0#/objects/215/details/message", "target": "Село ящерів. Чужинцям вхід заборонено."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Neutral1.h3c!map:0#/objects/224/details/message", "target": "Схоже, гнолам набридло стерегти цей намет. Після короткої розмови вони вирішують приєднатися до вас."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Neutral1.h3c!map:0#/objects/254/details/message", "target": "Королівська яхта. Лише для послів!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Neutral1.h3c!map:0#/objects/310/details/guard/message", "target": "На дорозі з’являється невеликий загін гнолів. Вони мирно підходять до вас, і ватажок передає офіційну записку: «Ці воїни — на славу Таталії. Розпоряджайтеся ними, як вважаєте за потрібне. Підпис: король Тралосск»."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Neutral1.h3c!map:0#/objects/330/details/message", "target": "Абдул навчає оборони. Запрошуємо всіх."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Neutral1.h3c!map:0#/objects/347/details/guard/message", "target": "Ця дорога веде вглиб Ератії. Можливо, варто спершу закріпитися в цьому краї."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Neutral1.h3c!map:0#/objects/348/details/message", "target": "Болотяні феї. Не турбувати."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Neutral1.h3c!map:2#/objects/432/details/message", "target": "Південна дорога"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Neutral1.h3c!map:2#/objects/433/details/message", "target": "Північна дорога"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Neutral1.h3c!map:2#/objects/463/details/message", "target": "Оселя гоблінів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Neutral1.h3c!map:2#/objects/469/details/message", "target": "Оселя орків"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Neutral1.h3c!map:2#/objects/1155/details/guard/message", "target": "Розбійники вискакують із хащів і нападають!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Neutral1.h3c!map:2#/objects/1156/details/guard/message", "target": "Розбійники вискакують із хащів і нападають!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Neutral1.h3c!map:2#/objects/1157/details/guard/message", "target": "Розбійники вискакують із хащів і нападають!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Neutral1.h3c!map:2#/objects/1158/details/guard/message", "target": "Розбійники вискакують із хащів і нападають!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Secret1.h3c!map:0#/rumors/0/name", "target": "Грааль на півночі"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Secret1.h3c!map:0#/rumors/0/description", "target": "Грааль десь на північ від Авалону."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Secret1.h3c!map:0#/rumors/1/name", "target": "Грааль на сході"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Secret1.h3c!map:0#/rumors/1/description", "target": "Грааль десь на схід від Гном’ячої гори."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Secret1.h3c!map:0#/rumors/2/name", "target": "Грааль на заході"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Secret1.h3c!map:0#/rumors/2/description", "target": "Грааль десь на захід від Гном’ячого пагорба."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Secret1.h3c!map:0#/objects/23/details/name", "target": "Авалон"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Secret1.h3c!map:0#/objects/961/details/guard/message", "target": "Засідка! Ератійські арбалетники з ополчення відкривають вогонь по вашому війську!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Secret1.h3c!map:0#/objects/962/details/message", "target": "Гном’ячий пагорб"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Secret1.h3c!map:0#/objects/963/details/message", "target": "На північ — до Авалону\nНа схід — до Гном’ячого пагорба\nНа захід — до Гном’ячої гори"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Secret1.h3c!map:0#/objects/964/details/message", "target": "Гном’яча гора"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Secret1.h3c!map:0#/objects/978/details/guard/message", "target": "Ви зустрічаєте гномів і кентаврів, які підтримують незалежність Спірних земель. Вони приєднуються до вас."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Secret1.h3c!map:0#/objects/980/details/guard/message", "target": "Ви зустрічаєте загін кентаврів і гномів. Почувши про ваш намір утворити незалежну державу у Спірних землях, вони приєднуються до вас."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Secret1.h3c!map:0#/objects/986/details/guard/message", "target": "Кілька ельфів дізналися, що ви прагнете об’єднати Спірні землі в незалежну державу, і приєдналися до вашого війська."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Secret1.h3c!map:0#/objects/1047/details/guard/message", "target": "Засідка! Лучники ополчення Авлі відкривають вогонь по вашому війську!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Secret1.h3c!map:0#/objects/1048/details/guard/message", "target": "Засідка! Лучники ополчення Авлі відкривають вогонь по вашому війську!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Secret1.h3c!map:0#/objects/1057/details/guard/message", "target": "Почувши про вашу боротьбу за незалежність, загін ельфів приєднується до вас."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Secret1.h3c!map:0#/objects/1058/details/guard/message", "target": "Засідка! Ератійське ополчення нападає на ваше військо!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Secret1.h3c!map:0#/objects/1059/details/guard/message", "target": "Почувши про вашу боротьбу за незалежність, загін ельфів приєднується до вас."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Secret1.h3c!map:0#/objects/1062/details/guard/message", "target": "Засідка! Ератійське ополчення нападає на ваше військо!"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Secret1.h3c!map:0#/objects/1063/details/guard/message", "target": "Загін пегасів хоче допомогти вам у пошуках Грааля."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Secret1.h3c!map:0#/objects/1064/details/guard/message", "target": "Загін пегасів хоче допомогти вам у пошуках Грааля."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Secret1.h3c!map:0#/objects/1066/details/guard/message", "target": "З лісу вистрибує великий загін бойових єдинорогів і кидається в атаку! Поки ваш генерал шикує військо, ви помічаєте сестру на узліссі."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Secret1.h3c!map:0#/objects/1079/details/guard/message", "target": "До вас підходить гурт єдинорогів. Вони хочуть долучитися до вашої боротьби за незалежність і дарують вам Обладунок дива."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Secret1.h3c!map:0#/objects/1638/details/guard/message", "target": "Кілька ельфів дізналися, що ви прагнете об’єднати Спірні землі в незалежну державу, і приєдналися до вашого війська."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Secret1.h3c!map:1#/objects/0/details/name", "target": "Велнін"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Secret1.h3c!map:1#/objects/92/details/events/0/message", "target": "Авлі надсилає припаси для війська"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Secret1.h3c!map:1#/objects/775/details/guard/message", "target": "Розвідники доповідають, що місцеві дендроїди-вартові можуть підтримати нашу справу."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Secret1.h3c!map:1#/objects/776/details/guard/message", "target": "Розвідник каже, що деякі мечники в цій частині лісу можуть підтримати нашу справу."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Secret1.h3c!map:1#/objects/922/details/guard/message", "target": "Розвідники доповідають, що деякі місцеві єдинороги можуть підтримати нашу справу."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Secret1.h3c!map:1#/objects/1012/details/guard/message", "target": "Розвідник доповідає, що багато місцевих гномів втомилися від присутності Ератії й Авлі та підтримують нашу справу."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Secret1.h3c!map:1#/objects/1056/details/guard/message", "target": "Розвідники доповідають, що деякі місцеві лісові ельфи підтримують нашу справу."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Secret1.h3c!map:1#/objects/1080/details/guard/message", "target": "Розвідники доповідають, що деякі місцеві лісові ельфи підтримують нашу справу."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Secret1.h3c!map:1#/objects/1235/details/guard/message", "target": "Розвідники доповідають, що деякі місцеві ченці, схоже, підтримують нашу справу."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Secret1.h3c!map:1#/objects/1282/details/guard/message", "target": "З сусіднього лісу виходить невеликий загін мечників-найманців. Вони просяться до вашого війська, звісно, за плату."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Secret1.h3c!map:1#/objects/1287/details/guard/message", "target": "До вас наближається невеликий табун єдинорогів. Ватажок виступає вперед і подумки повідомляє, що вони хочуть приєднатися до вашого війська."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Secret1.h3c!map:1#/objects/1722/details/guard/message", "target": "До вас підходить невелика громада ченців. Настоятель вирішує, що ваша справа справедлива, і вони приєднуються до вас."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Secret1.h3c!map:2#/objects/38/details/guard/message", "target": "Ви знаходите 3 одиниці деревини."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Secret1.h3c!map:2#/objects/42/details/guard/message", "target": "Ви знаходите 3 одиниці деревини."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Secret1.h3c!map:2#/objects/53/details/name", "target": "Велнін"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Secret1.h3c!map:2#/objects/63/details/name", "target": "Велнін"}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Secret1.h3c!map:2#/objects/197/details/guard/message", "target": "Ви знаходите 3 одиниці деревини."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Secret1.h3c!map:2#/objects/200/details/guard/message", "target": "Ви знаходите 3 одиниці деревини."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Secret1.h3c!map:2#/objects/205/details/guard/message", "target": "Ви знаходите 3 одиниці деревини."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Secret1.h3c!map:2#/objects/214/details/guard/message", "target": "Ви знаходите 3 одиниці деревини."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Secret1.h3c!map:2#/objects/218/details/guard/message", "target": "Ви знаходите 5 одиниць деревини."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Secret1.h3c!map:2#/objects/227/details/guard/message", "target": "Ви знаходите 5 одиниць деревини."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Secret1.h3c!map:2#/objects/330/details/guard/message", "target": "Ви знаходите 3 одиниці деревини."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Secret1.h3c!map:2#/objects/332/details/guard/message", "target": "Ви знаходите 2 одиниці деревини."}
+{"id": "data/LOC/EN/H3BITMAP.LOD/Secret1.h3c!map:2#/objects/485/details/guard/message", "target": "Ви знаходите 2 одиниці деревини."}

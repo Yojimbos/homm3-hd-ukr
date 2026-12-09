@@ -1,0 +1,57 @@
+{"id": "data/LOC/EN/H3BITMAP.LOD!Help.txt:L324:C1", "target": "Застосувати заклинання"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Help.txt:L324:C2", "target": "{Застосувати заклинання}\n\nЗастосувати заклинання поза боєм."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Help.txt:L327:C1", "target": "Параметри пригод"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Help.txt:L330:C1", "target": "Системні параметри"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Help.txt:L452:C1", "target": "Карта світу"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Help.txt:L455:C1", "target": "Карта-загадка"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Help.txt:L458:C1", "target": "Відомості про сценарій"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Help.txt:L461:C1", "target": "Копати"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Help.txt:L464:C1", "target": "Повторити хід суперника"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Help.txt:L473:C1", "target": "Здатися"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Help.txt:L473:C2", "target": "{Здатися}\n\nЗапропонувати ворогові капітуляцію. Герой має заплатити, щоб залишити поле бою. Його відразу можна найняти в таверні разом з усім військом і артефактами."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Help.txt:L476:C1", "target": "Відступити"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Help.txt:L476:C2", "target": "{Відступити}\n\nГерой утече з поля бою. Його відразу можна найняти в таверні разом з усіма його артефактами."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Help.txt:L479:C1", "target": "Параметри бою"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Help.txt:L479:C2", "target": "{Параметри бою}\n\nПереглянути або змінити поточні параметри бою."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Help.txt:L482:C1", "target": "Автобій"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Help.txt:L482:C2", "target": "{Автобій}\n\nКомп’ютер вестиме бій за вас. Клацніть будь-де під час автобою, щоб знову керувати військом. Керування повернеться з ходом наступного вашого загону."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Help.txt:L485:C2", "target": "Тут з’являються повідомлення про перебіг бою."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Help.txt:L486:C2", "target": "Прокрутити повідомлення про перебіг бою."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Help.txt:L487:C1", "target": "Застосувати заклинання"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Help.txt:L487:C2", "target": "{Застосувати заклинання}\n\nВідкрити книгу заклинань героя й застосувати заклинання."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Help.txt:L490:C1", "target": "Чекати"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Help.txt:L490:C2", "target": "{Чекати}\n\nВідкласти хід загону, доки решта військ не отримає можливості походити."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Help.txt:L493:C1", "target": "Захищатися"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Help.txt:L493:C2", "target": "{Захищатися}\n\nПідвищити захист загону, пропустивши його хід."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Help.txt:L497:C1", "target": "Завершити розстановку"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Help.txt:L497:C2", "target": "{Завершити розстановку}\n\nЗавершити розстановку військ і розпочати бій."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Help.txt:L501:C1", "target": "Параметри бою"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Help.txt:L501:C2", "target": "Параметри бою"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Help.txt:L680:C1", "target": "Хай живе королева"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Help.txt:L680:C2", "target": "Хай живе королева"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Help.txt:L681:C1", "target": "Визволення"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Help.txt:L681:C2", "target": "Визволення"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Help.txt:L682:C1", "target": "Воєнна здобич"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Help.txt:L682:C2", "target": "Воєнна здобич"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Help.txt:L683:C1", "target": "Пісня для батька"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Help.txt:L683:C2", "target": "Пісня для батька"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Help.txt:L684:C1", "target": "Підземелля й дияволи"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Help.txt:L684:C2", "target": "Підземелля й дияволи"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Help.txt:L685:C1", "target": "Хай живе король"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Help.txt:L685:C2", "target": "Хай живе король"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Help.txt:L686:C1", "target": "Насіння невдоволення"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Help.txt:L686:C2", "target": "Насіння невдоволення"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Help.txt:L687:C1", "target": "Хай живе королева"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Help.txt:L687:C2", "target": "Почати кампанію «Хай живе королева»"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Help.txt:L688:C1", "target": "Визволення"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Help.txt:L688:C2", "target": "Почати кампанію «Визволення»"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Help.txt:L689:C1", "target": "Воєнна здобич"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Help.txt:L689:C2", "target": "Почати кампанію «Воєнна здобич»"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Help.txt:L690:C1", "target": "Пісня для батька"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Help.txt:L690:C2", "target": "Почати кампанію «Пісня для батька»"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Help.txt:L691:C1", "target": "Підземелля й дияволи"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Help.txt:L691:C2", "target": "Почати кампанію «Підземелля й дияволи»"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Help.txt:L692:C1", "target": "Хай живе король"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Help.txt:L692:C2", "target": "Почати кампанію «Хай живе король»"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Help.txt:L693:C1", "target": "Насіння невдоволення"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!Help.txt:L693:C2", "target": "Почати кампанію «Насіння невдоволення»"}

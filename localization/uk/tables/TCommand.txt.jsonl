@@ -1,0 +1,34 @@
+{"id": "data/LOC/EN/H3BITMAP.LOD!TCommand.txt:L1:C1", "target": "Розділити загін: %s"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!TCommand.txt:L2:C1", "target": "Не можна забрати останній загін героя"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!TCommand.txt:L3:C1", "target": "Об’єднати загони: %s"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!TCommand.txt:L4:C1", "target": "Розділити загін"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!TCommand.txt:L5:C1", "target": "Переглянути: %s"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!TCommand.txt:L6:C1", "target": "Не можна передати гарнізону останній загін"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!TCommand.txt:L7:C1", "target": "Перемістити: %s"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!TCommand.txt:L8:C1", "target": "Поміняти місцями %s та %s"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!TCommand.txt:L9:C1", "target": "Вийти з міста"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!TCommand.txt:L10:C1", "target": "Не можна розміщувати союзних героїв у гарнізоні."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!TCommand.txt:L11:C1", "target": "Огляд королівства"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!TCommand.txt:L12:C1", "target": "Порожньо"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!TCommand.txt:L13:C1", "target": "Обрати: %s (у гарнізоні)"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!TCommand.txt:L14:C1", "target": "Переглянути героя"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!TCommand.txt:L15:C1", "target": "Гільдія магів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!TCommand.txt:L16:C1", "target": "Гільдія злодіїв"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!TCommand.txt:L17:C1", "target": "Таверна"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!TCommand.txt:L18:C1", "target": "Корабельня"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!TCommand.txt:L19:C1", "target": "Замок"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!TCommand.txt:L20:C1", "target": "Кузня"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!TCommand.txt:L21:C1", "target": "Сільська управа"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!TCommand.txt:L22:C1", "target": "Найняти: %s"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!TCommand.txt:L23:C1", "target": "Міська управа"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!TCommand.txt:L24:C1", "target": "Ратуша"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!TCommand.txt:L25:C1", "target": "Капітолій"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!TCommand.txt:L27:C1", "target": "Ринок"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!TCommand.txt:L28:C1", "target": "Склад ресурсів"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!TCommand.txt:L29:C1", "target": "Форт"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!TCommand.txt:L30:C1", "target": "Цитадель"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!TCommand.txt:L31:C1", "target": "Щоб викликати істот через портал, потрібно захопити зовнішнє житло істот."}
+{"id": "data/LOC/EN/H3BITMAP.LOD!TCommand.txt:L32:C1", "target": "Придбано: %s"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!TCommand.txt:L33:C1", "target": "Обрати: %s (у гостях)"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!TCommand.txt:L34:C1", "target": "Обрати: %s (звільнені істоти)"}
+{"id": "data/LOC/EN/H3BITMAP.LOD!TCommand.txt:L35:C1", "target": "Обрати: %s (військо героя)"}
